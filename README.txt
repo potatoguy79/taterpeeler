@@ -1,4 +1,4 @@
-TaterPeeler website - made by Andres Campos
+TaterPeeler website - made by Andres Campos - Updates have been temporarily paused while I re-obtain the source code that I have lost.
 
 
 Version 4.1! - Last Minor Update: 11/27/26 - 12:05PM | Last Major Update: 11/24/26 - 5:10AM
