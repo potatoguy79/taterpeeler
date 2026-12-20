@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	このクリスマ
 Peel-a-thon: a reward to claim	みんなで皮むき：ごほうびを受け取れます
 Peel-a-thon: {0} potatoes peeled together	みんなで皮むき：みんなで{0}個
 The Snowflake peeler is yours	スノーフレークピーラーを手に入れました
+Secret Santa	シークレットサンタ
+Christmas Eve Cup	クリスマスイブ杯
+A Secret Santa	シークレットサンタ
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	TaterCoinを包んで、ほかのプレイヤーに贈ろう。クリスマス当日、参加した全員がだれかからのプレゼントを開けられます（贈り主の名前つき）。
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	TaterCoinを包んでほかのプレイヤーに贈り、クリスマスにだれかからのプレゼントを開けよう。参加するには進行状況をクラウドに保存してね。
+Wrap {0} TaterCoins	{0} TaterCoinを包む
+You need {0} TaterCoins for that one	それには{0} TaterCoinが必要です
+You wrapped {0} TaterCoins	{0} TaterCoinを包みました
+{0} player has joined	{0}人が参加中
+{0} players have joined	{0}人が参加中
+{0} player has joined. Presents open on Christmas Day.	{0}人が参加中。プレゼントはクリスマス当日に開けられます。
+{0} players have joined. Presents open on Christmas Day.	{0}人が参加中。プレゼントはクリスマス当日に開けられます。
+A present for you!	あなたへのプレゼント！
+From your Secret Santa	シークレットサンタから
+Open it	開ける
+Opening...	開けています...
+From {0}	{0}より
+you (it came back)	あなた（戻ってきました）
+Your present came back	プレゼントが戻ってきました
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	ほかにだれも参加しなかったので、{0} TaterCoinをお返しします。メリークリスマス！
+{0} was your Secret Santa!	{0}があなたのシークレットサンタでした！
+{0} They wrapped up {1} TaterCoins for you.	{0} {1} TaterCoinを包んでくれました。
+Secret Santa is over for this year. See you next Christmas!	今年のシークレットサンタは終わりました。また来年のクリスマスに！
+Secret Santa is closed for this year	今年のシークレットサンタの受付は終了しました
+You've already wrapped a present	もうプレゼントを包んであります
+Peel 25 potatoes first, then you can join	まず25個むくと参加できます
+Couldn't join Secret Santa. Try again in a moment	シークレットサンタに参加できませんでした。少ししてからもう一度どうぞ
+Couldn't reach Secret Santa. Try again in a moment	シークレットサンタにつながりませんでした。少ししてからもう一度どうぞ
+Couldn't reach the Cup. Try again in a moment	カップにつながりませんでした。少ししてからもう一度どうぞ
+Happy peeling!	楽しく皮むきしてね！
+Have a cozy Christmas!	あったかいクリスマスを！
+From one peeler to another.	ピーラー仲間より。
+Happy holidays!	楽しい休日を！
+Spend it on something shiny!	ピカピカのものに使ってね！
+Ho ho ho!	ホーホーホー！
+Thanks for peeling with us!	一緒に皮むきしてくれてありがとう！
+1st	1位
+2nd	2位
+3rd	3位
+4th to 10th	4〜10位
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	クリスマスイブの一日中、60秒Rushのベストスコアが記録されます。クリスマス当日、トップ10に賞品、参加者全員に250 TaterCoin。
+It starts on December 24.	12月24日にスタート。
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	スタート！今日の60秒Rushのベストが記録されます。賞品はクリスマス当日に。
+Play Rush	Rushをプレイ
+Set Rush to 60 seconds in Settings for it to count	記録するには設定でRushを60秒にしてね
+Save your progress to the cloud to take part.	参加するには進行状況をクラウドに保存してね。
+You came #{0}. Your prize: {1} TaterCoins.	あなたは{0}位。賞品：{1} TaterCoin。
+You came #{0} in the Christmas Eve Cup!	クリスマスイブ杯で{0}位！
+Thanks for playing the Christmas Eve Cup!	クリスマスイブ杯への参加ありがとう！
+Here's your prize: {0} TaterCoins. Merry Christmas!	賞品の{0} TaterCoinです。メリークリスマス！
+The Cup is over. Thanks for playing!	カップは終わりました。参加ありがとう！
+The Cup is over. Here's how it ended.	カップは終わりました。結果はこちら。
+No scores yet. Be the first!	まだスコアがありません。一番乗りしよう！
+Secret Santa: a present for you!	シークレットサンタ：プレゼントが届きました！
+Christmas Eve Cup: your prize is waiting	クリスマスイブ杯：賞品を受け取れます

@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	Bu Noel’de soyul
 Peel-a-thon: a reward to claim	Soyma maratonu: alınacak bir ödül var
 Peel-a-thon: {0} potatoes peeled together	Soyma maratonu: birlikte {0} patates
 The Snowflake peeler is yours	Kar Tanesi soyacağı artık senin
+Secret Santa	Gizli Noel Baba
+Christmas Eve Cup	Noel Arifesi Kupası
+A Secret Santa	Bir Gizli Noel Baba
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	Başka bir oyuncu için TaterCoin’lerinden biraz paketle. Noel günü katılan herkes başka birinden gelen, üzerinde adı yazan bir hediye açar.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	Başka bir oyuncu için biraz TaterCoin paketle, Noel’de de başkasından gelen bir hediye aç. Katılmak için ilerlemeni buluta kaydet.
+Wrap {0} TaterCoins	{0} TaterCoin paketle
+You need {0} TaterCoins for that one	Bunun için {0} TaterCoin gerekiyor
+You wrapped {0} TaterCoins	{0} TaterCoin paketledin
+{0} player has joined	{0} oyuncu katıldı
+{0} players have joined	{0} oyuncu katıldı
+{0} player has joined. Presents open on Christmas Day.	{0} oyuncu katıldı. Hediyeler Noel günü açılıyor.
+{0} players have joined. Presents open on Christmas Day.	{0} oyuncu katıldı. Hediyeler Noel günü açılıyor.
+A present for you!	Sana bir hediye var!
+From your Secret Santa	Gizli Noel Baba’ndan
+Open it	Aç
+Opening...	Açılıyor...
+From {0}	{0} gönderdi
+you (it came back)	sen (geri döndü)
+Your present came back	Hediyen geri döndü
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	Zamanında başka kimse katılmadı, işte {0} TaterCoin’in geri. Mutlu Noeller!
+{0} was your Secret Santa!	Gizli Noel Baban {0}!
+{0} They wrapped up {1} TaterCoins for you.	{0} Senin için {1} TaterCoin paketledi.
+Secret Santa is over for this year. See you next Christmas!	Gizli Noel Baba bu yıl için bitti. Gelecek Noel’de görüşürüz!
+Secret Santa is closed for this year	Gizli Noel Baba bu yıl için kapandı
+You've already wrapped a present	Zaten bir hediye paketledin
+Peel 25 potatoes first, then you can join	Önce 25 patates soy, sonra katılabilirsin
+Couldn't join Secret Santa. Try again in a moment	Gizli Noel Baba’ya katılınamadı. Birazdan tekrar dene
+Couldn't reach Secret Santa. Try again in a moment	Gizli Noel Baba’ya ulaşılamadı. Birazdan tekrar dene
+Couldn't reach the Cup. Try again in a moment	Kupaya ulaşılamadı. Birazdan tekrar dene
+Happy peeling!	İyi soymalar!
+Have a cozy Christmas!	Sıcacık bir Noel geçir!
+From one peeler to another.	Bir soyucudan diğerine.
+Happy holidays!	İyi tatiller!
+Spend it on something shiny!	Parlak bir şeye harca!
+Ho ho ho!	Ho ho ho!
+Thanks for peeling with us!	Bizimle soyduğun için teşekkürler!
+1st	1.
+2nd	2.
+3rd	3.
+4th to 10th	4. ile 10.
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	Noel arifesi boyunca en iyi 60 saniyelik Rush skorun sayılır. Noel günü ilk 10 ödül kazanır, oynayan herkes 250 TaterCoin alır.
+It starts on December 24.	24 Aralık’ta başlıyor.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	Başladı! Bugünkü en iyi 60 saniyelik Rush skorun sayılır. Ödüller Noel günü.
+Play Rush	Rush oyna
+Set Rush to 60 seconds in Settings for it to count	Sayılması için Ayarlar’da Rush’ı 60 saniye yap
+Save your progress to the cloud to take part.	Katılmak için ilerlemeni buluta kaydet.
+You came #{0}. Your prize: {1} TaterCoins.	#{0} oldun. Ödülün: {1} TaterCoin.
+You came #{0} in the Christmas Eve Cup!	Noel Arifesi Kupası’nda #{0} oldun!
+Thanks for playing the Christmas Eve Cup!	Noel Arifesi Kupası’na katıldığın için teşekkürler!
+Here's your prize: {0} TaterCoins. Merry Christmas!	İşte ödülün: {0} TaterCoin. Mutlu Noeller!
+The Cup is over. Thanks for playing!	Kupa bitti. Oynadığın için teşekkürler!
+The Cup is over. Here's how it ended.	Kupa bitti. İşte sonuçlar.
+No scores yet. Be the first!	Henüz skor yok. İlk sen ol!
+Secret Santa: a present for you!	Gizli Noel Baba: sana bir hediye var!
+Christmas Eve Cup: your prize is waiting	Noel Arifesi Kupası: ödülün seni bekliyor

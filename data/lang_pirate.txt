@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	Spuds peeled this 
 Peel-a-thon: a reward to claim	Peel-a-thon: booty to claim
 Peel-a-thon: {0} potatoes peeled together	Peel-a-thon: {0} spuds peeled by the crew
 The Snowflake peeler is yours	The Snowflake peeler be yers
+Secret Santa	Secret Santa
+Christmas Eve Cup	Christmas Eve Cup
+A Secret Santa	A Secret Santa
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	Wrap some o’ yer TaterCoins for another sailor. On Christmas Day every hand that joined opens a present from someone else, with their name upon it.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	Wrap some TaterCoins for another sailor, an’ on Christmas Day open a present from someone else. Stash yer progress in the cloud to join.
+Wrap {0} TaterCoins	Wrap {0} TaterCoins
+You need {0} TaterCoins for that one	Ye need {0} TaterCoins for that one
+You wrapped {0} TaterCoins	Ye wrapped {0} TaterCoins
+{0} player has joined	{0} sailor has joined
+{0} players have joined	{0} sailors have joined
+{0} player has joined. Presents open on Christmas Day.	{0} sailor has joined. Presents open on Christmas Day.
+{0} players have joined. Presents open on Christmas Day.	{0} sailors have joined. Presents open on Christmas Day.
+A present for you!	A present for ye!
+From your Secret Santa	From yer Secret Santa
+Open it	Open it
+Opening...	Openin’...
+From {0}	From {0}
+you (it came back)	ye (it came back)
+Your present came back	Yer present came back
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	Nobody else joined in time, so here be yer {0} TaterCoins back. Merry Christmas!
+{0} was your Secret Santa!	{0} were yer Secret Santa!
+{0} They wrapped up {1} TaterCoins for you.	{0} They wrapped up {1} TaterCoins for ye.
+Secret Santa is over for this year. See you next Christmas!	Secret Santa be over this year. See ye next Christmas!
+Secret Santa is closed for this year	Secret Santa be closed this year
+You've already wrapped a present	Ye’ve already wrapped a present
+Peel 25 potatoes first, then you can join	Peel 25 spuds first, then ye can join
+Couldn't join Secret Santa. Try again in a moment	Couldn’t join Secret Santa. Try again in a moment
+Couldn't reach Secret Santa. Try again in a moment	Couldn’t reach Secret Santa. Try again in a moment
+Couldn't reach the Cup. Try again in a moment	Couldn’t reach the Cup. Try again in a moment
+Happy peeling!	Happy peelin’!
+Have a cozy Christmas!	Have a cozy Christmas!
+From one peeler to another.	From one peeler to another.
+Happy holidays!	Happy holidays!
+Spend it on something shiny!	Spend it on somethin’ shiny!
+Ho ho ho!	Yo ho ho!
+Thanks for peeling with us!	Thanks for peelin’ with us!
+1st	1st
+2nd	2nd
+3rd	3rd
+4th to 10th	4th to 10th
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	All day on Christmas Eve, yer best 60-second Rush counts. On Christmas Day the top 10 win booty, an’ every hand that played gets 250 TaterCoins.
+It starts on December 24.	It starts on December 24.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	It be on! Yer best 60-second Rush today counts. Booty on Christmas Day.
+Play Rush	Play Rush
+Set Rush to 60 seconds in Settings for it to count	Set Rush to 60 seconds in Settings for it to count
+Save your progress to the cloud to take part.	Stash yer progress in the cloud to take part.
+You came #{0}. Your prize: {1} TaterCoins.	Ye came #{0}. Yer booty: {1} TaterCoins.
+You came #{0} in the Christmas Eve Cup!	Ye came #{0} in the Christmas Eve Cup!
+Thanks for playing the Christmas Eve Cup!	Thanks for playin’ the Christmas Eve Cup!
+Here's your prize: {0} TaterCoins. Merry Christmas!	Here be yer booty: {0} TaterCoins. Merry Christmas!
+The Cup is over. Thanks for playing!	The Cup be over. Thanks for playin’!
+The Cup is over. Here's how it ended.	The Cup be over. Here’s how it ended.
+No scores yet. Be the first!	No scores yet. Be the first!
+Secret Santa: a present for you!	Secret Santa: a present for ye!
+Christmas Eve Cup: your prize is waiting	Christmas Eve Cup: yer booty awaits

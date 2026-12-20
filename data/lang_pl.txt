@@ -2052,3 +2052,60 @@ Potatoes peeled this Christmas, from December 1 to January 5.	Ziemniaki obrane w
 Peel-a-thon: a reward to claim	Obieraton: nagroda do odebrania
 Peel-a-thon: {0} potatoes peeled together	Obieraton: razem obrano {0} ziemniaków
 The Snowflake peeler is yours	Obieraczka Śnieżynka jest twoja
+Secret Santa	Tajemniczy Mikołaj
+Christmas Eve Cup	Wigilijny Puchar
+A Secret Santa	Tajemniczy Mikołaj
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	Zapakuj trochę swoich TaterCoins dla innego gracza. W Boże Narodzenie każdy, kto dołączył, otwiera prezent od kogoś innego, z jego imieniem.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	Zapakuj trochę TaterCoins dla innego gracza, a w Boże Narodzenie otwórz prezent od kogoś innego. Zapisz postęp w chmurze, żeby dołączyć.
+Wrap {0} TaterCoins	Zapakuj {0} TaterCoins
+You need {0} TaterCoins for that one	Na to potrzebujesz {0} TaterCoins
+You wrapped {0} TaterCoins	Zapakowałeś {0} TaterCoins
+{0} player has joined	Dołączył {0} gracz
+{0} players have joined	Dołączyło {0} graczy
+{0} players have joined#few	Dołączyło {0} graczy
+{0} player has joined. Presents open on Christmas Day.	Dołączył {0} gracz. Prezenty otwieramy w Boże Narodzenie.
+{0} players have joined. Presents open on Christmas Day.	Dołączyło {0} graczy. Prezenty otwieramy w Boże Narodzenie.
+{0} players have joined. Presents open on Christmas Day.#few	Dołączyło {0} graczy. Prezenty otwieramy w Boże Narodzenie.
+A present for you!	Prezent dla ciebie!
+From your Secret Santa	Od twojego Tajemniczego Mikołaja
+Open it	Otwórz
+Opening...	Otwieranie...
+From {0}	Od {0}
+you (it came back)	ciebie (wrócił)
+Your present came back	Twój prezent wrócił
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	Nikt inny nie dołączył na czas, więc oddajemy ci {0} TaterCoins. Wesołych Świąt!
+{0} was your Secret Santa!	{0} był twoim Tajemniczym Mikołajem!
+{0} They wrapped up {1} TaterCoins for you.	{0} Zapakował dla ciebie {1} TaterCoins.
+Secret Santa is over for this year. See you next Christmas!	Tajemniczy Mikołaj w tym roku już się skończył. Do zobaczenia za rok!
+Secret Santa is closed for this year	Zapisy na Tajemniczego Mikołaja są już zamknięte
+You've already wrapped a present	Już zapakowałeś prezent
+Peel 25 potatoes first, then you can join	Najpierw obierz 25 ziemniaków, potem możesz dołączyć
+Couldn't join Secret Santa. Try again in a moment	Nie udało się dołączyć. Spróbuj za chwilę
+Couldn't reach Secret Santa. Try again in a moment	Brak połączenia z Tajemniczym Mikołajem. Spróbuj za chwilę
+Couldn't reach the Cup. Try again in a moment	Brak połączenia z Pucharem. Spróbuj za chwilę
+Happy peeling!	Miłego obierania!
+Have a cozy Christmas!	Przytulnych Świąt!
+From one peeler to another.	Od obieracza dla obieracza.
+Happy holidays!	Wesołych świąt!
+Spend it on something shiny!	Wydaj je na coś błyszczącego!
+Ho ho ho!	Ho ho ho!
+Thanks for peeling with us!	Dzięki, że obierasz z nami!
+1st	1.
+2nd	2.
+3rd	3.
+4th to 10th	4. do 10.
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	Przez całą Wigilię liczy się twój najlepszy 60-sekundowy Rush. W Boże Narodzenie pierwsza dziesiątka wygrywa nagrody, a każdy, kto grał, dostaje 250 TaterCoins.
+It starts on December 24.	Startuje 24 grudnia.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	Startujemy! Liczy się twój dzisiejszy najlepszy 60-sekundowy Rush. Nagrody w Boże Narodzenie.
+Play Rush	Zagraj w Rush
+Set Rush to 60 seconds in Settings for it to count	Ustaw Rush na 60 sekund w Ustawieniach, żeby się liczył
+Save your progress to the cloud to take part.	Zapisz postęp w chmurze, żeby wziąć udział.
+You came #{0}. Your prize: {1} TaterCoins.	Zająłeś #{0}. Nagroda: {1} TaterCoins.
+You came #{0} in the Christmas Eve Cup!	Zająłeś #{0} w Wigilijnym Pucharze!
+Thanks for playing the Christmas Eve Cup!	Dzięki za grę w Wigilijnym Pucharze!
+Here's your prize: {0} TaterCoins. Merry Christmas!	Oto twoja nagroda: {0} TaterCoins. Wesołych Świąt!
+The Cup is over. Thanks for playing!	Puchar się skończył. Dzięki za grę!
+The Cup is over. Here's how it ended.	Puchar się skończył. Oto wyniki.
+No scores yet. Be the first!	Jeszcze nie ma wyników. Bądź pierwszy!
+Secret Santa: a present for you!	Tajemniczy Mikołaj: prezent dla ciebie!
+Christmas Eve Cup: your prize is waiting	Wigilijny Puchar: nagroda czeka

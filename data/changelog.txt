@@ -1,6 +1,14 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 50 | Dec 20, 2026
+- New: Secret Santa, on the Christmas page. Until Christmas Eve, wrap 100, 250, 500 or 1,000 of your TaterCoins with a note for another player.
+- On Christmas Day everyone who joined opens a present from someone else, with their name on it. (Secret Santa needs a cloud save.)
+- New: the Christmas Eve Cup. All day on December 24 your best 60-second Rush counts.
+- The Cup's top 10 win 5,000, 3,000, 2,000 or 1,000 TaterCoins on Christmas Day, and everyone who played gets 250.
+- The Christmas banner tells you when a present or a prize is waiting.
+- All of it is in every language.
+
 == 49 | Dec 20, 2026
 - The leaderboard has a new look: the top 3 stand on a podium with their pictures and medals, and everyone else is in one tidy list.
 - Your own place on the leaderboard is easier to find, and if you're not in the top 25 your place stays at the bottom.

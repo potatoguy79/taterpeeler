@@ -2052,3 +2052,60 @@ Potatoes peeled this Christmas, from December 1 to January 5.	Картофель
 Peel-a-thon: a reward to claim	Чистомарафон: награда ждёт
 Peel-a-thon: {0} potatoes peeled together	Чистомарафон: вместе почищено {0}
 The Snowflake peeler is yours	Овощечистка «Снежинка» теперь твоя
+Secret Santa	Тайный Санта
+Christmas Eve Cup	Кубок сочельника
+A Secret Santa	Тайный Санта
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	Упакуй немного своих TaterCoins для другого игрока. В Рождество каждый участник откроет подарок от кого-то другого, с его именем.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	Упакуй немного TaterCoins для другого игрока, а в Рождество открой подарок от кого-то ещё. Чтобы участвовать, сохрани прогресс в облаке.
+Wrap {0} TaterCoins	Упаковать {0} TaterCoins
+You need {0} TaterCoins for that one	Для этого нужно {0} TaterCoins
+You wrapped {0} TaterCoins	Ты упаковал {0} TaterCoins
+{0} player has joined	Участвует {0} игрок
+{0} players have joined	Участвует {0} игроков
+{0} players have joined#few	Участвуют {0} игрока
+{0} player has joined. Presents open on Christmas Day.	Участвует {0} игрок. Подарки откроются в Рождество.
+{0} players have joined. Presents open on Christmas Day.	Участвует {0} игроков. Подарки откроются в Рождество.
+{0} players have joined. Presents open on Christmas Day.#few	Участвуют {0} игрока. Подарки откроются в Рождество.
+A present for you!	Подарок для тебя!
+From your Secret Santa	От твоего Тайного Санты
+Open it	Открыть
+Opening...	Открываем...
+From {0}	От {0}
+you (it came back)	тебя (он вернулся)
+Your present came back	Твой подарок вернулся
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	Больше никто не успел присоединиться, так что вот твои {0} TaterCoins обратно. С Рождеством!
+{0} was your Secret Santa!	{0} — твой Тайный Санта!
+{0} They wrapped up {1} TaterCoins for you.	{0} Тебе упаковали {1} TaterCoins.
+Secret Santa is over for this year. See you next Christmas!	Тайный Санта в этом году закончился. До следующего Рождества!
+Secret Santa is closed for this year	Запись на Тайного Санту закрыта
+You've already wrapped a present	Ты уже упаковал подарок
+Peel 25 potatoes first, then you can join	Сначала почисти 25 картофелин, и можно будет участвовать
+Couldn't join Secret Santa. Try again in a moment	Не получилось присоединиться. Попробуй чуть позже
+Couldn't reach Secret Santa. Try again in a moment	Тайный Санта не отвечает. Попробуй чуть позже
+Couldn't reach the Cup. Try again in a moment	Кубок не отвечает. Попробуй чуть позже
+Happy peeling!	Приятной чистки!
+Have a cozy Christmas!	Уютного Рождества!
+From one peeler to another.	От одного чистильщика другому.
+Happy holidays!	С праздниками!
+Spend it on something shiny!	Потрать на что-нибудь блестящее!
+Ho ho ho!	Хо-хо-хо!
+Thanks for peeling with us!	Спасибо, что чистишь с нами!
+1st	1-е
+2nd	2-е
+3rd	3-е
+4th to 10th	4–10-е
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	Весь сочельник засчитывается твой лучший 60-секундный Rush. В Рождество первая десятка получит призы, а все участники — по 250 TaterCoins.
+It starts on December 24.	Начнётся 24 декабря.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	Началось! Сегодня засчитывается твой лучший 60-секундный Rush. Призы в Рождество.
+Play Rush	Играть в Rush
+Set Rush to 60 seconds in Settings for it to count	Чтобы засчиталось, поставь Rush на 60 секунд в настройках
+Save your progress to the cloud to take part.	Чтобы участвовать, сохрани прогресс в облаке.
+You came #{0}. Your prize: {1} TaterCoins.	Ты занял #{0}. Твой приз: {1} TaterCoins.
+You came #{0} in the Christmas Eve Cup!	Ты занял #{0} в Кубке сочельника!
+Thanks for playing the Christmas Eve Cup!	Спасибо за участие в Кубке сочельника!
+Here's your prize: {0} TaterCoins. Merry Christmas!	Вот твой приз: {0} TaterCoins. С Рождеством!
+The Cup is over. Thanks for playing!	Кубок окончен. Спасибо за игру!
+The Cup is over. Here's how it ended.	Кубок окончен. Вот итоги.
+No scores yet. Be the first!	Пока нет результатов. Будь первым!
+Secret Santa: a present for you!	Тайный Санта: подарок для тебя!
+Christmas Eve Cup: your prize is waiting	Кубок сочельника: приз ждёт тебя

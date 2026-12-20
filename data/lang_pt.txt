@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	Batatas descascada
 Peel-a-thon: a reward to claim	Descascatona: uma recompensa para resgatar
 Peel-a-thon: {0} potatoes peeled together	Descascatona: {0} batatas descascadas juntos
 The Snowflake peeler is yours	O descascador Floco de Neve é seu
+Secret Santa	Amigo secreto
+Christmas Eve Cup	Taça da Véspera de Natal
+A Secret Santa	Um amigo secreto
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	Embrulhe algumas das suas TaterCoins para outro jogador. No dia de Natal, todos que participaram abrem um presente de outra pessoa, com o nome dela.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	Embrulhe algumas TaterCoins para outro jogador e, no Natal, abra um presente de outra pessoa. Salve seu progresso na nuvem para participar.
+Wrap {0} TaterCoins	Embrulhar {0} TaterCoins
+You need {0} TaterCoins for that one	Você precisa de {0} TaterCoins para esse
+You wrapped {0} TaterCoins	Você embrulhou {0} TaterCoins
+{0} player has joined	{0} jogador participou
+{0} players have joined	{0} jogadores participaram
+{0} player has joined. Presents open on Christmas Day.	{0} jogador participou. Os presentes abrem no dia de Natal.
+{0} players have joined. Presents open on Christmas Day.	{0} jogadores participaram. Os presentes abrem no dia de Natal.
+A present for you!	Um presente para você!
+From your Secret Santa	Do seu amigo secreto
+Open it	Abrir
+Opening...	Abrindo...
+From {0}	De {0}
+you (it came back)	você (ele voltou)
+Your present came back	Seu presente voltou
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	Ninguém mais participou a tempo, então aqui estão suas {0} TaterCoins de volta. Feliz Natal!
+{0} was your Secret Santa!	{0} era seu amigo secreto!
+{0} They wrapped up {1} TaterCoins for you.	{0} Embrulhou {1} TaterCoins para você.
+Secret Santa is over for this year. See you next Christmas!	O amigo secreto acabou este ano. Até o próximo Natal!
+Secret Santa is closed for this year	O amigo secreto está fechado este ano
+You've already wrapped a present	Você já embrulhou um presente
+Peel 25 potatoes first, then you can join	Descasque 25 batatas primeiro e depois participe
+Couldn't join Secret Santa. Try again in a moment	Não foi possível participar do amigo secreto. Tente de novo daqui a pouco
+Couldn't reach Secret Santa. Try again in a moment	Não foi possível conectar ao amigo secreto. Tente de novo daqui a pouco
+Couldn't reach the Cup. Try again in a moment	Não foi possível conectar à Taça. Tente de novo daqui a pouco
+Happy peeling!	Boas descascadas!
+Have a cozy Christmas!	Tenha um Natal aconchegante!
+From one peeler to another.	De um descascador para outro.
+Happy holidays!	Boas festas!
+Spend it on something shiny!	Gaste em algo brilhante!
+Ho ho ho!	Ho ho ho!
+Thanks for peeling with us!	Obrigado por descascar com a gente!
+1st	1º
+2nd	2º
+3rd	3º
+4th to 10th	4º ao 10º
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	Durante toda a véspera de Natal, conta o seu melhor Rush de 60 segundos. No dia de Natal, os 10 primeiros ganham prêmios e todos que jogaram recebem 250 TaterCoins.
+It starts on December 24.	Começa em 24 de dezembro.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	Começou! Hoje conta o seu melhor Rush de 60 segundos. Prêmios no dia de Natal.
+Play Rush	Jogar Rush
+Set Rush to 60 seconds in Settings for it to count	Defina o Rush para 60 segundos nas Configurações para contar
+Save your progress to the cloud to take part.	Salve seu progresso na nuvem para participar.
+You came #{0}. Your prize: {1} TaterCoins.	Você ficou em #{0}. Seu prêmio: {1} TaterCoins.
+You came #{0} in the Christmas Eve Cup!	Você ficou em #{0} na Taça da Véspera de Natal!
+Thanks for playing the Christmas Eve Cup!	Obrigado por jogar a Taça da Véspera de Natal!
+Here's your prize: {0} TaterCoins. Merry Christmas!	Aqui está seu prêmio: {0} TaterCoins. Feliz Natal!
+The Cup is over. Thanks for playing!	A Taça acabou. Obrigado por jogar!
+The Cup is over. Here's how it ended.	A Taça acabou. Veja como terminou.
+No scores yet. Be the first!	Ainda não há pontuações. Seja o primeiro!
+Secret Santa: a present for you!	Amigo secreto: um presente para você!
+Christmas Eve Cup: your prize is waiting	Taça da Véspera de Natal: seu prêmio está esperando

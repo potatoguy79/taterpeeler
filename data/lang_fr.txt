@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	Pommes de terre é
 Peel-a-thon: a reward to claim	Épluch-a-thon : une récompense à récupérer
 Peel-a-thon: {0} potatoes peeled together	Épluch-a-thon : {0} pommes de terre épluchées ensemble
 The Snowflake peeler is yours	L’économe Flocon est à toi
+Secret Santa	Père Noël secret
+Christmas Eve Cup	Coupe du réveillon
+A Secret Santa	Un Père Noël secret
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	Emballe quelques-unes de tes TaterCoins pour un autre joueur. Le jour de Noël, tous les participants ouvrent un cadeau de quelqu’un d’autre, avec son nom dessus.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	Emballe quelques TaterCoins pour un autre joueur, et ouvre à Noël un cadeau de quelqu’un d’autre. Sauvegarde ta progression dans le cloud pour participer.
+Wrap {0} TaterCoins	Emballer {0} TaterCoins
+You need {0} TaterCoins for that one	Il te faut {0} TaterCoins pour celui-là
+You wrapped {0} TaterCoins	Tu as emballé {0} TaterCoins
+{0} player has joined	{0} joueur participe
+{0} players have joined	{0} joueurs participent
+{0} player has joined. Presents open on Christmas Day.	{0} joueur participe. Les cadeaux s’ouvrent le jour de Noël.
+{0} players have joined. Presents open on Christmas Day.	{0} joueurs participent. Les cadeaux s’ouvrent le jour de Noël.
+A present for you!	Un cadeau pour toi !
+From your Secret Santa	De ton Père Noël secret
+Open it	L’ouvrir
+Opening...	Ouverture...
+From {0}	De {0}
+you (it came back)	toi (il est revenu)
+Your present came back	Ton cadeau est revenu
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	Personne d’autre n’a participé à temps, alors voici tes {0} TaterCoins. Joyeux Noël !
+{0} was your Secret Santa!	{0} était ton Père Noël secret !
+{0} They wrapped up {1} TaterCoins for you.	{0} Il t’a emballé {1} TaterCoins.
+Secret Santa is over for this year. See you next Christmas!	Le Père Noël secret est fini pour cette année. À Noël prochain !
+Secret Santa is closed for this year	Le Père Noël secret est fermé pour cette année
+You've already wrapped a present	Tu as déjà emballé un cadeau
+Peel 25 potatoes first, then you can join	Épluche d’abord 25 pommes de terre, puis tu pourras participer
+Couldn't join Secret Santa. Try again in a moment	Impossible de rejoindre le Père Noël secret. Réessaie dans un instant
+Couldn't reach Secret Santa. Try again in a moment	Le Père Noël secret est injoignable. Réessaie dans un instant
+Couldn't reach the Cup. Try again in a moment	La Coupe est injoignable. Réessaie dans un instant
+Happy peeling!	Bon épluchage !
+Have a cozy Christmas!	Passe un Noël douillet !
+From one peeler to another.	D’un éplucheur à un autre.
+Happy holidays!	Joyeuses fêtes !
+Spend it on something shiny!	Dépense-le pour quelque chose de brillant !
+Ho ho ho!	Oh oh oh !
+Thanks for peeling with us!	Merci d’éplucher avec nous !
+1st	1er
+2nd	2e
+3rd	3e
+4th to 10th	4e à 10e
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	Toute la journée du réveillon, ton meilleur Rush de 60 secondes compte. Le jour de Noël, les 10 premiers gagnent des prix et tous ceux qui ont joué reçoivent 250 TaterCoins.
+It starts on December 24.	Ça commence le 24 décembre.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	C’est parti ! Ton meilleur Rush de 60 secondes aujourd’hui compte. Prix le jour de Noël.
+Play Rush	Jouer au Rush
+Set Rush to 60 seconds in Settings for it to count	Règle le Rush sur 60 secondes dans les Réglages pour qu’il compte
+Save your progress to the cloud to take part.	Sauvegarde ta progression dans le cloud pour participer.
+You came #{0}. Your prize: {1} TaterCoins.	Tu es #{0}. Ton prix : {1} TaterCoins.
+You came #{0} in the Christmas Eve Cup!	Tu es #{0} à la Coupe du réveillon !
+Thanks for playing the Christmas Eve Cup!	Merci d’avoir joué la Coupe du réveillon !
+Here's your prize: {0} TaterCoins. Merry Christmas!	Voici ton prix : {0} TaterCoins. Joyeux Noël !
+The Cup is over. Thanks for playing!	La Coupe est terminée. Merci d’avoir joué !
+The Cup is over. Here's how it ended.	La Coupe est terminée. Voici le résultat.
+No scores yet. Be the first!	Pas encore de scores. Sois le premier !
+Secret Santa: a present for you!	Père Noël secret : un cadeau pour toi !
+Christmas Eve Cup: your prize is waiting	Coupe du réveillon : ton prix t’attend

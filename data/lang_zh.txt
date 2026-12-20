@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	这个圣诞节削
 Peel-a-thon: a reward to claim	削皮马拉松：有奖励可领
 Peel-a-thon: {0} potatoes peeled together	削皮马拉松：大家一起削了{0}个
 The Snowflake peeler is yours	雪花削皮器归你了
+Secret Santa	神秘圣诞老人
+Christmas Eve Cup	平安夜杯
+A Secret Santa	一位神秘圣诞老人
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	把一些 TaterCoins 包起来送给另一位玩家。圣诞节当天，每个参加的人都会拆开别人送的礼物，上面写着送礼人的名字。
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	把一些 TaterCoins 包起来送给另一位玩家，圣诞节再拆开别人送你的礼物。把进度保存到云端才能参加。
+Wrap {0} TaterCoins	包 {0} 个 TaterCoins
+You need {0} TaterCoins for that one	这个需要 {0} 个 TaterCoins
+You wrapped {0} TaterCoins	你包了 {0} 个 TaterCoins
+{0} player has joined	已有 {0} 位玩家参加
+{0} players have joined	已有 {0} 位玩家参加
+{0} player has joined. Presents open on Christmas Day.	已有 {0} 位玩家参加。礼物在圣诞节当天打开。
+{0} players have joined. Presents open on Christmas Day.	已有 {0} 位玩家参加。礼物在圣诞节当天打开。
+A present for you!	有你的礼物！
+From your Secret Santa	来自你的神秘圣诞老人
+Open it	拆开
+Opening...	正在拆开...
+From {0}	来自 {0}
+you (it came back)	你自己（退回来了）
+Your present came back	你的礼物退回来了
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	没有其他人及时参加，这 {0} 个 TaterCoins 退还给你。圣诞快乐！
+{0} was your Secret Santa!	{0} 是你的神秘圣诞老人！
+{0} They wrapped up {1} TaterCoins for you.	{0} 为你包了 {1} 个 TaterCoins。
+Secret Santa is over for this year. See you next Christmas!	今年的神秘圣诞老人结束了。明年圣诞节见！
+Secret Santa is closed for this year	今年的神秘圣诞老人已截止
+You've already wrapped a present	你已经包好礼物了
+Peel 25 potatoes first, then you can join	先削 25 个土豆才能参加
+Couldn't join Secret Santa. Try again in a moment	没能加入神秘圣诞老人，请稍后再试
+Couldn't reach Secret Santa. Try again in a moment	连不上神秘圣诞老人，请稍后再试
+Couldn't reach the Cup. Try again in a moment	连不上杯赛，请稍后再试
+Happy peeling!	削皮快乐！
+Have a cozy Christmas!	祝你有个温馨的圣诞节！
+From one peeler to another.	一个削皮人送给另一个削皮人。
+Happy holidays!	节日快乐！
+Spend it on something shiny!	拿去买点闪亮的东西吧！
+Ho ho ho!	吼吼吼！
+Thanks for peeling with us!	谢谢你和我们一起削皮！
+1st	第1名
+2nd	第2名
+3rd	第3名
+4th to 10th	第4至10名
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	平安夜全天，你最好的 60 秒 Rush 成绩都算数。圣诞节当天前 10 名获得奖品，所有参加的人都能得到 250 个 TaterCoins。
+It starts on December 24.	12月24日开始。
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	开始了！今天你最好的 60 秒 Rush 成绩算数。圣诞节发奖。
+Play Rush	玩 Rush
+Set Rush to 60 seconds in Settings for it to count	在设置里把 Rush 设为 60 秒才算数
+Save your progress to the cloud to take part.	把进度保存到云端才能参加。
+You came #{0}. Your prize: {1} TaterCoins.	你获得第{0}名。奖品：{1} 个 TaterCoins。
+You came #{0} in the Christmas Eve Cup!	你在平安夜杯获得第{0}名！
+Thanks for playing the Christmas Eve Cup!	谢谢你参加平安夜杯！
+Here's your prize: {0} TaterCoins. Merry Christmas!	这是你的奖品：{0} 个 TaterCoins。圣诞快乐！
+The Cup is over. Thanks for playing!	杯赛结束了。谢谢参加！
+The Cup is over. Here's how it ended.	杯赛结束了。最终结果如下。
+No scores yet. Be the first!	还没有成绩。来做第一个吧！
+Secret Santa: a present for you!	神秘圣诞老人：有你的礼物！
+Christmas Eve Cup: your prize is waiting	平安夜杯：你的奖品在等你

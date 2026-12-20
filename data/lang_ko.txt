@@ -2027,3 +2027,58 @@ Potatoes peeled this Christmas, from December 1 to January 5.	이번 크리스�
 Peel-a-thon: a reward to claim	다 함께 껍질 까기: 받을 보상이 있어요
 Peel-a-thon: {0} potatoes peeled together	다 함께 껍질 까기: 함께 {0}개
 The Snowflake peeler is yours	눈송이 필러를 얻었어요
+Secret Santa	시크릿 산타
+Christmas Eve Cup	크리스마스 이브 컵
+A Secret Santa	시크릿 산타
+Wrap some of your TaterCoins for another player. On Christmas Day everyone who joined opens a present from someone else, with their name on it.	TaterCoin을 포장해서 다른 플레이어에게 선물하세요. 크리스마스 당일, 참여한 모두가 다른 사람의 선물을 열어요. 보낸 사람 이름도 함께요.
+Wrap some of your TaterCoins for another player, and on Christmas Day open a present from someone else. Save your progress to the cloud to join.	TaterCoin을 포장해 다른 플레이어에게 보내고, 크리스마스에 다른 사람의 선물을 열어 보세요. 참여하려면 진행 상황을 클라우드에 저장하세요.
+Wrap {0} TaterCoins	{0} TaterCoin 포장하기
+You need {0} TaterCoins for that one	그건 {0} TaterCoin이 필요해요
+You wrapped {0} TaterCoins	{0} TaterCoin을 포장했어요
+{0} player has joined	{0}명이 참여했어요
+{0} players have joined	{0}명이 참여했어요
+{0} player has joined. Presents open on Christmas Day.	{0}명이 참여했어요. 선물은 크리스마스 당일에 열려요.
+{0} players have joined. Presents open on Christmas Day.	{0}명이 참여했어요. 선물은 크리스마스 당일에 열려요.
+A present for you!	선물이 도착했어요!
+From your Secret Santa	시크릿 산타가 보냈어요
+Open it	열어 보기
+Opening...	여는 중...
+From {0}	{0} 님이 보냄
+you (it came back)	나 (다시 돌아왔어요)
+Your present came back	선물이 돌아왔어요
+Nobody else joined in time, so here are your {0} TaterCoins back. Merry Christmas!	제때 참여한 사람이 없어서 {0} TaterCoin을 돌려드려요. 메리 크리스마스!
+{0} was your Secret Santa!	{0} 님이 시크릿 산타였어요!
+{0} They wrapped up {1} TaterCoins for you.	{0} {1} TaterCoin을 포장해 줬어요.
+Secret Santa is over for this year. See you next Christmas!	올해 시크릿 산타는 끝났어요. 내년 크리스마스에 만나요!
+Secret Santa is closed for this year	올해 시크릿 산타는 마감됐어요
+You've already wrapped a present	이미 선물을 포장했어요
+Peel 25 potatoes first, then you can join	감자 25개를 먼저 까면 참여할 수 있어요
+Couldn't join Secret Santa. Try again in a moment	시크릿 산타에 참여하지 못했어요. 잠시 후 다시 해 보세요
+Couldn't reach Secret Santa. Try again in a moment	시크릿 산타에 연결하지 못했어요. 잠시 후 다시 해 보세요
+Couldn't reach the Cup. Try again in a moment	컵에 연결하지 못했어요. 잠시 후 다시 해 보세요
+Happy peeling!	즐겁게 껍질 까요!
+Have a cozy Christmas!	포근한 크리스마스 보내요!
+From one peeler to another.	껍질 까는 사람이 껍질 까는 사람에게.
+Happy holidays!	즐거운 연휴 보내요!
+Spend it on something shiny!	반짝이는 데 써요!
+Ho ho ho!	호호호!
+Thanks for peeling with us!	함께 껍질 까 줘서 고마워요!
+1st	1위
+2nd	2위
+3rd	3위
+4th to 10th	4~10위
+All day on Christmas Eve, your best 60-second Rush counts. On Christmas Day the top 10 win prizes, and everyone who played gets 250 TaterCoins.	크리스마스 이브 하루 동안 60초 Rush 최고 점수가 기록돼요. 크리스마스 당일 상위 10명이 상품을 받고, 참여한 모두가 250 TaterCoin을 받아요.
+It starts on December 24.	12월 24일에 시작해요.
+It's on! Your best 60-second Rush today counts. Prizes on Christmas Day.	시작했어요! 오늘 60초 Rush 최고 점수가 기록돼요. 상품은 크리스마스 당일에.
+Play Rush	Rush 하기
+Set Rush to 60 seconds in Settings for it to count	기록되려면 설정에서 Rush를 60초로 맞추세요
+Save your progress to the cloud to take part.	참여하려면 진행 상황을 클라우드에 저장하세요.
+You came #{0}. Your prize: {1} TaterCoins.	{0}위를 했어요. 상품: {1} TaterCoin.
+You came #{0} in the Christmas Eve Cup!	크리스마스 이브 컵에서 {0}위!
+Thanks for playing the Christmas Eve Cup!	크리스마스 이브 컵에 참여해 줘서 고마워요!
+Here's your prize: {0} TaterCoins. Merry Christmas!	상품 {0} TaterCoin이에요. 메리 크리스마스!
+The Cup is over. Thanks for playing!	컵이 끝났어요. 참여해 줘서 고마워요!
+The Cup is over. Here's how it ended.	컵이 끝났어요. 결과는 이래요.
+No scores yet. Be the first!	아직 점수가 없어요. 첫 번째가 되어 보세요!
+Secret Santa: a present for you!	시크릿 산타: 선물이 도착했어요!
+Christmas Eve Cup: your prize is waiting	크리스마스 이브 컵: 상품이 기다려요
