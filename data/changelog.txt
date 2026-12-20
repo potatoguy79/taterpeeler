@@ -1,6 +1,13 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 53 | Dec 20, 2026
+- New: New Year's Eve. On December 31 the Christmas banner counts down the hours to the new year.
+- In the last minute of the year, a countdown fills the middle of the menu, with the last ten seconds in big numbers.
+- At midnight: fireworks over the kitchen, "Happy New Year!", and 2,027 TaterCoins. If you open the game later, up to January 6, you get them then.
+- It goes by your own device's clock, wherever you are.
+- Fixed: on the Christmas banner, the 12 Days of Christmas line would have been cut off from Christmas Day.
+
 == 52 | Dec 20, 2026
 - New: ornaments. While it's Christmas, some potatoes have an ornament on them. There are 12 to find, and the golden potato is always the last.
 - Your ornaments are kept in a box on the Christmas page. Tap one to see its name.

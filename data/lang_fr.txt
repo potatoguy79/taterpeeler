@@ -2100,3 +2100,9 @@ Potato ornament	Décoration patate
 Icicle	Glaçon
 Plum and gold	Prune et or
 Golden potato	Patate dorée
+Counting down to {0}	Compte à rebours jusqu’à {0}
+{0} until {1}	Encore {0} avant {1}
+{0} minute until {1}	Encore {0} minute avant {1}
+{0} minutes until {1}	Encore {0} minutes avant {1}
+Happy New Year {0}!	Bonne année {0} !
+Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	Voici {0} TaterCoins pour bien commencer {1}. Merci d’éplucher avec nous !
