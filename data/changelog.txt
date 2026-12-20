@@ -1,6 +1,18 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 56 | Dec 20, 2026
+- Fixed: replies in Messages weren't sending, and some conversations wouldn't load their messages. Both work now.
+- Fixed: conversations moved over from the old messages all said "1m ago". They show their real time again.
+- At Christmas, a little Santa stands above the version number in place of the car. Tap him: "Ho ho ho!" and a present of 10 TaterCoins (up to 100 each Christmas).
+- New: send a friend a gift. Open their portfolio, tap Send a gift and pick something from the shop. It reaches them with your name on it.
+- New in the shop's Profile tab: portfolio banners, photo frames, and Bronze, Silver and Gold Potato trophies for your trophy shelf.
+- Your portfolio shows your banner, your photo frame and your trophy shelf to everyone who opens it.
+- Seeds: each seed now counts for exactly one potato, whatever comes out, and never gives an event potato.
+- While you peel a potato that grew from a seed, it says so under its name, with how many seeds are left.
+- The Thanksgiving switch in Settings only shows in November now (and the Christmas one only at Christmas).
+- Fixed: on phones and tablets, peel trails came out of the top of the screen. They follow your finger now.
+
 == 55 | Dec 20, 2026
 - The shop is much bigger, with new tabs for Peelers, Trails, Hats, Boards, Seeds and Knives.
 - New: three legendary peelers to buy, Obsidian, Aurora and Royal, each with a wider blade than the last.

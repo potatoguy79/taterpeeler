@@ -2222,3 +2222,61 @@ Your next potato is Legendary or better.	下一个土豆是传说或更好。
 {0} planted. Go peel!	{0}已种下。去削吧！
 {0} seeded potato still to come	还有 {0} 个种子土豆
 {0} seeded potatoes still to come	还有 {0} 个种子土豆
+Sunset	日落
+Orange into pink, with the sun going down.	太阳落山时，橙色渐变成粉色。
+Red and white, like a candy cane.	红白相间，像拐杖糖。
+Night sky	夜空
+Deep blue, stars and a moon.	深蓝色，星星和月亮。
+The northern lights, rippling.	摇曳的北极光。
+Gold leaf	金箔
+Black lacquer with gold flecks.	撒着金点的黑漆。
+Gold ring	金环
+A gold ring round your photo.	照片周围的一圈金环。
+Holly	冬青
+A wreath of holly round your photo.	照片周围的冬青花环。
+Neon	霓虹
+A glowing neon ring.	发光的霓虹环。
+A ring of sparkling diamonds.	一圈闪闪发光的钻石。
+Bronze Potato	铜土豆
+A bronze potato on a marble stand, on your portfolio for everyone to see.	大理石底座上的铜土豆，放在你的主页上，人人可见。
+Silver Potato	银土豆
+A silver potato on a marble stand, on your portfolio for everyone to see.	大理石底座上的银土豆，放在你的主页上，人人可见。
+Gold Potato	金土豆
+A solid gold potato on a marble stand. The rarest thing in TaterPeeler.	大理石底座上的纯金土豆。TaterPeeler 里最稀有的东西。
+Your trophy shelf	你的奖杯架
+Trophy shelf	奖杯架
+Portfolio banners	主页横幅
+The band across the top of your portfolio. Everyone who opens it sees it.	你主页顶部的横幅，打开的人都能看到。
+Your colour	你的颜色
+Photo frames	相框
+A frame round your photo on your portfolio.	主页上照片周围的相框。
+No frame	无相框
+For the richest peelers: a trophy that stands on your portfolio for everyone to see.	献给最富有的削皮高手：放在主页上人人可见的奖杯。
+On your shelf	已在架上
+a gift	一份礼物
+{0} is on its way to {1}	{0} 正在送往 {1}
+They already have that one	对方已经有了
+You can only send gifts to friends	只能给好友送礼物
+That's a lot of gifts. Try again later	礼物太多了，稍后再试
+You don't have enough TaterCoins for that one	TaterCoins 不够
+Pick something from the shop for {0}. It's theirs the next time they open the game, with your name on it.	在商店里为 {0} 挑一样东西。对方下次打开游戏时就会收到，上面写着你的名字。
+Finish	涂装
+Legendary peeler	传说削皮器
+Peel trail	削皮拖尾
+TaterMaster hat	TaterMaster 帽子
+Banner	横幅
+Photo frame	相框
+Trophy	奖杯
+Send {0} to {1}?	把 {0} 送给 {1}？
+It costs {0} TaterCoins.	需要 {0} TaterCoins。
+Send it	送出
+A gift for {0}	送给 {0} 的礼物
+A friend	一位好友
+{0} sent you a gift!	{0} 给你送了一份礼物！
+{0} is yours. Find it in the shop.	{0} 归你了，去商店里看看。
+{0} things are yours. Find them in the shop.	{0} 样东西归你了，去商店里看看。
+Send a gift	送礼物
+Something from the shop, with your name on it	商店里的东西，写着你的名字
+Santa's sack is empty for this year. Merry Christmas!	圣诞老人今年的袋子空了。圣诞快乐！
+Santa gave you a present: 10 TaterCoins ({0} of {1})	圣诞老人送你一份礼物：10 TaterCoins（{0}/{1}）
+From a seed ({0} left after this one)	来自种子（这个之后还剩 {0} 个）

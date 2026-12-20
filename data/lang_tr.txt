@@ -2222,3 +2222,61 @@ Your next potato is Legendary or better.	Sonraki patatesin Efsanevi ya da daha i
 {0} planted. Go peel!	{0} ekildi. Soymaya!
 {0} seeded potato still to come	{0} tohumlu patates daha gelecek
 {0} seeded potatoes still to come	{0} tohumlu patates daha gelecek
+Sunset	Gün batımı
+Orange into pink, with the sun going down.	Güneş batarken turuncudan pembeye.
+Red and white, like a candy cane.	Baston şeker gibi kırmızı beyaz.
+Night sky	Gece gökyüzü
+Deep blue, stars and a moon.	Koyu mavi, yıldızlar ve bir ay.
+The northern lights, rippling.	Dalgalanan kuzey ışıkları.
+Gold leaf	Varak altın
+Black lacquer with gold flecks.	Altın benekli siyah cila.
+Gold ring	Altın halka
+A gold ring round your photo.	Fotoğrafının çevresinde altın bir halka.
+Holly	Çobanpüskülü
+A wreath of holly round your photo.	Fotoğrafının çevresinde çobanpüskülü çelengi.
+Neon	Neon
+A glowing neon ring.	Parlayan bir neon halka.
+A ring of sparkling diamonds.	Işıldayan elmaslardan bir halka.
+Bronze Potato	Bronz Patates
+A bronze potato on a marble stand, on your portfolio for everyone to see.	Mermer bir kaide üstünde bronz bir patates, profilinde herkesin göreceği yerde.
+Silver Potato	Gümüş Patates
+A silver potato on a marble stand, on your portfolio for everyone to see.	Mermer bir kaide üstünde gümüş bir patates, profilinde herkesin göreceği yerde.
+Gold Potato	Altın Patates
+A solid gold potato on a marble stand. The rarest thing in TaterPeeler.	Mermer bir kaide üstünde som altın bir patates. TaterPeeler’daki en nadir şey.
+Your trophy shelf	Kupa rafın
+Trophy shelf	Kupa rafı
+Portfolio banners	Profil afişleri
+The band across the top of your portfolio. Everyone who opens it sees it.	Profilinin üstündeki şerit. Açan herkes görür.
+Your colour	Senin rengin
+Photo frames	Fotoğraf çerçeveleri
+A frame round your photo on your portfolio.	Profilindeki fotoğrafının çevresinde bir çerçeve.
+No frame	Çerçeve yok
+For the richest peelers: a trophy that stands on your portfolio for everyone to see.	En zengin soyucular için: profilinde herkesin göreceği bir kupa.
+On your shelf	Rafında
+a gift	bir hediye
+{0} is on its way to {1}	{0}, {1} adlı oyuncuya gidiyor
+They already have that one	Bu onda zaten var
+You can only send gifts to friends	Hediyeleri yalnızca arkadaşlarına gönderebilirsin
+That's a lot of gifts. Try again later	Çok fazla hediye oldu. Sonra tekrar dene
+You don't have enough TaterCoins for that one	Bunun için yeterli TaterCoin’in yok
+Pick something from the shop for {0}. It's theirs the next time they open the game, with your name on it.	{0} için mağazadan bir şey seç. Oyunu bir sonraki açışında onun olacak, üstünde senin adınla.
+Finish	Kaplama
+Legendary peeler	Efsanevi soyacak
+Peel trail	Soyma izi
+TaterMaster hat	TaterMaster şapkası
+Banner	Afiş
+Photo frame	Fotoğraf çerçevesi
+Trophy	Kupa
+Send {0} to {1}?	{0}, {1} adlı oyuncuya gönderilsin mi?
+It costs {0} TaterCoins.	{0} TaterCoin tutar.
+Send it	Gönder
+A gift for {0}	{0} için bir hediye
+A friend	Bir arkadaş
+{0} sent you a gift!	{0} sana bir hediye gönderdi!
+{0} is yours. Find it in the shop.	{0} artık senin. Mağazada bulabilirsin.
+{0} things are yours. Find them in the shop.	{0} şey artık senin. Mağazada bulabilirsin.
+Send a gift	Hediye gönder
+Something from the shop, with your name on it	Mağazadan bir şey, üstünde senin adınla
+Santa's sack is empty for this year. Merry Christmas!	Noel Baba’nın torbası bu yıl için boş. Mutlu Noeller!
+Santa gave you a present: 10 TaterCoins ({0} of {1})	Noel Baba sana bir hediye verdi: 10 TaterCoin ({1} içinden {0})
+From a seed ({0} left after this one)	Bir tohumdan (bundan sonra {0} kaldı)

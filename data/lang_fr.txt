@@ -2222,3 +2222,61 @@ Your next potato is Legendary or better.	Ta prochaine patate est Légendaire ou 
 {0} planted. Go peel!	{0} plantées. À l’épluchage !
 {0} seeded potato still to come	Encore {0} patate semée à venir
 {0} seeded potatoes still to come	Encore {0} patates semées à venir
+Sunset	Coucher de soleil
+Orange into pink, with the sun going down.	De l’orange au rose, au soleil couchant.
+Red and white, like a candy cane.	Rouge et blanc, comme un sucre d’orge.
+Night sky	Ciel de nuit
+Deep blue, stars and a moon.	Bleu profond, des étoiles et une lune.
+The northern lights, rippling.	Les aurores boréales qui ondulent.
+Gold leaf	Feuille d’or
+Black lacquer with gold flecks.	Laque noire pailletée d’or.
+Gold ring	Anneau doré
+A gold ring round your photo.	Un anneau doré autour de ta photo.
+Holly	Houx
+A wreath of holly round your photo.	Une couronne de houx autour de ta photo.
+Neon	Néon
+A glowing neon ring.	Un anneau de néon lumineux.
+A ring of sparkling diamonds.	Un anneau de diamants étincelants.
+Bronze Potato	Patate de bronze
+A bronze potato on a marble stand, on your portfolio for everyone to see.	Une patate de bronze sur un socle de marbre, sur ton profil, à la vue de tous.
+Silver Potato	Patate d’argent
+A silver potato on a marble stand, on your portfolio for everyone to see.	Une patate d’argent sur un socle de marbre, sur ton profil, à la vue de tous.
+Gold Potato	Patate d’or
+A solid gold potato on a marble stand. The rarest thing in TaterPeeler.	Une patate en or massif sur un socle de marbre. La chose la plus rare de TaterPeeler.
+Your trophy shelf	Ton étagère à trophées
+Trophy shelf	Étagère à trophées
+Portfolio banners	Bannières de profil
+The band across the top of your portfolio. Everyone who opens it sees it.	Le bandeau en haut de ton profil. Tous ceux qui l’ouvrent le voient.
+Your colour	Ta couleur
+Photo frames	Cadres photo
+A frame round your photo on your portfolio.	Un cadre autour de ta photo sur ton profil.
+No frame	Pas de cadre
+For the richest peelers: a trophy that stands on your portfolio for everyone to see.	Pour les éplucheurs les plus riches : un trophée sur ton profil, à la vue de tous.
+On your shelf	Sur ton étagère
+a gift	un cadeau
+{0} is on its way to {1}	{0} est en route vers {1}
+They already have that one	Il ou elle l’a déjà
+You can only send gifts to friends	Tu ne peux offrir des cadeaux qu’à tes amis
+That's a lot of gifts. Try again later	Ça fait beaucoup de cadeaux. Réessaie plus tard
+You don't have enough TaterCoins for that one	Tu n’as pas assez de TaterCoins pour ça
+Pick something from the shop for {0}. It's theirs the next time they open the game, with your name on it.	Choisis quelque chose dans la boutique pour {0}. Ce sera à lui ou elle à sa prochaine partie, avec ton nom dessus.
+Finish	Finition
+Legendary peeler	Économe légendaire
+Peel trail	Traînée
+TaterMaster hat	Chapeau TaterMaster
+Banner	Bannière
+Photo frame	Cadre photo
+Trophy	Trophée
+Send {0} to {1}?	Envoyer {0} à {1} ?
+It costs {0} TaterCoins.	Ça coûte {0} TaterCoins.
+Send it	Envoyer
+A gift for {0}	Un cadeau pour {0}
+A friend	Un ami
+{0} sent you a gift!	{0} t’a envoyé un cadeau !
+{0} is yours. Find it in the shop.	{0} est à toi. Tu le trouveras dans la boutique.
+{0} things are yours. Find them in the shop.	{0} choses sont à toi. Tu les trouveras dans la boutique.
+Send a gift	Offrir un cadeau
+Something from the shop, with your name on it	Quelque chose de la boutique, avec ton nom dessus
+Santa's sack is empty for this year. Merry Christmas!	La hotte du père Noël est vide pour cette année. Joyeux Noël !
+Santa gave you a present: 10 TaterCoins ({0} of {1})	Le père Noël t’a fait un cadeau : 10 TaterCoins ({0} sur {1})
+From a seed ({0} left after this one)	D’une graine (encore {0} après celle-ci)
