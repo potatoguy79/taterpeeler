@@ -1,6 +1,13 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 46 | Dec 19, 2026
+- Christmas is here! A new Christmas kitchen: a little fir tree with ornaments and lights, presents under it, candles, and snow falling outside the window. It's your kitchen until January 6 (pick another in Kitchens any time).
+- Light snow falls on the menu.
+- A Merry Christmas banner on the menu.
+- Settings: Christmas can be turned off, like Thanksgiving.
+- Games Andres turns on in Admin now show up for everyone.
+
 == 45 | Nov 23, 2026
 - Settings: the build number is at the bottom now. Tap it to see this list of every fix.
 - TaterMaster: quick emotes. Tap the speech bubble at the top right and pick Nice!, Hurry up!, Ha ha!, Oops!, Good game or Uh oh. Everyone at the table sees it over your head.

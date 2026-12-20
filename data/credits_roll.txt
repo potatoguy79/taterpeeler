@@ -51,10 +51,10 @@ Natural Earth (naturalearthdata.com)
 "Tape Hiss Memories" by BackgroundMusicMaster, Pixabay
 
 [Radio]
-Dalterino: "Creek Tops", "Patches", "Just the 2 of Us" (used with permission)
+Dalterino: "Creek Tops", "Patches", "Just the 2 of Us" (used with permission from artist)
 
 [TaterMaster music]
-In the game and on its menu: written in code for TaterPeeler, with Claude
+Andres Campos
 
 [3D people]
 Microsoft Rocketbox avatars (MIT)
@@ -72,10 +72,10 @@ Jonathon Jongsma, xeno-canto (CC BY-SA 3.0)
 Archivo by Omnibus-Type
 
 [Dedicated Peelers]
-Henry Lopez, Johnathan Avitia, Diego Gutteriez
+Henry Lopez, Johnathan Avitia, Felix Chavez
 
 [Feature and bug reports]
-Daniel Neggrete, Daniel Lopez, Johnathan Avitia, Ricardo Cabrales and others
+Daniel Neggrete, Daniel Lopez, Johnathan Avitia, Ricardo Cabrales Felix Chavez
 
 [Potato with mouth and eyes idea]
 Julio 
