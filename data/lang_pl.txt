@@ -2178,3 +2178,76 @@ Couldn't change that. Try again	Nie udało się zmienić. Spróbuj ponownie
 Log in to the admin page again	Zaloguj się ponownie do panelu administratora
 Helper	Pomocnik
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Pomocnicy to gracze, którym zespół TaterPeeler ufa, że pomogą innym. Mogą zacząć z tobą rozmowę w Wiadomościach.
+Trails	Smugi
+Hats	Czapki
+Boards	Deski
+Seeds	Nasiona
+Legendary peelers	Legendarne obieraczki
+The widest blades there are: each one peels quicker than the last.	Najszersze ostrza, jakie są: każda obiera szybciej od poprzedniej.
+A legendary peeler: yours for good, in your Collection with the others.	Legendarna obieraczka: twoja na zawsze, w Kolekcji obok innych.
+Obsidian	Obsydian
+Aurora	Zorza
+Royal	Królewska
+Finishes	Wykończenia
+A finish changes the colour of whichever peeler you use.	Wykończenie zmienia kolor obieraczki, której używasz.
+Carbon	Karbon
+Galaxy	Galaktyka
+Ice	Lód
+Molten Gold	Płynne złoto
+Peel trails	Smugi
+Sparks that follow your peeler while you peel.	Iskry, które podążają za obieraczką, gdy obierasz.
+No trail	Bez smugi
+No hat	Bez czapki
+Sparkle	Iskierki
+Gold sparks follow your peeler.	Złote iskry podążają za obieraczką.
+Snowfall	Śnieżyca
+Snowflakes drift from every stroke.	Z każdego pociągnięcia sypią się płatki śniegu.
+Hearts	Serduszka
+Little pink hearts float up as you peel.	Małe różowe serduszka unoszą się, gdy obierasz.
+Embers	Żar
+Glowing embers rise from the blade.	Z ostrza unosi się żarzący się żar.
+Rainbow	Tęcza
+Every colour, one after another.	Każdy kolor, jeden po drugim.
+Stardust	Gwiezdny pył
+Blue-white stars that twinkle out.	Biało-niebieskie gwiazdy, które gasną migocząc.
+Confetti	Konfetti
+A party in every peel.	Impreza w każdym obieraniu.
+Golden glow	Złota poświata
+A warm gold light behind every stroke.	Ciepłe złote światło za każdym pociągnięciem.
+TaterMaster hats	Czapki do TaterMastera
+A hat for your potato person in TaterMaster.	Czapka dla twojego ziemniaczanego ludzika w TaterMasterze.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Czapka widać na twoim ziemniaczanym ludziku. (W święta wszyscy inni noszą czapki Mikołaja.)
+Beanie	Czapka
+A cosy knitted beanie with a bobble.	Przytulna dziergana czapka z pomponem.
+Party hat	Czapeczka imprezowa
+Striped, pointy, a bit much. Perfect.	W paski, spiczasta, trochę za dużo. Idealna.
+Chef's hat	Czapka kucharska
+For a potato who takes peeling seriously.	Dla ziemniaka, który traktuje obieranie poważnie.
+Cowboy hat	Kapelusz kowbojski
+Wide brim, leather band.	Szerokie rondo, skórzany pasek.
+Top hat	Cylinder
+Black silk with a red band.	Czarny jedwab z czerwoną wstążką.
+Crown	Korona
+Gold, with rubies. For the TaterMaster.	Złota, z rubinami. Dla TaterMastera.
+Cutting boards	Deski do krojenia
+The board at the fry station.	Deska przy stanowisku z frytkami.
+Maple	Klon
+A pale, smooth maple board.	Jasna, gładka deska klonowa.
+Warm cherry wood, a little red.	Ciepłe drewno wiśniowe, lekko czerwone.
+Dark walnut with a deep grain.	Ciemny orzech o głębokim słoju.
+Whitewash	Bielone
+Wood washed pale, like a beach house.	Drewno wybielone jak w domku na plaży.
+Charcoal	Węgiel
+Wood stained nearly black.	Drewno bejcowane prawie na czarno.
+Rare potato seeds	Nasiona rzadkich ziemniaków
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Posadź nasiona, a następne ziemniaki będą rzadsze. Rzadsze ziemniaki płacą więcej przy frytkach.
+Rare seeds	Rzadkie nasiona
+Epic seeds	Epickie nasiona
+Legendary seed	Legendarne nasionko
+Your next 5 potatoes are Rare or better.	Następne 5 ziemniaków będzie Rzadkich lub lepszych.
+Your next 5 potatoes are Epic or better.	Następne 5 ziemniaków będzie Epickich lub lepszych.
+Your next potato is Legendary or better.	Następny ziemniak będzie Legendarny lub lepszy.
+{0} planted. Go peel!	{0} posadzone. Obieraj!
+{0} seeded potato still to come	Jeszcze {0} ziemniak z nasion
+{0} seeded potatoes still to come	Jeszcze {0} ziemniaków z nasion
+{0} seeded potatoes still to come#few	Jeszcze {0} ziemniaki z nasion

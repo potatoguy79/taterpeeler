@@ -502,7 +502,7 @@ Diamond	다이아몬드
 Chef's Knife	셰프 나이프
 Red Handle	빨간 손잡이
 Ocean Blue	오션 블루
-Walnut	월넛
+Walnut	호두나무
 Mint Pro	민트 프로
 Black Steel	블랙 스틸
 Copper	구리
@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	바꾸지 못했어요. 다시 해 보세요
 Log in to the admin page again	관리자 페이지에 다시 로그인하세요
 Helper	헬퍼
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	헬퍼는 TaterPeeler 팀이 다른 사람을 돕도록 믿고 맡긴 플레이어예요. 메시지에서 여러분과 대화를 시작할 수 있어요.
+Trails	트레일
+Hats	모자
+Boards	도마
+Seeds	씨앗
+Legendary peelers	전설의 필러
+The widest blades there are: each one peels quicker than the last.	가장 넓은 날: 하나하나가 앞의 것보다 더 빨리 깎아요.
+A legendary peeler: yours for good, in your Collection with the others.	전설의 필러: 영원히 내 것, 컬렉션에 함께 있어요.
+Obsidian	흑요석
+Aurora	오로라
+Royal	로열
+Finishes	마감
+A finish changes the colour of whichever peeler you use.	마감은 쓰고 있는 필러의 색을 바꿔요.
+Carbon	카본
+Galaxy	갤럭시
+Ice	얼음
+Molten Gold	녹은 금
+Peel trails	껍질 트레일
+Sparks that follow your peeler while you peel.	깎는 동안 필러를 따라오는 불꽃.
+No trail	없음
+No hat	없음
+Sparkle	반짝이
+Gold sparks follow your peeler.	금빛 불꽃이 필러를 따라와요.
+Snowfall	눈송이
+Snowflakes drift from every stroke.	한 번 깎을 때마다 눈송이가 날려요.
+Hearts	하트
+Little pink hearts float up as you peel.	깎을 때마다 작은 분홍 하트가 떠올라요.
+Embers	불씨
+Glowing embers rise from the blade.	날에서 빛나는 불씨가 피어올라요.
+Rainbow	무지개
+Every colour, one after another.	모든 색이 차례로.
+Stardust	별가루
+Blue-white stars that twinkle out.	반짝이다 사라지는 푸른 별.
+Confetti	색종이
+A party in every peel.	깎을 때마다 파티.
+Golden glow	황금빛
+A warm gold light behind every stroke.	한 번 깎을 때마다 따뜻한 금빛.
+TaterMaster hats	TaterMaster 모자
+A hat for your potato person in TaterMaster.	TaterMaster 감자 캐릭터의 모자.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	모자는 내 감자 캐릭터에게만 보여요. (크리스마스에는 다른 모두가 산타 모자를 써요.)
+Beanie	비니
+A cosy knitted beanie with a bobble.	방울 달린 포근한 니트 비니.
+Party hat	파티 모자
+Striped, pointy, a bit much. Perfect.	줄무늬에 뾰족하고 좀 과해요. 완벽해요.
+Chef's hat	요리사 모자
+For a potato who takes peeling seriously.	껍질 까기에 진심인 감자를 위해.
+Cowboy hat	카우보이 모자
+Wide brim, leather band.	넓은 챙, 가죽 띠.
+Top hat	실크햇
+Black silk with a red band.	빨간 띠를 두른 검은 실크.
+Crown	왕관
+Gold, with rubies. For the TaterMaster.	금에 루비까지. TaterMaster를 위해.
+Cutting boards	도마
+The board at the fry station.	감자튀김 코너의 도마.
+Maple	단풍나무
+A pale, smooth maple board.	밝고 매끈한 단풍나무 도마.
+Warm cherry wood, a little red.	따뜻한 체리목, 살짝 붉어요.
+Dark walnut with a deep grain.	결이 깊은 어두운 호두나무.
+Whitewash	화이트워시
+Wood washed pale, like a beach house.	해변 집처럼 하얗게 바랜 나무.
+Charcoal	차콜
+Wood stained nearly black.	거의 검게 물들인 나무.
+Rare potato seeds	희귀 감자 씨앗
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	씨앗을 심으면 다음에 깎는 감자가 더 희귀해요. 희귀할수록 감자튀김 코너에서 더 많이 벌어요.
+Rare seeds	희귀 씨앗
+Epic seeds	에픽 씨앗
+Legendary seed	전설 씨앗
+Your next 5 potatoes are Rare or better.	다음 감자 5개는 희귀 이상이에요.
+Your next 5 potatoes are Epic or better.	다음 감자 5개는 에픽 이상이에요.
+Your next potato is Legendary or better.	다음 감자는 전설 이상이에요.
+{0} planted. Go peel!	{0}을 심었어요. 깎으러 가요!
+{0} seeded potato still to come	씨앗 감자가 {0}개 남았어요
+{0} seeded potatoes still to come	씨앗 감자가 {0}개 남았어요

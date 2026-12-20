@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	変更できませんでした。もう一度ど
 Log in to the admin page again	管理ページにもう一度ログインしてください
 Helper	ヘルパー
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	ヘルパーは、TaterPeelerチームがほかのプレイヤーの手助けを任せているプレイヤーです。メッセージであなたと会話を始められます。
+Trails	トレイル
+Hats	帽子
+Boards	まな板
+Seeds	種
+Legendary peelers	レジェンドピーラー
+The widest blades there are: each one peels quicker than the last.	最も幅広い刃：どれも前のものより速くむけます。
+A legendary peeler: yours for good, in your Collection with the others.	レジェンドピーラー：ずっとあなたのもの。コレクションに並びます。
+Obsidian	オブシディアン
+Aurora	オーロラ
+Royal	ロイヤル
+Finishes	仕上げ
+A finish changes the colour of whichever peeler you use.	仕上げを使うと、使っているピーラーの色が変わります。
+Carbon	カーボン
+Galaxy	ギャラクシー
+Ice	アイス
+Molten Gold	溶けた金
+Peel trails	ピールトレイル
+Sparks that follow your peeler while you peel.	むいている間、ピーラーを追いかけるきらめき。
+No trail	なし
+No hat	なし
+Sparkle	きらめき
+Gold sparks follow your peeler.	金のきらめきがピーラーを追いかけます。
+Snowfall	雪
+Snowflakes drift from every stroke.	ひと削りごとに雪が舞います。
+Hearts	ハート
+Little pink hearts float up as you peel.	むくたびに小さなピンクのハートが浮かびます。
+Embers	火の粉
+Glowing embers rise from the blade.	刃から火の粉が舞い上がります。
+Rainbow	レインボー
+Every colour, one after another.	すべての色が次々と。
+Stardust	星くず
+Blue-white stars that twinkle out.	きらきら消えていく青白い星。
+Confetti	紙吹雪
+A party in every peel.	ひと削りごとにパーティー。
+Golden glow	黄金の光
+A warm gold light behind every stroke.	ひと削りごとにあたたかい金色の光。
+TaterMaster hats	TaterMasterの帽子
+A hat for your potato person in TaterMaster.	TaterMasterのジャガイモ人間の帽子。
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	帽子は自分のジャガイモ人間に表示されます。（クリスマスはほかの全員がサンタ帽をかぶります）
+Beanie	ニット帽
+A cosy knitted beanie with a bobble.	ボンボンつきのあったかニット帽。
+Party hat	パーティー帽
+Striped, pointy, a bit much. Perfect.	しま模様でとんがり。ちょっとやりすぎ。完璧。
+Chef's hat	コック帽
+For a potato who takes peeling seriously.	皮むきに本気のジャガイモに。
+Cowboy hat	カウボーイハット
+Wide brim, leather band.	つばが広く、革のバンド。
+Top hat	シルクハット
+Black silk with a red band.	赤いバンドの黒いシルク。
+Crown	王冠
+Gold, with rubies. For the TaterMaster.	金にルビー。TaterMasterのために。
+Cutting boards	まな板
+The board at the fry station.	フライステーションのまな板。
+Maple	メープル
+A pale, smooth maple board.	明るくなめらかなメープルの板。
+Warm cherry wood, a little red.	あたたかみのあるチェリー材、少し赤め。
+Dark walnut with a deep grain.	木目の深いダークウォールナット。
+Whitewash	ホワイトウォッシュ
+Wood washed pale, like a beach house.	ビーチハウスのような白っぽい木。
+Charcoal	チャコール
+Wood stained nearly black.	ほぼ黒に染めた木。
+Rare potato seeds	レアなジャガイモの種
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	種をまくと、次にむくジャガイモがレアになります。レアなほどフライステーションで多くもらえます。
+Rare seeds	レアの種
+Epic seeds	エピックの種
+Legendary seed	レジェンドの種
+Your next 5 potatoes are Rare or better.	次の5個はレア以上。
+Your next 5 potatoes are Epic or better.	次の5個はエピック以上。
+Your next potato is Legendary or better.	次の1個はレジェンド以上。
+{0} planted. Go peel!	{0}をまきました。さあ、むこう！
+{0} seeded potato still to come	まだ{0}個の種のジャガイモがあります
+{0} seeded potatoes still to come	まだ{0}個の種のジャガイモがあります

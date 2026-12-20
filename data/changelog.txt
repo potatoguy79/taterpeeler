@@ -1,6 +1,16 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 55 | Dec 20, 2026
+- The shop is much bigger, with new tabs for Peelers, Trails, Hats, Boards, Seeds and Knives.
+- New: three legendary peelers to buy, Obsidian, Aurora and Royal, each with a wider blade than the last.
+- New finishes for your peeler: Carbon, Galaxy, Ice and Molten Gold.
+- New: peel trails. Sparkle, Snowfall, Hearts, Embers, Rainbow, Stardust, Confetti and Golden glow follow your peeler while you peel.
+- New: TaterMaster hats for your potato person: a beanie, a party hat, a chef's hat, a cowboy hat, a top hat and a crown.
+- New: cutting boards for the fry station: Maple, Cherry, Walnut, Whitewash and Charcoal.
+- New: rare potato seeds. Plant some and your next potatoes are Rare, Epic or Legendary.
+- Every item in the shop has a moving picture of what you're buying.
+
 == 54 | Dec 20, 2026
 - New: Messages. Private messages are now conversations, like texting: bubbles, the time between them, and replies that arrive in a second or two.
 - You can see when your message has been delivered, when it's been read, and when the other person is typing.

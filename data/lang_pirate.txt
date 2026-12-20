@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	Couldn’t change that. Try again
 Log in to the admin page again	Log in to the admin page again
 Helper	Helper
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Helpers be sailors the TaterPeeler crew trusts to help others. They can start a conversation with ye in Messages.
+Trails	Trails
+Hats	Hats
+Boards	Boards
+Seeds	Seeds
+Legendary peelers	Legendary peelers
+The widest blades there are: each one peels quicker than the last.	The widest blades on the seas: each one peels quicker than the last.
+A legendary peeler: yours for good, in your Collection with the others.	A legendary peeler: yers for good, in yer Collection with the others.
+Obsidian	Obsidian
+Aurora	Aurora
+Royal	Royal
+Finishes	Finishes
+A finish changes the colour of whichever peeler you use.	A finish changes the colour o’ whichever peeler ye use.
+Carbon	Carbon
+Galaxy	Galaxy
+Ice	Ice
+Molten Gold	Molten Gold
+Peel trails	Peel trails
+Sparks that follow your peeler while you peel.	Sparks that follow yer peeler while ye peel.
+No trail	No trail
+No hat	No hat
+Sparkle	Sparkle
+Gold sparks follow your peeler.	Gold sparks follow yer peeler.
+Snowfall	Snowfall
+Snowflakes drift from every stroke.	Snowflakes drift from every stroke.
+Hearts	Hearts
+Little pink hearts float up as you peel.	Little pink hearts float up as ye peel.
+Embers	Embers
+Glowing embers rise from the blade.	Glowin’ embers rise from the blade.
+Rainbow	Rainbow
+Every colour, one after another.	Every colour, one after another.
+Stardust	Stardust
+Blue-white stars that twinkle out.	Blue-white stars that twinkle out.
+Confetti	Confetti
+A party in every peel.	A party in every peel.
+Golden glow	Golden glow
+A warm gold light behind every stroke.	A warm gold light behind every stroke.
+TaterMaster hats	TaterMaster hats
+A hat for your potato person in TaterMaster.	A hat for yer spud sailor in TaterMaster.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Yer hat shows on yer own spud sailor. (At Christmas, everyone else wears a Santa hat.)
+Beanie	Beanie
+A cosy knitted beanie with a bobble.	A cosy knitted beanie with a bobble.
+Party hat	Party hat
+Striped, pointy, a bit much. Perfect.	Striped, pointy, a bit much. Perfect.
+Chef's hat	Cook's hat
+For a potato who takes peeling seriously.	For a spud who takes peelin’ seriously.
+Cowboy hat	Cowboy hat
+Wide brim, leather band.	Wide brim, leather band.
+Top hat	Top hat
+Black silk with a red band.	Black silk with a red band.
+Crown	Crown
+Gold, with rubies. For the TaterMaster.	Gold, with rubies. For the TaterMaster.
+Cutting boards	Cutting boards
+The board at the fry station.	The board at the fry station.
+Maple	Maple
+A pale, smooth maple board.	A pale, smooth maple board.
+Warm cherry wood, a little red.	Warm cherry wood, a little red.
+Dark walnut with a deep grain.	Dark walnut with a deep grain.
+Whitewash	Whitewash
+Wood washed pale, like a beach house.	Wood washed pale, like a beach shack.
+Charcoal	Charcoal
+Wood stained nearly black.	Wood stained nearly black.
+Rare potato seeds	Rare spud seeds
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Plant some seeds an’ the next spuds ye peel be rarer. Rarer spuds pay more at the fry station.
+Rare seeds	Rare seeds
+Epic seeds	Epic seeds
+Legendary seed	Legendary seed
+Your next 5 potatoes are Rare or better.	Yer next 5 spuds be Rare or better.
+Your next 5 potatoes are Epic or better.	Yer next 5 spuds be Epic or better.
+Your next potato is Legendary or better.	Yer next spud be Legendary or better.
+{0} planted. Go peel!	{0} planted. Go peel, matey!
+{0} seeded potato still to come	{0} seeded spud still to come
+{0} seeded potatoes still to come	{0} seeded spuds still to come

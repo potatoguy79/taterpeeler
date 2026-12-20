@@ -489,7 +489,7 @@ Nobody's here yet. Be the first!	Ninguém aqui ainda. Seja o primeiro!
 You're #{0} with {1}	Você está em #{0} com {1}
 To get on the leaderboard, save your progress to the cloud. It only takes a code.	Para entrar no ranking, salve seu progresso na nuvem. Só precisa de um código.
 Save to the cloud	Salvar na nuvem
-Cherry	Cereja
+Cherry	Cerejeira
 Ocean	Oceano
 Mint	Menta
 Lavender	Lavanda
@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	Não foi possível mudar. Tente de novo
 Log in to the admin page again	Entre na página de administração de novo
 Helper	Ajudante
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Ajudantes são jogadores em quem a equipe do TaterPeeler confia para ajudar os outros. Eles podem começar uma conversa com você em Mensagens.
+Trails	Rastros
+Hats	Chapéus
+Boards	Tábuas
+Seeds	Sementes
+Legendary peelers	Descascadores lendários
+The widest blades there are: each one peels quicker than the last.	As lâminas mais largas que existem: cada um descasca mais rápido que o anterior.
+A legendary peeler: yours for good, in your Collection with the others.	Um descascador lendário: seu para sempre, na sua Coleção com os outros.
+Obsidian	Obsidiana
+Aurora	Aurora
+Royal	Real
+Finishes	Acabamentos
+A finish changes the colour of whichever peeler you use.	Um acabamento muda a cor do descascador que você usa.
+Carbon	Carbono
+Galaxy	Galáxia
+Ice	Gelo
+Molten Gold	Ouro derretido
+Peel trails	Rastros
+Sparks that follow your peeler while you peel.	Faíscas que seguem o descascador enquanto você descasca.
+No trail	Sem rastro
+No hat	Sem chapéu
+Sparkle	Brilho
+Gold sparks follow your peeler.	Faíscas douradas seguem seu descascador.
+Snowfall	Neve
+Snowflakes drift from every stroke.	Flocos de neve caem a cada passada.
+Hearts	Corações
+Little pink hearts float up as you peel.	Coraçõezinhos rosa sobem enquanto você descasca.
+Embers	Brasas
+Glowing embers rise from the blade.	Brasas acesas sobem da lâmina.
+Rainbow	Arco-íris
+Every colour, one after another.	Todas as cores, uma após a outra.
+Stardust	Poeira estelar
+Blue-white stars that twinkle out.	Estrelas azul-claras que piscam e somem.
+Confetti	Confete
+A party in every peel.	Uma festa a cada descascada.
+Golden glow	Brilho dourado
+A warm gold light behind every stroke.	Uma luz dourada e quente a cada passada.
+TaterMaster hats	Chapéus do TaterMaster
+A hat for your potato person in TaterMaster.	Um chapéu para a sua pessoa-batata no TaterMaster.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Seu chapéu aparece na sua própria pessoa-batata. (No Natal, todos os outros usam gorro de Papai Noel.)
+Beanie	Gorro
+A cosy knitted beanie with a bobble.	Um gorro de tricô quentinho com pompom.
+Party hat	Chapéu de festa
+Striped, pointy, a bit much. Perfect.	Listrado, pontudo, um pouco demais. Perfeito.
+Chef's hat	Chapéu de chef
+For a potato who takes peeling seriously.	Para uma batata que leva descascar a sério.
+Cowboy hat	Chapéu de caubói
+Wide brim, leather band.	Aba larga, faixa de couro.
+Top hat	Cartola
+Black silk with a red band.	Seda preta com faixa vermelha.
+Crown	Coroa
+Gold, with rubies. For the TaterMaster.	De ouro, com rubis. Para o TaterMaster.
+Cutting boards	Tábuas de corte
+The board at the fry station.	A tábua da estação de fritas.
+Maple	Bordo
+A pale, smooth maple board.	Uma tábua de bordo clara e lisa.
+Warm cherry wood, a little red.	Madeira de cerejeira quente, um pouco avermelhada.
+Dark walnut with a deep grain.	Nogueira escura de veio profundo.
+Whitewash	Caiada
+Wood washed pale, like a beach house.	Madeira clareada, como casa de praia.
+Charcoal	Carvão
+Wood stained nearly black.	Madeira tingida quase de preto.
+Rare potato seeds	Sementes de batatas raras
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Plante sementes e as próximas batatas serão mais raras. Batatas raras rendem mais na estação de fritas.
+Rare seeds	Sementes raras
+Epic seeds	Sementes épicas
+Legendary seed	Semente lendária
+Your next 5 potatoes are Rare or better.	Suas próximas 5 batatas são Raras ou melhores.
+Your next 5 potatoes are Epic or better.	Suas próximas 5 batatas são Épicas ou melhores.
+Your next potato is Legendary or better.	Sua próxima batata é Lendária ou melhor.
+{0} planted. Go peel!	{0} plantadas. Vá descascar!
+{0} seeded potato still to come	Ainda falta {0} batata semeada
+{0} seeded potatoes still to come	Ainda faltam {0} batatas semeadas

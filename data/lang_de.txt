@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	Das hat nicht geklappt. Versuch es nochmal
 Log in to the admin page again	Melde dich nochmal auf der Admin-Seite an
 Helper	Helfer
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Helfer sind Spieler, denen das TaterPeeler-Team vertraut, anderen zu helfen. Sie können in Nachrichten eine Unterhaltung mit dir starten.
+Trails	Spuren
+Hats	Hüte
+Boards	Bretter
+Seeds	Samen
+Legendary peelers	Legendäre Schäler
+The widest blades there are: each one peels quicker than the last.	Die breitesten Klingen überhaupt: jeder schält schneller als der davor.
+A legendary peeler: yours for good, in your Collection with the others.	Ein legendärer Schäler: für immer deiner, in deiner Sammlung bei den anderen.
+Obsidian	Obsidian
+Aurora	Polarlicht
+Royal	Königlich
+Finishes	Oberflächen
+A finish changes the colour of whichever peeler you use.	Eine Oberfläche ändert die Farbe deines Schälers, egal welcher.
+Carbon	Carbon
+Galaxy	Galaxie
+Ice	Eis
+Molten Gold	Flüssiges Gold
+Peel trails	Schälspuren
+Sparks that follow your peeler while you peel.	Funken, die deinem Schäler beim Schälen folgen.
+No trail	Keine Spur
+No hat	Kein Hut
+Sparkle	Funkeln
+Gold sparks follow your peeler.	Goldene Funken folgen deinem Schäler.
+Snowfall	Schneefall
+Snowflakes drift from every stroke.	Bei jedem Strich rieseln Schneeflocken.
+Hearts	Herzen
+Little pink hearts float up as you peel.	Kleine rosa Herzen steigen beim Schälen auf.
+Embers	Glut
+Glowing embers rise from the blade.	Glühende Funken steigen von der Klinge auf.
+Rainbow	Regenbogen
+Every colour, one after another.	Jede Farbe, eine nach der anderen.
+Stardust	Sternenstaub
+Blue-white stars that twinkle out.	Blauweiße Sterne, die verglühen.
+Confetti	Konfetti
+A party in every peel.	Eine Party bei jedem Schälen.
+Golden glow	Goldener Schein
+A warm gold light behind every stroke.	Ein warmes goldenes Licht hinter jedem Strich.
+TaterMaster hats	TaterMaster-Hüte
+A hat for your potato person in TaterMaster.	Ein Hut für deine Kartoffelperson in TaterMaster.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Dein Hut zeigt sich auf deiner eigenen Kartoffelperson. (An Weihnachten tragen alle anderen Weihnachtsmützen.)
+Beanie	Mütze
+A cosy knitted beanie with a bobble.	Eine gemütliche Strickmütze mit Bommel.
+Party hat	Partyhut
+Striped, pointy, a bit much. Perfect.	Gestreift, spitz, etwas zu viel. Perfekt.
+Chef's hat	Kochmütze
+For a potato who takes peeling seriously.	Für eine Kartoffel, die das Schälen ernst nimmt.
+Cowboy hat	Cowboyhut
+Wide brim, leather band.	Breite Krempe, Lederband.
+Top hat	Zylinder
+Black silk with a red band.	Schwarze Seide mit rotem Band.
+Crown	Krone
+Gold, with rubies. For the TaterMaster.	Gold, mit Rubinen. Für den TaterMaster.
+Cutting boards	Schneidebretter
+The board at the fry station.	Das Brett an der Pommesstation.
+Maple	Ahorn
+A pale, smooth maple board.	Ein helles, glattes Ahornbrett.
+Warm cherry wood, a little red.	Warmes Kirschholz, etwas rötlich.
+Dark walnut with a deep grain.	Dunkler Nussbaum mit tiefer Maserung.
+Whitewash	Weiß gekalkt
+Wood washed pale, like a beach house.	Hell gekalktes Holz, wie in einem Strandhaus.
+Charcoal	Anthrazit
+Wood stained nearly black.	Fast schwarz gebeiztes Holz.
+Rare potato seeds	Seltene Kartoffelsamen
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Pflanz Samen, und die nächsten Kartoffeln sind seltener. Seltenere Kartoffeln bringen an der Pommesstation mehr.
+Rare seeds	Seltene Samen
+Epic seeds	Epische Samen
+Legendary seed	Legendärer Samen
+Your next 5 potatoes are Rare or better.	Deine nächsten 5 Kartoffeln sind Selten oder besser.
+Your next 5 potatoes are Epic or better.	Deine nächsten 5 Kartoffeln sind Episch oder besser.
+Your next potato is Legendary or better.	Deine nächste Kartoffel ist Legendär oder besser.
+{0} planted. Go peel!	{0} gepflanzt. Ab ans Schälen!
+{0} seeded potato still to come	Noch {0} gesäte Kartoffel
+{0} seeded potatoes still to come	Noch {0} gesäte Kartoffeln

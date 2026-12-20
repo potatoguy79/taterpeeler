@@ -2178,3 +2178,76 @@ Couldn't change that. Try again	Не получилось изменить. По
 Log in to the admin page again	Войди в админку ещё раз
 Helper	Помощник
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Помощники — игроки, которым команда TaterPeeler доверяет помогать другим. Они могут начать с тобой переписку в Сообщениях.
+Trails	Следы
+Hats	Шляпы
+Boards	Доски
+Seeds	Семена
+Legendary peelers	Легендарные овощечистки
+The widest blades there are: each one peels quicker than the last.	Самые широкие лезвия: каждая чистит быстрее предыдущей.
+A legendary peeler: yours for good, in your Collection with the others.	Легендарная овощечистка: твоя навсегда, в Коллекции вместе с остальными.
+Obsidian	Обсидиан
+Aurora	Аврора
+Royal	Королевская
+Finishes	Отделки
+A finish changes the colour of whichever peeler you use.	Отделка меняет цвет овощечистки, которой ты пользуешься.
+Carbon	Карбон
+Galaxy	Галактика
+Ice	Лёд
+Molten Gold	Расплавленное золото
+Peel trails	Следы
+Sparks that follow your peeler while you peel.	Искры, которые летят за овощечисткой, пока ты чистишь.
+No trail	Без следа
+No hat	Без шляпы
+Sparkle	Блеск
+Gold sparks follow your peeler.	Золотые искры летят за овощечисткой.
+Snowfall	Снегопад
+Snowflakes drift from every stroke.	Снежинки летят от каждого движения.
+Hearts	Сердечки
+Little pink hearts float up as you peel.	Пока ты чистишь, вверх летят розовые сердечки.
+Embers	Угольки
+Glowing embers rise from the blade.	От лезвия поднимаются тлеющие угольки.
+Rainbow	Радуга
+Every colour, one after another.	Все цвета, один за другим.
+Stardust	Звёздная пыль
+Blue-white stars that twinkle out.	Бело-голубые звёзды, мерцая, гаснут.
+Confetti	Конфетти
+A party in every peel.	Праздник в каждой очистке.
+Golden glow	Золотое сияние
+A warm gold light behind every stroke.	Тёплый золотой свет за каждым движением.
+TaterMaster hats	Шляпы для TaterMaster
+A hat for your potato person in TaterMaster.	Шляпа для твоего картофельного человечка в TaterMaster.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Шляпа видна на твоём картофельном человечке. (На Рождество все остальные в колпаках Санты.)
+Beanie	Шапка
+A cosy knitted beanie with a bobble.	Уютная вязаная шапка с помпоном.
+Party hat	Праздничный колпак
+Striped, pointy, a bit much. Perfect.	Полосатый, острый, чересчур. Идеально.
+Chef's hat	Поварской колпак
+For a potato who takes peeling seriously.	Для картошки, которая серьёзно относится к чистке.
+Cowboy hat	Ковбойская шляпа
+Wide brim, leather band.	Широкие поля, кожаная лента.
+Top hat	Цилиндр
+Black silk with a red band.	Чёрный шёлк с красной лентой.
+Crown	Корона
+Gold, with rubies. For the TaterMaster.	Золото с рубинами. Для TaterMaster.
+Cutting boards	Разделочные доски
+The board at the fry station.	Доска у фритюрницы.
+Maple	Клён
+A pale, smooth maple board.	Светлая гладкая кленовая доска.
+Warm cherry wood, a little red.	Тёплая вишнёвая древесина, слегка красная.
+Dark walnut with a deep grain.	Тёмный орех с глубокой текстурой.
+Whitewash	Белёная
+Wood washed pale, like a beach house.	Белёное дерево, как в пляжном домике.
+Charcoal	Уголь
+Wood stained nearly black.	Дерево, морёное почти до черноты.
+Rare potato seeds	Семена редкой картошки
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Посади семена — и следующая картошка будет редче. Редкая картошка приносит больше у фритюрницы.
+Rare seeds	Редкие семена
+Epic seeds	Эпические семена
+Legendary seed	Легендарное семечко
+Your next 5 potatoes are Rare or better.	Следующие 5 картофелин — редкие или лучше.
+Your next 5 potatoes are Epic or better.	Следующие 5 картофелин — эпические или лучше.
+Your next potato is Legendary or better.	Следующая картофелина — легендарная или лучше.
+{0} planted. Go peel!	{0} посажены. Чисти!
+{0} seeded potato still to come	Осталась {0} картофелина из семян
+{0} seeded potatoes still to come	Осталось {0} картофелин из семян
+{0} seeded potatoes still to come#few	Осталось {0} картофелины из семян

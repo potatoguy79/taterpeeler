@@ -489,7 +489,7 @@ Nobody's here yet. Be the first!	Todavía no hay nadie. ¡Sé el primero!
 You're #{0} with {1}	Vas el {0}.º con {1}
 To get on the leaderboard, save your progress to the cloud. It only takes a code.	Para salir en la clasificación, guarda tu progreso en la nube. Solo hace falta un código.
 Save to the cloud	Guardar en la nube
-Cherry	Cereza
+Cherry	Cerezo
 Ocean	Océano
 Mint	Menta
 Lavender	Lavanda
@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	No se ha podido cambiar. Inténtalo de nuevo
 Log in to the admin page again	Vuelve a iniciar sesión en la página de administración
 Helper	Ayudante
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Los Ayudantes son jugadores en los que el equipo de TaterPeeler confía para ayudar a otros. Pueden empezar una conversación contigo en Mensajes.
+Trails	Estelas
+Hats	Sombreros
+Boards	Tablas
+Seeds	Semillas
+Legendary peelers	Peladores legendarios
+The widest blades there are: each one peels quicker than the last.	Las hojas más anchas que hay: cada uno pela más rápido que el anterior.
+A legendary peeler: yours for good, in your Collection with the others.	Un pelador legendario: tuyo para siempre, en tu Colección con los demás.
+Obsidian	Obsidiana
+Aurora	Aurora
+Royal	Real
+Finishes	Acabados
+A finish changes the colour of whichever peeler you use.	Un acabado cambia el color del pelador que uses.
+Carbon	Carbono
+Galaxy	Galaxia
+Ice	Hielo
+Molten Gold	Oro fundido
+Peel trails	Estelas
+Sparks that follow your peeler while you peel.	Chispas que siguen a tu pelador mientras pelas.
+No trail	Sin estela
+No hat	Sin sombrero
+Sparkle	Destellos
+Gold sparks follow your peeler.	Chispas doradas siguen a tu pelador.
+Snowfall	Nevada
+Snowflakes drift from every stroke.	Copos de nieve caen con cada pasada.
+Hearts	Corazones
+Little pink hearts float up as you peel.	Corazoncitos rosas suben mientras pelas.
+Embers	Brasas
+Glowing embers rise from the blade.	Brasas encendidas suben desde la hoja.
+Rainbow	Arcoíris
+Every colour, one after another.	Todos los colores, uno tras otro.
+Stardust	Polvo de estrellas
+Blue-white stars that twinkle out.	Estrellas blanquiazules que se apagan titilando.
+Confetti	Confeti
+A party in every peel.	Una fiesta en cada pelada.
+Golden glow	Brillo dorado
+A warm gold light behind every stroke.	Una cálida luz dorada tras cada pasada.
+TaterMaster hats	Sombreros de TaterMaster
+A hat for your potato person in TaterMaster.	Un sombrero para tu persona patata en TaterMaster.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Tu sombrero se ve en tu propia persona patata. (En Navidad, los demás llevan gorro de Papá Noel.)
+Beanie	Gorro
+A cosy knitted beanie with a bobble.	Un gorro de lana calentito con pompón.
+Party hat	Gorro de fiesta
+Striped, pointy, a bit much. Perfect.	Con rayas, puntiagudo, un poco exagerado. Perfecto.
+Chef's hat	Gorro de chef
+For a potato who takes peeling seriously.	Para una patata que se toma en serio pelar.
+Cowboy hat	Sombrero vaquero
+Wide brim, leather band.	Ala ancha, cinta de cuero.
+Top hat	Sombrero de copa
+Black silk with a red band.	Seda negra con cinta roja.
+Crown	Corona
+Gold, with rubies. For the TaterMaster.	De oro, con rubíes. Para el TaterMaster.
+Cutting boards	Tablas de cortar
+The board at the fry station.	La tabla del puesto de patatas fritas.
+Maple	Arce
+A pale, smooth maple board.	Una tabla de arce clara y suave.
+Warm cherry wood, a little red.	Madera cálida de cerezo, un poco rojiza.
+Dark walnut with a deep grain.	Nogal oscuro de veta profunda.
+Whitewash	Blanqueada
+Wood washed pale, like a beach house.	Madera blanqueada, como de casa en la playa.
+Charcoal	Carbón
+Wood stained nearly black.	Madera teñida casi de negro.
+Rare potato seeds	Semillas de patata rara
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Planta semillas y las próximas patatas que peles serán más raras. Las patatas raras pagan más en el puesto de patatas fritas.
+Rare seeds	Semillas raras
+Epic seeds	Semillas épicas
+Legendary seed	Semilla legendaria
+Your next 5 potatoes are Rare or better.	Tus próximas 5 patatas son Raras o mejores.
+Your next 5 potatoes are Epic or better.	Tus próximas 5 patatas son Épicas o mejores.
+Your next potato is Legendary or better.	Tu próxima patata es Legendaria o mejor.
+{0} planted. Go peel!	{0} plantadas. ¡A pelar!
+{0} seeded potato still to come	Falta {0} patata sembrada
+{0} seeded potatoes still to come	Faltan {0} patatas sembradas

@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	Değiştirilemedi. Tekrar dene
 Log in to the admin page again	Yönetici sayfasına yeniden giriş yap
 Helper	Yardımcı
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Yardımcılar, TaterPeeler ekibinin başkalarına yardım etmesi için güvendiği oyunculardır. Mesajlar’da seninle sohbet başlatabilirler.
+Trails	İzler
+Hats	Şapkalar
+Boards	Tahtalar
+Seeds	Tohumlar
+Legendary peelers	Efsanevi soyacaklar
+The widest blades there are: each one peels quicker than the last.	Var olan en geniş bıçaklar: her biri bir öncekinden hızlı soyar.
+A legendary peeler: yours for good, in your Collection with the others.	Efsanevi bir soyacak: sonsuza dek senin, Koleksiyonunda diğerlerinin yanında.
+Obsidian	Obsidyen
+Aurora	Kutup ışığı
+Royal	Kraliyet
+Finishes	Kaplamalar
+A finish changes the colour of whichever peeler you use.	Kaplama, kullandığın soyacağın rengini değiştirir.
+Carbon	Karbon
+Galaxy	Galaksi
+Ice	Buz
+Molten Gold	Erimiş altın
+Peel trails	Soyma izleri
+Sparks that follow your peeler while you peel.	Soyarken soyacağını izleyen kıvılcımlar.
+No trail	İz yok
+No hat	Şapka yok
+Sparkle	Işıltı
+Gold sparks follow your peeler.	Altın kıvılcımlar soyacağını izler.
+Snowfall	Kar yağışı
+Snowflakes drift from every stroke.	Her darbeyle kar taneleri süzülür.
+Hearts	Kalpler
+Little pink hearts float up as you peel.	Soyarken küçük pembe kalpler yükselir.
+Embers	Közler
+Glowing embers rise from the blade.	Bıçaktan parlayan közler yükselir.
+Rainbow	Gökkuşağı
+Every colour, one after another.	Her renk, birbiri ardına.
+Stardust	Yıldız tozu
+Blue-white stars that twinkle out.	Parıldayıp sönen mavi-beyaz yıldızlar.
+Confetti	Konfeti
+A party in every peel.	Her soyuşta bir parti.
+Golden glow	Altın ışıltı
+A warm gold light behind every stroke.	Her darbenin ardında sıcak bir altın ışık.
+TaterMaster hats	TaterMaster şapkaları
+A hat for your potato person in TaterMaster.	TaterMaster’daki patates adamın için bir şapka.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Şapkan kendi patates adamında görünür. (Noel’de diğer herkes Noel Baba şapkası takar.)
+Beanie	Bere
+A cosy knitted beanie with a bobble.	Ponponlu, sıcacık örgü bere.
+Party hat	Parti şapkası
+Striped, pointy, a bit much. Perfect.	Çizgili, sivri, biraz abartı. Mükemmel.
+Chef's hat	Aşçı şapkası
+For a potato who takes peeling seriously.	Soymayı ciddiye alan bir patates için.
+Cowboy hat	Kovboy şapkası
+Wide brim, leather band.	Geniş kenar, deri bant.
+Top hat	Silindir şapka
+Black silk with a red band.	Kırmızı bantlı siyah ipek.
+Crown	Taç
+Gold, with rubies. For the TaterMaster.	Altın, yakutlu. TaterMaster için.
+Cutting boards	Kesme tahtaları
+The board at the fry station.	Kızartma istasyonundaki tahta.
+Maple	Akçaağaç
+A pale, smooth maple board.	Açık renkli, pürüzsüz akçaağaç tahta.
+Warm cherry wood, a little red.	Sıcak kiraz ağacı, biraz kırmızımsı.
+Dark walnut with a deep grain.	Derin damarlı koyu ceviz.
+Whitewash	Beyaz badana
+Wood washed pale, like a beach house.	Sahil evi gibi beyaza boyanmış ahşap.
+Charcoal	Kömür
+Wood stained nearly black.	Neredeyse siyaha boyanmış ahşap.
+Rare potato seeds	Nadir patates tohumları
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Tohum ek, sonraki soyacağın patatesler daha nadir olsun. Nadir patatesler kızartma istasyonunda daha çok kazandırır.
+Rare seeds	Nadir tohumlar
+Epic seeds	Epik tohumlar
+Legendary seed	Efsanevi tohum
+Your next 5 potatoes are Rare or better.	Sonraki 5 patatesin Nadir ya da daha iyi.
+Your next 5 potatoes are Epic or better.	Sonraki 5 patatesin Epik ya da daha iyi.
+Your next potato is Legendary or better.	Sonraki patatesin Efsanevi ya da daha iyi.
+{0} planted. Go peel!	{0} ekildi. Soymaya!
+{0} seeded potato still to come	{0} tohumlu patates daha gelecek
+{0} seeded potatoes still to come	{0} tohumlu patates daha gelecek

@@ -203,7 +203,7 @@ Menu	Menu
 {0} h {1} min	{0} h {1} min
 {0} h	{0} h
 {0} min	{0} min
-Peelers	Éplucheurs
+Peelers	Économes
 Peel more potatoes to unlock new ones. Wider blades peel faster.	Épluche plus de patates pour en débloquer de nouveaux. Les lames plus larges épluchent plus vite.
 In use	Utilisé
 Tap to use	Choisir
@@ -489,7 +489,7 @@ Nobody's here yet. Be the first!	Personne pour l'instant. Sois le premier !
 You're #{0} with {1}	Tu es n° {0} avec {1}
 To get on the leaderboard, save your progress to the cloud. It only takes a code.	Pour apparaître au classement, sauvegarde ta progression dans le cloud. Il suffit d'un code.
 Save to the cloud	Sauvegarder dans le cloud
-Cherry	Cerise
+Cherry	Merisier
 Ocean	Océan
 Mint	Menthe
 Lavender	Lavande
@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	Impossible de changer ça. Réessaie
 Log in to the admin page again	Reconnecte-toi à la page d’administration
 Helper	Assistant
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Les Assistants sont des joueurs à qui l’équipe TaterPeeler fait confiance pour aider les autres. Ils peuvent commencer une conversation avec toi dans Messages.
+Trails	Traînées
+Hats	Chapeaux
+Boards	Planches
+Seeds	Graines
+Legendary peelers	Économes légendaires
+The widest blades there are: each one peels quicker than the last.	Les lames les plus larges qui soient : chacun épluche plus vite que le précédent.
+A legendary peeler: yours for good, in your Collection with the others.	Un économe légendaire : à toi pour toujours, dans ta Collection avec les autres.
+Obsidian	Obsidienne
+Aurora	Aurore
+Royal	Royal
+Finishes	Finitions
+A finish changes the colour of whichever peeler you use.	Une finition change la couleur de l’économe que tu utilises.
+Carbon	Carbone
+Galaxy	Galaxie
+Ice	Glace
+Molten Gold	Or fondu
+Peel trails	Traînées
+Sparks that follow your peeler while you peel.	Des étincelles qui suivent ton économe pendant que tu épluches.
+No trail	Pas de traînée
+No hat	Pas de chapeau
+Sparkle	Étincelles
+Gold sparks follow your peeler.	Des étincelles dorées suivent ton économe.
+Snowfall	Chute de neige
+Snowflakes drift from every stroke.	Des flocons tombent à chaque coup.
+Hearts	Cœurs
+Little pink hearts float up as you peel.	De petits cœurs roses s’envolent pendant que tu épluches.
+Embers	Braises
+Glowing embers rise from the blade.	Des braises incandescentes s’élèvent de la lame.
+Rainbow	Arc-en-ciel
+Every colour, one after another.	Toutes les couleurs, l’une après l’autre.
+Stardust	Poussière d’étoiles
+Blue-white stars that twinkle out.	Des étoiles bleu-blanc qui scintillent et s’éteignent.
+Confetti	Confettis
+A party in every peel.	Une fête à chaque épluchure.
+Golden glow	Lueur dorée
+A warm gold light behind every stroke.	Une chaude lumière dorée derrière chaque coup.
+TaterMaster hats	Chapeaux TaterMaster
+A hat for your potato person in TaterMaster.	Un chapeau pour ton personnage patate dans TaterMaster.
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	Ton chapeau apparaît sur ton propre personnage patate. (À Noël, tous les autres portent un bonnet de Père Noël.)
+Beanie	Bonnet
+A cosy knitted beanie with a bobble.	Un bonnet tricoté douillet avec un pompon.
+Party hat	Chapeau de fête
+Striped, pointy, a bit much. Perfect.	Rayé, pointu, un peu trop. Parfait.
+Chef's hat	Toque de chef
+For a potato who takes peeling seriously.	Pour une patate qui prend l’épluchage au sérieux.
+Cowboy hat	Chapeau de cowboy
+Wide brim, leather band.	Large bord, bande de cuir.
+Top hat	Haut-de-forme
+Black silk with a red band.	De la soie noire avec un ruban rouge.
+Crown	Couronne
+Gold, with rubies. For the TaterMaster.	En or, avec des rubis. Pour le TaterMaster.
+Cutting boards	Planches à découper
+The board at the fry station.	La planche du poste à frites.
+Maple	Érable
+A pale, smooth maple board.	Une planche d’érable claire et lisse.
+Warm cherry wood, a little red.	Un merisier chaleureux, un peu rouge.
+Dark walnut with a deep grain.	Du noyer sombre au veinage profond.
+Whitewash	Blanchie
+Wood washed pale, like a beach house.	Du bois blanchi, comme dans une maison de plage.
+Charcoal	Charbon
+Wood stained nearly black.	Du bois teinté presque noir.
+Rare potato seeds	Graines de patates rares
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	Plante des graines et tes prochaines patates seront plus rares. Les patates rares rapportent plus au poste à frites.
+Rare seeds	Graines rares
+Epic seeds	Graines épiques
+Legendary seed	Graine légendaire
+Your next 5 potatoes are Rare or better.	Tes 5 prochaines patates sont Rares ou mieux.
+Your next 5 potatoes are Epic or better.	Tes 5 prochaines patates sont Épiques ou mieux.
+Your next potato is Legendary or better.	Ta prochaine patate est Légendaire ou mieux.
+{0} planted. Go peel!	{0} plantées. À l’épluchage !
+{0} seeded potato still to come	Encore {0} patate semée à venir
+{0} seeded potatoes still to come	Encore {0} patates semées à venir

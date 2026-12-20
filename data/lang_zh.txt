@@ -203,7 +203,7 @@ Menu	菜单
 {0} h {1} min	{0} 小时 {1} 分钟
 {0} h	{0} 小时
 {0} min	{0} 分钟
-Peelers	削皮刀
+Peelers	削皮器
 Peel more potatoes to unlock new ones. Wider blades peel faster.	多削些土豆来解锁新的削皮刀。刀片越宽，削得越快。
 In use	使用中
 Tap to use	点击使用
@@ -489,7 +489,7 @@ Nobody's here yet. Be the first!	这里还没有人。来当第一个吧！
 You're #{0} with {1}	你排第 {0} 名，成绩 {1}
 To get on the leaderboard, save your progress to the cloud. It only takes a code.	想上排行榜，就把进度存到云端。只需要一个代码。
 Save to the cloud	存到云端
-Cherry	樱桃
+Cherry	樱桃木
 Ocean	海洋
 Mint	薄荷
 Lavender	薰衣草
@@ -2150,3 +2150,75 @@ Couldn't change that. Try again	没能更改，请再试一次
 Log in to the admin page again	请重新登录管理页面
 Helper	帮手
 Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	帮手是 TaterPeeler 团队信任、可以帮助别人的玩家。他们可以在消息里和你发起对话。
+Trails	拖尾
+Hats	帽子
+Boards	砧板
+Seeds	种子
+Legendary peelers	传说削皮器
+The widest blades there are: each one peels quicker than the last.	最宽的刀刃：一个比一个削得快。
+A legendary peeler: yours for good, in your Collection with the others.	传说削皮器：永远属于你，和其他削皮器一起放在收藏里。
+Obsidian	黑曜石
+Aurora	极光
+Royal	皇家
+Finishes	涂装
+A finish changes the colour of whichever peeler you use.	涂装会改变你正在用的削皮器的颜色。
+Carbon	碳纤维
+Galaxy	星河
+Ice	冰
+Molten Gold	熔金
+Peel trails	削皮拖尾
+Sparks that follow your peeler while you peel.	削皮时跟着削皮器的火花。
+No trail	无拖尾
+No hat	无帽子
+Sparkle	闪光
+Gold sparks follow your peeler.	金色火花跟着你的削皮器。
+Snowfall	飘雪
+Snowflakes drift from every stroke.	每一下都会飘落雪花。
+Hearts	爱心
+Little pink hearts float up as you peel.	削皮时会飘起粉色小爱心。
+Embers	余烬
+Glowing embers rise from the blade.	刀刃上升起发光的余烬。
+Rainbow	彩虹
+Every colour, one after another.	所有颜色，一个接一个。
+Stardust	星尘
+Blue-white stars that twinkle out.	闪烁消失的蓝白星星。
+Confetti	彩纸
+A party in every peel.	每一下都是派对。
+Golden glow	金色光辉
+A warm gold light behind every stroke.	每一下后面都有温暖的金光。
+TaterMaster hats	TaterMaster 帽子
+A hat for your potato person in TaterMaster.	给你在 TaterMaster 里的土豆人戴的帽子。
+Your hat shows on your own potato person. (At Christmas, everyone else wears a Santa hat.)	帽子会出现在你自己的土豆人身上。（圣诞节时，其他人都戴圣诞帽。）
+Beanie	毛线帽
+A cosy knitted beanie with a bobble.	带毛球的暖和针织帽。
+Party hat	派对帽
+Striped, pointy, a bit much. Perfect.	有条纹，尖尖的，有点夸张。完美。
+Chef's hat	厨师帽
+For a potato who takes peeling seriously.	献给认真削皮的土豆。
+Cowboy hat	牛仔帽
+Wide brim, leather band.	宽帽檐，皮带。
+Top hat	礼帽
+Black silk with a red band.	黑丝绸配红色缎带。
+Crown	王冠
+Gold, with rubies. For the TaterMaster.	黄金镶红宝石。献给 TaterMaster。
+Cutting boards	砧板
+The board at the fry station.	炸薯条台的砧板。
+Maple	枫木
+A pale, smooth maple board.	浅色光滑的枫木板。
+Warm cherry wood, a little red.	温暖的樱桃木，略带红色。
+Dark walnut with a deep grain.	纹理深邃的深色胡桃木。
+Whitewash	白洗木
+Wood washed pale, like a beach house.	像海滨小屋那样洗白的木头。
+Charcoal	炭黑
+Wood stained nearly black.	几乎染成黑色的木头。
+Rare potato seeds	稀有土豆种子
+Plant some seeds and the next potatoes you peel are rarer. Rarer potatoes pay more at the fry station.	种下种子，接下来削的土豆会更稀有。越稀有的土豆在炸薯条台赚得越多。
+Rare seeds	稀有种子
+Epic seeds	史诗种子
+Legendary seed	传说种子
+Your next 5 potatoes are Rare or better.	接下来 5 个土豆都是稀有或更好。
+Your next 5 potatoes are Epic or better.	接下来 5 个土豆都是史诗或更好。
+Your next potato is Legendary or better.	下一个土豆是传说或更好。
+{0} planted. Go peel!	{0}已种下。去削吧！
+{0} seeded potato still to come	还有 {0} 个种子土豆
+{0} seeded potatoes still to come	还有 {0} 个种子土豆
