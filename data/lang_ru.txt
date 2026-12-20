@@ -2323,3 +2323,10 @@ That's a lot of notifications for now. The message was sent without one	Пока
 {0} sent you a message	{0} прислал(а) тебе сообщение
 Delivered, with a notification	Доставлено, с уведомлением
 Message notifications are coming soon	Уведомления о сообщениях скоро появятся
+Save	Сохранить
+Close	Закрыть
+Peeler: on	Овощечистка: да
+Peeler: off	Овощечистка: нет
+Stamp: on	Штамп: да
+Stamp: off	Штамп: нет
+Drag to turn the potato. Take the photo when it looks right	Перетаскивай, чтобы повернуть картошку. Снимай, когда понравится

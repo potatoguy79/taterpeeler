@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	Son much
 {0} sent you a message	{0} te envió un mensaje
 Delivered, with a notification	Entregado, con notificación
 Message notifications are coming soon	Las notificaciones de mensajes llegarán pronto
+Save	Guardar
+Close	Cerrar
+Peeler: on	Pelador: sí
+Peeler: off	Pelador: no
+Stamp: on	Sello: sí
+Stamp: off	Sello: no
+Drag to turn the potato. Take the photo when it looks right	Arrastra para girar la papa. Toma la foto cuando se vea bien

@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	Şimdili
 {0} sent you a message	{0} sana bir mesaj gönderdi
 Delivered, with a notification	Bildirimle teslim edildi
 Message notifications are coming soon	Mesaj bildirimleri yakında geliyor
+Save	Kaydet
+Close	Kapat
+Peeler: on	Soyacak: açık
+Peeler: off	Soyacak: kapalı
+Stamp: on	Damga: açık
+Stamp: off	Damga: kapalı
+Drag to turn the potato. Take the photo when it looks right	Patatesi çevirmek için sürükle. Güzel görününce fotoğrafı çek

@@ -637,6 +637,33 @@
   }
   /* 5.0: Messages' bar: docked at the bottom like a texting app, open for as long as the conversation is. Each message
      sent is answered on the same request (the bar stays); typing tells the game (for "typing..."); kind -1 closes it */
+  /* 5.0: photo mode: the picture, with Share (the phone's share sheet, so Photos too), Save and Close */
+  let photoReq = null;
+  function photoShow(blob, q) {
+    const url = URL.createObjectURL(blob), L3 = q.labels;
+    const file = (() => { try { return new File([blob], q.name, { type: 'image/png' }); } catch (e) { return null; } })();
+    const wrap = document.createElement('div');
+    wrap.style.cssText = 'position:fixed;inset:0;z-index:60;background:rgba(10,8,6,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;opacity:0;transition:opacity .25s;-webkit-user-select:none;user-select:none';
+    const img = document.createElement('img'); img.src = url; img.alt = q.name;
+    img.style.cssText = 'max-width:min(92vw,900px);max-height:70vh;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.5);background:#fff;-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default';
+    const row = document.createElement('div'); row.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;justify-content:center';
+    const btn = (label, primary, fn) => {
+      const b = document.createElement('button'); b.textContent = label;
+      b.style.cssText = 'font:600 16px system-ui,-apple-system,sans-serif;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;' +
+        (primary ? 'background:#C8323A;color:#fff' : 'background:#F4EFE6;color:#221E1A');
+      b.onclick = e => { e.stopPropagation(); fn(); }; row.appendChild(b); return b;
+    };
+    const close = () => { wrap.style.opacity = '0'; setTimeout(() => { wrap.remove(); URL.revokeObjectURL(url); }, 260); };
+    const save = () => { const a = document.createElement('a'); a.href = url; a.download = q.name; document.body.appendChild(a); a.click(); a.remove(); };
+    if (file && navigator.canShare && navigator.canShare({ files: [file] }))
+      btn(L3[0] || 'Share', true, () => { navigator.share({ files: [file] }).catch(() => {}); });
+    btn(L3[1] || 'Save', !(file && navigator.canShare && navigator.canShare({ files: [file] })), save);
+    btn(L3[2] || 'Close', false, close);
+    wrap.onclick = e => { if (e.target === wrap) close(); };
+    wrap.append(img, row); document.body.appendChild(wrap);
+    requestAnimationFrame(() => { wrap.style.opacity = '1'; });
+    window.__tpPhoto = { size: blob.size, name: q.name };   /* (tests) */
+  }
   function openChatBar(req, title, maxlen) {
     if (!document.getElementById('tp-chat-style')) {
       const st = document.createElement('style'); st.id = 'tp-chat-style';
@@ -1031,6 +1058,7 @@
       views(); if (wp) i32[wp >> 2] = o.v.videoWidth; if (hp) i32[hp >> 2] = o.v.videoHeight;
       return o.tex;
     },
+    plat_photo: (fp, lp) => { photoReq = { name: str(fp), labels: str(lp).split('|') }; },   /* 5.0: photo mode (taken once this frame is drawn) */
     plat_save_image: (np, sp) => {   /* 4.0: Share: the QR code, downloaded */
       const a = document.createElement('a'); a.href = 'data/' + str(np); a.download = str(sp);
       document.body.appendChild(a); a.click(); a.remove();
@@ -1352,6 +1380,7 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       if (sharpReady.length) sharpSwap();
       perfSample(t - lastFrameT);
       lastFrameT = t; pollPads(); ex.tp_frame(t / 1000);
+      if (photoReq) { const q = photoReq; photoReq = null; try { canvas.toBlob(b => { if (b) photoShow(b, q); }, 'image/png'); } catch (e) {} }   /* (right after drawing: the frame is still there) */
     };
     requestAnimationFrame(frame);
     window.__taterpeeler = { exports: ex, crashes: () => crashes };

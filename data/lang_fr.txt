@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	Ça fait
 {0} sent you a message	{0} t’a envoyé un message
 Delivered, with a notification	Distribué, avec une notification
 Message notifications are coming soon	Les notifications de messages arrivent bientôt
+Save	Enregistrer
+Close	Fermer
+Peeler: on	Économe : oui
+Peeler: off	Économe : non
+Stamp: on	Tampon : oui
+Stamp: off	Tampon : non
+Drag to turn the potato. Take the photo when it looks right	Fais glisser pour tourner la patate. Prends la photo quand c’est bien

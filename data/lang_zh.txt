@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	通知�
 {0} sent you a message	{0} 给你发了一条消息
 Delivered, with a notification	已送达，并附通知
 Message notifications are coming soon	消息通知即将推出
+Save	保存
+Close	关闭
+Peeler: on	削皮器：显示
+Peeler: off	削皮器：隐藏
+Stamp: on	印章：显示
+Stamp: off	印章：隐藏
+Drag to turn the potato. Take the photo when it looks right	拖动来转动土豆，看着合适时就拍照

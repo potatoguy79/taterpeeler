@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	今は�
 {0} sent you a message	{0}からメッセージが届きました
 Delivered, with a notification	通知つきで配信済み
 Message notifications are coming soon	メッセージ通知はもうすぐです
+Save	保存
+Close	閉じる
+Peeler: on	ピーラー：あり
+Peeler: off	ピーラー：なし
+Stamp: on	スタンプ：あり
+Stamp: off	スタンプ：なし
+Drag to turn the potato. Take the photo when it looks right	ドラッグでじゃがいもを回して、いい感じのときに撮影

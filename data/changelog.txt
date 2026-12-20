@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 58 | Dec 20, 2026
+- New: photo mode. In Peel on the website, tap the camera by the pause button: everything else leaves the screen, and you can turn the potato any way you like.
+- Tap the round button to take the photo. Share it (your phone's share sheet, so it can go straight to Photos) or save it.
+- Put the peeler away for the photo, and turn the small TaterPeeler stamp in the corner on or off.
+
 == 57 | Dec 20, 2026
 - New: a bell in each conversation in Messages. Turn it on and the other player gets a notification with each message you send, if they aren't already reading the conversation.
 - A message sent with the bell comes down as a banner in the other player's game, whatever they're doing. Tap it to open the conversation.

@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	Das sind
 {0} sent you a message	{0} hat dir eine Nachricht geschickt
 Delivered, with a notification	Zugestellt, mit Benachrichtigung
 Message notifications are coming soon	Nachrichten-Benachrichtigungen kommen bald
+Save	Speichern
+Close	Schließen
+Peeler: on	Schäler: an
+Peeler: off	Schäler: aus
+Stamp: on	Stempel: an
+Stamp: off	Stempel: aus
+Drag to turn the potato. Take the photo when it looks right	Zieh, um die Kartoffel zu drehen. Mach das Foto, wenn es passt

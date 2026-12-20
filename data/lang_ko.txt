@@ -2294,3 +2294,10 @@ That's a lot of notifications for now. The message was sent without one	지금�
 {0} sent you a message	{0}님이 메시지를 보냈어요
 Delivered, with a notification	알림과 함께 전달됨
 Message notifications are coming soon	메시지 알림은 곧 나와요
+Save	저장
+Close	닫기
+Peeler: on	필러: 켬
+Peeler: off	필러: 끔
+Stamp: on	스탬프: 켬
+Stamp: off	스탬프: 끔
+Drag to turn the potato. Take the photo when it looks right	드래그해서 감자를 돌리고, 마음에 들면 사진을 찍어요
