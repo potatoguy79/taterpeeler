@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	Der Pokal ist vorbei. So ging er aus.
 No scores yet. Be the first!	Noch keine Punkte. Sei der Erste!
 Secret Santa: a present for you!	Wichteln: ein Geschenk für dich!
 Christmas Eve Cup: your prize is waiting	Heiligabend-Pokal: dein Preis wartet
+Ornaments	Christbaumschmuck
+{0} of 12 found	{0} von 12 gefunden
+Every ornament found. Merry Christmas!	Alles gefunden. Frohe Weihnachten!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	An Weihnachten hängt an manchen Kartoffeln Christbaumschmuck. Finde alle 12 für 2.500 TaterCoins.
+You found an ornament: {0}	Du hast Schmuck gefunden: {0}
+Claim 2,500 TaterCoins	2.500 TaterCoins abholen
+Red bauble	Rote Kugel
+Gold bauble	Goldene Kugel
+Silver stripes	Silberne Streifen
+Green glass	Grünes Glas
+Snowflake bauble	Schneeflocken-Kugel
+Candy stripes	Zuckerstangen-Streifen
+Silver bell	Silberne Glocke
+Pinecone	Tannenzapfen
+Potato ornament	Kartoffel-Anhänger
+Icicle	Eiszapfen
+Plum and gold	Pflaume und Gold
+Golden potato	Goldene Kartoffel

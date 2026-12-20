@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	The Cup be over. Here’s how it ended.
 No scores yet. Be the first!	No scores yet. Be the first!
 Secret Santa: a present for you!	Secret Santa: a present for ye!
 Christmas Eve Cup: your prize is waiting	Christmas Eve Cup: yer booty awaits
+Ornaments	Ornaments
+{0} of 12 found	{0} o’ 12 found
+Every ornament found. Merry Christmas!	Every ornament found. Merry Christmas!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	While it be Christmas, some spuds carry an ornament. Find all 12 for 2,500 TaterCoins.
+You found an ornament: {0}	Ye found an ornament: {0}
+Claim 2,500 TaterCoins	Claim 2,500 TaterCoins
+Red bauble	Red bauble
+Gold bauble	Gold bauble
+Silver stripes	Silver stripes
+Green glass	Green glass
+Snowflake bauble	Snowflake bauble
+Candy stripes	Candy stripes
+Silver bell	Silver bell
+Pinecone	Pinecone
+Potato ornament	Spud ornament
+Icicle	Icicle
+Plum and gold	Plum an’ gold
+Golden potato	Golden spud

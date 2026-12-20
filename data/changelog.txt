@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 52 | Dec 20, 2026
+- New: ornaments. While it's Christmas, some potatoes have an ornament on them. There are 12 to find, and the golden potato is always the last.
+- Your ornaments are kept in a box on the Christmas page. Tap one to see its name.
+- Find all 12 for 2,500 TaterCoins.
+
 == 51 | Dec 20, 2026
 - TaterMaster at Christmas: the potato people wear Santa hats.
 - TaterMaster's back room has a little tree in the corner, a wreath and a string of dim lights along the wall, and snow outside the window instead of rain.

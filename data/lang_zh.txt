@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	杯赛结束了。最终结果如下。
 No scores yet. Be the first!	还没有成绩。来做第一个吧！
 Secret Santa: a present for you!	神秘圣诞老人：有你的礼物！
 Christmas Eve Cup: your prize is waiting	平安夜杯：你的奖品在等你
+Ornaments	挂饰
+{0} of 12 found	已找到 {0}/12
+Every ornament found. Merry Christmas!	所有挂饰都找到了。圣诞快乐！
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	圣诞期间，有些土豆上挂着挂饰。集齐 12 个可得 2,500 个 TaterCoins。
+You found an ornament: {0}	你找到了一个挂饰：{0}
+Claim 2,500 TaterCoins	领取 2,500 个 TaterCoins
+Red bauble	红色彩球
+Gold bauble	金色彩球
+Silver stripes	银色条纹
+Green glass	绿色玻璃球
+Snowflake bauble	雪花彩球
+Candy stripes	糖果条纹
+Silver bell	银色铃铛
+Pinecone	松果
+Potato ornament	土豆挂饰
+Icicle	冰柱
+Plum and gold	梅紫配金
+Golden potato	金色土豆

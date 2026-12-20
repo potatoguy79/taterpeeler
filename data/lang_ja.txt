@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	カップは終わりました。結果は
 No scores yet. Be the first!	まだスコアがありません。一番乗りしよう！
 Secret Santa: a present for you!	シークレットサンタ：プレゼントが届きました！
 Christmas Eve Cup: your prize is waiting	クリスマスイブ杯：賞品を受け取れます
+Ornaments	オーナメント
+{0} of 12 found	12個中{0}個
+Every ornament found. Merry Christmas!	すべてのオーナメントを見つけました。メリークリスマス！
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	クリスマスの間、オーナメントのついたジャガイモがあります。12個全部集めると2,500 TaterCoin。
+You found an ornament: {0}	オーナメントを見つけた：{0}
+Claim 2,500 TaterCoins	2,500 TaterCoinを受け取る
+Red bauble	赤いボール
+Gold bauble	金のボール
+Silver stripes	銀のしま模様
+Green glass	緑のガラス
+Snowflake bauble	雪の結晶のボール
+Candy stripes	キャンディのしま模様
+Silver bell	銀のベル
+Pinecone	松ぼっくり
+Potato ornament	ジャガイモのオーナメント
+Icicle	つらら
+Plum and gold	プラムとゴールド
+Golden potato	金のジャガイモ

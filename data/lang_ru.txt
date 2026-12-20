@@ -2109,3 +2109,21 @@ The Cup is over. Here's how it ended.	Кубок окончен. Вот итог
 No scores yet. Be the first!	Пока нет результатов. Будь первым!
 Secret Santa: a present for you!	Тайный Санта: подарок для тебя!
 Christmas Eve Cup: your prize is waiting	Кубок сочельника: приз ждёт тебя
+Ornaments	Игрушки
+{0} of 12 found	Найдено {0} из 12
+Every ornament found. Merry Christmas!	Все игрушки найдены. С Рождеством!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	На Рождество на некоторых картофелинах есть игрушка. Собери все 12 и получи 2 500 TaterCoins.
+You found an ornament: {0}	Ты нашёл игрушку: {0}
+Claim 2,500 TaterCoins	Забрать 2 500 TaterCoins
+Red bauble	Красный шар
+Gold bauble	Золотой шар
+Silver stripes	Серебряные полоски
+Green glass	Зелёное стекло
+Snowflake bauble	Шар со снежинкой
+Candy stripes	Карамельные полоски
+Silver bell	Серебряный колокольчик
+Pinecone	Шишка
+Potato ornament	Картофельная игрушка
+Icicle	Сосулька
+Plum and gold	Сливовый с золотом
+Golden potato	Золотая картошка

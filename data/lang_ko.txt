@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	컵이 끝났어요. 결과는 이래요.
 No scores yet. Be the first!	아직 점수가 없어요. 첫 번째가 되어 보세요!
 Secret Santa: a present for you!	시크릿 산타: 선물이 도착했어요!
 Christmas Eve Cup: your prize is waiting	크리스마스 이브 컵: 상품이 기다려요
+Ornaments	오너먼트
+{0} of 12 found	12개 중 {0}개 찾음
+Every ornament found. Merry Christmas!	오너먼트를 모두 찾았어요. 메리 크리스마스!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	크리스마스 동안 어떤 감자에는 오너먼트가 달려 있어요. 12개를 모두 찾으면 2,500 TaterCoin.
+You found an ornament: {0}	오너먼트를 찾았어요: {0}
+Claim 2,500 TaterCoins	2,500 TaterCoin 받기
+Red bauble	빨간 볼
+Gold bauble	금색 볼
+Silver stripes	은색 줄무늬
+Green glass	초록 유리
+Snowflake bauble	눈송이 볼
+Candy stripes	캔디 줄무늬
+Silver bell	은색 종
+Pinecone	솔방울
+Potato ornament	감자 오너먼트
+Icicle	고드름
+Plum and gold	자두색과 금색
+Golden potato	황금 감자

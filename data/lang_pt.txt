@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	A Taça acabou. Veja como terminou.
 No scores yet. Be the first!	Ainda não há pontuações. Seja o primeiro!
 Secret Santa: a present for you!	Amigo secreto: um presente para você!
 Christmas Eve Cup: your prize is waiting	Taça da Véspera de Natal: seu prêmio está esperando
+Ornaments	Enfeites
+{0} of 12 found	{0} de 12 encontrados
+Every ornament found. Merry Christmas!	Todos os enfeites encontrados. Feliz Natal!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	No Natal, algumas batatas vêm com um enfeite. Encontre os 12 e ganhe 2.500 TaterCoins.
+You found an ornament: {0}	Você encontrou um enfeite: {0}
+Claim 2,500 TaterCoins	Resgatar 2.500 TaterCoins
+Red bauble	Bola vermelha
+Gold bauble	Bola dourada
+Silver stripes	Listras prateadas
+Green glass	Vidro verde
+Snowflake bauble	Bola de floco de neve
+Candy stripes	Listras de bengala
+Silver bell	Sino prateado
+Pinecone	Pinha
+Potato ornament	Enfeite de batata
+Icicle	Pingente de gelo
+Plum and gold	Ameixa e dourado
+Golden potato	Batata dourada

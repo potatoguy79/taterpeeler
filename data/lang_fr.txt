@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	La Coupe est terminée. Voici le résultat
 No scores yet. Be the first!	Pas encore de scores. Sois le premier !
 Secret Santa: a present for you!	Père Noël secret : un cadeau pour toi !
 Christmas Eve Cup: your prize is waiting	Coupe du réveillon : ton prix t’attend
+Ornaments	Décorations
+{0} of 12 found	{0} sur 12 trouvées
+Every ornament found. Merry Christmas!	Toutes les décorations trouvées. Joyeux Noël !
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	Pendant Noël, certaines pommes de terre portent une décoration. Trouve les 12 pour 2 500 TaterCoins.
+You found an ornament: {0}	Tu as trouvé une décoration : {0}
+Claim 2,500 TaterCoins	Récupérer 2 500 TaterCoins
+Red bauble	Boule rouge
+Gold bauble	Boule dorée
+Silver stripes	Rayures argentées
+Green glass	Verre vert
+Snowflake bauble	Boule flocon
+Candy stripes	Rayures sucre d’orge
+Silver bell	Cloche argentée
+Pinecone	Pomme de pin
+Potato ornament	Décoration patate
+Icicle	Glaçon
+Plum and gold	Prune et or
+Golden potato	Patate dorée

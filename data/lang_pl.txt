@@ -2109,3 +2109,21 @@ The Cup is over. Here's how it ended.	Puchar się skończył. Oto wyniki.
 No scores yet. Be the first!	Jeszcze nie ma wyników. Bądź pierwszy!
 Secret Santa: a present for you!	Tajemniczy Mikołaj: prezent dla ciebie!
 Christmas Eve Cup: your prize is waiting	Wigilijny Puchar: nagroda czeka
+Ornaments	Bombki
+{0} of 12 found	Znaleziono {0} z 12
+Every ornament found. Merry Christmas!	Wszystkie bombki znalezione. Wesołych Świąt!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	W święta niektóre ziemniaki mają bombkę. Znajdź wszystkie 12, a dostaniesz 2500 TaterCoins.
+You found an ornament: {0}	Znalazłeś bombkę: {0}
+Claim 2,500 TaterCoins	Odbierz 2500 TaterCoins
+Red bauble	Czerwona bombka
+Gold bauble	Złota bombka
+Silver stripes	Srebrne paski
+Green glass	Zielone szkło
+Snowflake bauble	Bombka ze śnieżynką
+Candy stripes	Cukierkowe paski
+Silver bell	Srebrny dzwonek
+Pinecone	Szyszka
+Potato ornament	Bombka-ziemniak
+Icicle	Sopel
+Plum and gold	Śliwka i złoto
+Golden potato	Złoty ziemniak

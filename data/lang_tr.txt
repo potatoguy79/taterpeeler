@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	Kupa bitti. İşte sonuçlar.
 No scores yet. Be the first!	Henüz skor yok. İlk sen ol!
 Secret Santa: a present for you!	Gizli Noel Baba: sana bir hediye var!
 Christmas Eve Cup: your prize is waiting	Noel Arifesi Kupası: ödülün seni bekliyor
+Ornaments	Süsler
+{0} of 12 found	12’den {0} bulundu
+Every ornament found. Merry Christmas!	Tüm süsler bulundu. Mutlu Noeller!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	Noel boyunca bazı patateslerde süs var. 12’sini de bul, 2.500 TaterCoin kazan.
+You found an ornament: {0}	Bir süs buldun: {0}
+Claim 2,500 TaterCoins	2.500 TaterCoin al
+Red bauble	Kırmızı top
+Gold bauble	Altın top
+Silver stripes	Gümüş çizgili
+Green glass	Yeşil cam
+Snowflake bauble	Kar tanesi top
+Candy stripes	Şeker çizgili
+Silver bell	Gümüş çan
+Pinecone	Çam kozalağı
+Potato ornament	Patates süsü
+Icicle	Buz saçağı
+Plum and gold	Erik ve altın
+Golden potato	Altın patates

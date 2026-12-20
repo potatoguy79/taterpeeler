@@ -2082,3 +2082,21 @@ The Cup is over. Here's how it ended.	La Copa terminó. Así quedó.
 No scores yet. Be the first!	Aún no hay puntuaciones. ¡Sé el primero!
 Secret Santa: a present for you!	Amigo invisible: ¡un regalo para ti!
 Christmas Eve Cup: your prize is waiting	Copa de Nochebuena: tu premio te espera
+Ornaments	Adornos
+{0} of 12 found	{0} de 12 encontrados
+Every ornament found. Merry Christmas!	Encontraste todos los adornos. ¡Feliz Navidad!
+While it's Christmas, some potatoes have an ornament on them. Find all 12 for 2,500 TaterCoins.	En Navidad, algunas papas traen un adorno. Encuentra los 12 y gana 2,500 TaterCoins.
+You found an ornament: {0}	Encontraste un adorno: {0}
+Claim 2,500 TaterCoins	Reclamar 2,500 TaterCoins
+Red bauble	Bola roja
+Gold bauble	Bola dorada
+Silver stripes	Rayas plateadas
+Green glass	Vidrio verde
+Snowflake bauble	Bola de copo de nieve
+Candy stripes	Rayas de bastón
+Silver bell	Campana plateada
+Pinecone	Piña
+Potato ornament	Adorno de papa
+Icicle	Carámbano
+Plum and gold	Ciruela y oro
+Golden potato	Papa dorada
