@@ -2007,3 +2007,23 @@ Jan 2	Jan 2
 Jan 3	Jan 3
 Jan 4	Jan 4
 Jan 5	Jan 5
+Peel-a-thon	Peel-a-thon
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Every spud any sailor peels this Christmas goes into one tally. When it reaches a goal, every hand that helped gets the booty.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Couldn’t reach port. Yer spuds still count: they be sent when ye’re back online.
+potatoes peeled together	spuds peeled by the whole crew
+The Peel-a-thon is over. Thank you for peeling!	The Peel-a-thon be over. Thank ye for peelin’!
+Next goal: {0}. {1} to go.	Next goal: {0}. {1} more to go.
+Every goal reached. Thank you, everyone!	Every goal reached. Thank ye, the whole crew!
+Snowflake peeler	Snowflake peeler
+Snowflake	Snowflake
+Claim	Claim
+Claimed	Claimed
+Peel one to claim	Peel one to claim it
+You've added {0} potato.	Ye’ve added {0} spud.
+You've added {0} potatoes.	Ye’ve added {0} spuds.
+Christmas leaderboard	Christmas leaderboard
+Who's peeled the most since December 1	Who’s peeled the most since December 1
+Potatoes peeled this Christmas, from December 1 to January 5.	Spuds peeled this Christmas, from December 1 to January 5.
+Peel-a-thon: a reward to claim	Peel-a-thon: booty to claim
+Peel-a-thon: {0} potatoes peeled together	Peel-a-thon: {0} spuds peeled by the crew
+The Snowflake peeler is yours	The Snowflake peeler be yers

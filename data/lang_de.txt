@@ -2007,3 +2007,23 @@ Jan 2	2. Jan.
 Jan 3	3. Jan.
 Jan 4	4. Jan.
 Jan 5	5. Jan.
+Peel-a-thon	Schäl-a-thon
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Jede Kartoffel, die an Weihnachten irgendwer schält, zählt in eine gemeinsame Zahl. Erreicht sie ein Ziel, bekommen alle, die mitgeholfen haben, die Belohnung.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Keine Verbindung. Deine Kartoffeln zählen trotzdem: Sie werden gesendet, sobald du wieder online bist.
+potatoes peeled together	gemeinsam geschälte Kartoffeln
+The Peel-a-thon is over. Thank you for peeling!	Der Schäl-a-thon ist vorbei. Danke fürs Schälen!
+Next goal: {0}. {1} to go.	Nächstes Ziel: {0}. Noch {1}.
+Every goal reached. Thank you, everyone!	Alle Ziele erreicht. Danke an alle!
+Snowflake peeler	Schneeflocken-Schäler
+Snowflake	Schneeflocke
+Claim	Abholen
+Claimed	Abgeholt
+Peel one to claim	Schäl eine, um sie abzuholen
+You've added {0} potato.	Du hast {0} Kartoffel beigetragen.
+You've added {0} potatoes.	Du hast {0} Kartoffeln beigetragen.
+Christmas leaderboard	Weihnachts-Bestenliste
+Who's peeled the most since December 1	Wer seit dem 1. Dezember am meisten geschält hat
+Potatoes peeled this Christmas, from December 1 to January 5.	Geschälte Kartoffeln an Weihnachten, vom 1. Dezember bis zum 5. Januar.
+Peel-a-thon: a reward to claim	Schäl-a-thon: eine Belohnung wartet
+Peel-a-thon: {0} potatoes peeled together	Schäl-a-thon: {0} Kartoffeln gemeinsam geschält
+The Snowflake peeler is yours	Der Schneeflocken-Schäler gehört dir

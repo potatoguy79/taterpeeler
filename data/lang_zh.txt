@@ -2007,3 +2007,23 @@ Jan 2	1月2日
 Jan 3	1月3日
 Jan 4	1月4日
 Jan 5	1月5日
+Peel-a-thon	削皮马拉松
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	这个圣诞节里每个人削的每一个土豆都会算进同一个总数。达到目标时，所有出过力的人都能领到奖励。
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	无法连接。你削的土豆照样算数：重新联网后就会发送。
+potatoes peeled together	个土豆，大家一起削的
+The Peel-a-thon is over. Thank you for peeling!	削皮马拉松结束了。谢谢你来削皮！
+Next goal: {0}. {1} to go.	下一个目标：{0}。还差{1}。
+Every goal reached. Thank you, everyone!	所有目标都达成了。谢谢大家！
+Snowflake peeler	雪花削皮器
+Snowflake	雪花
+Claim	领取
+Claimed	已领取
+Peel one to claim	削一个就能领取
+You've added {0} potato.	你贡献了{0}个土豆。
+You've added {0} potatoes.	你贡献了{0}个土豆。
+Christmas leaderboard	圣诞排行榜
+Who's peeled the most since December 1	12月1日以来谁削得最多
+Potatoes peeled this Christmas, from December 1 to January 5.	这个圣诞节削的土豆，从12月1日到1月5日。
+Peel-a-thon: a reward to claim	削皮马拉松：有奖励可领
+Peel-a-thon: {0} potatoes peeled together	削皮马拉松：大家一起削了{0}个
+The Snowflake peeler is yours	雪花削皮器归你了

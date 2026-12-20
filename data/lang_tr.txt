@@ -2007,3 +2007,23 @@ Jan 2	2 Oca
 Jan 3	3 Oca
 Jan 4	4 Oca
 Jan 5	5 Oca
+Peel-a-thon	Soyma maratonu
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Bu Noel’de herkesin soyduğu her patates tek bir sayaca eklenir. Sayaç bir hedefe ulaşınca yardım eden herkes ödülü alır.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Bağlanılamadı. Patateslerin yine de sayılıyor: tekrar çevrimiçi olunca gönderilecek.
+potatoes peeled together	patates birlikte soyuldu
+The Peel-a-thon is over. Thank you for peeling!	Soyma maratonu bitti. Soyduğun için teşekkürler!
+Next goal: {0}. {1} to go.	Sonraki hedef: {0}. {1} kaldı.
+Every goal reached. Thank you, everyone!	Tüm hedeflere ulaşıldı. Herkese teşekkürler!
+Snowflake peeler	Kar Tanesi soyacağı
+Snowflake	Kar Tanesi
+Claim	Al
+Claimed	Alındı
+Peel one to claim	Almak için bir tane soy
+You've added {0} potato.	{0} patates ekledin.
+You've added {0} potatoes.	{0} patates ekledin.
+Christmas leaderboard	Noel sıralaması
+Who's peeled the most since December 1	1 Aralık’tan beri en çok kim soydu
+Potatoes peeled this Christmas, from December 1 to January 5.	Bu Noel’de soyulan patatesler, 1 Aralık’tan 5 Ocak’a kadar.
+Peel-a-thon: a reward to claim	Soyma maratonu: alınacak bir ödül var
+Peel-a-thon: {0} potatoes peeled together	Soyma maratonu: birlikte {0} patates
+The Snowflake peeler is yours	Kar Tanesi soyacağı artık senin

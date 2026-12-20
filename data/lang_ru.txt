@@ -2031,3 +2031,24 @@ Jan 2	2 янв.
 Jan 3	3 янв.
 Jan 4	4 янв.
 Jan 5	5 янв.
+Peel-a-thon	Чистомарафон
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Каждая картофелина, которую кто-либо почистит на Рождество, идёт в общий счёт. Когда он дойдёт до цели, все, кто помогал, получат награду.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Нет связи. Твоя картошка всё равно считается: она отправится, когда ты снова будешь онлайн.
+potatoes peeled together	картофелин почищено вместе
+The Peel-a-thon is over. Thank you for peeling!	Чистомарафон закончился. Спасибо, что чистил!
+Next goal: {0}. {1} to go.	Следующая цель: {0}. Осталось {1}.
+Every goal reached. Thank you, everyone!	Все цели достигнуты. Спасибо всем!
+Snowflake peeler	Овощечистка «Снежинка»
+Snowflake	Снежинка
+Claim	Забрать
+Claimed	Получено
+Peel one to claim	Почисти одну, чтобы забрать
+You've added {0} potato.	Ты добавил {0} картофелину.
+You've added {0} potatoes.	Ты добавил {0} картофелин.
+You've added {0} potatoes.#few	Ты добавил {0} картофелины.
+Christmas leaderboard	Рождественский рейтинг
+Who's peeled the most since December 1	Кто почистил больше всех с 1 декабря
+Potatoes peeled this Christmas, from December 1 to January 5.	Картофель, почищенный на Рождество, с 1 декабря по 5 января.
+Peel-a-thon: a reward to claim	Чистомарафон: награда ждёт
+Peel-a-thon: {0} potatoes peeled together	Чистомарафон: вместе почищено {0}
+The Snowflake peeler is yours	Овощечистка «Снежинка» теперь твоя

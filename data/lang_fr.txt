@@ -2007,3 +2007,23 @@ Jan 2	2 janv.
 Jan 3	3 janv.
 Jan 4	4 janv.
 Jan 5	5 janv.
+Peel-a-thon	Épluch-a-thon
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Chaque pomme de terre épluchée par n’importe qui ce Noël s’ajoute à un seul compteur. Quand il atteint un objectif, tous ceux qui ont aidé reçoivent la récompense.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Connexion impossible. Tes pommes de terre comptent quand même : elles seront envoyées quand tu seras de nouveau en ligne.
+potatoes peeled together	pommes de terre épluchées ensemble
+The Peel-a-thon is over. Thank you for peeling!	L’Épluch-a-thon est terminé. Merci d’avoir épluché !
+Next goal: {0}. {1} to go.	Prochain objectif : {0}. Encore {1}.
+Every goal reached. Thank you, everyone!	Tous les objectifs sont atteints. Merci à tous !
+Snowflake peeler	Économe Flocon
+Snowflake	Flocon
+Claim	Récupérer
+Claimed	Récupéré
+Peel one to claim	Épluches-en une pour le récupérer
+You've added {0} potato.	Tu as ajouté {0} pomme de terre.
+You've added {0} potatoes.	Tu as ajouté {0} pommes de terre.
+Christmas leaderboard	Classement de Noël
+Who's peeled the most since December 1	Qui a le plus épluché depuis le 1er décembre
+Potatoes peeled this Christmas, from December 1 to January 5.	Pommes de terre épluchées ce Noël, du 1er décembre au 5 janvier.
+Peel-a-thon: a reward to claim	Épluch-a-thon : une récompense à récupérer
+Peel-a-thon: {0} potatoes peeled together	Épluch-a-thon : {0} pommes de terre épluchées ensemble
+The Snowflake peeler is yours	L’économe Flocon est à toi

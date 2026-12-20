@@ -1,6 +1,17 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 48 | Dec 20, 2026
+- New: the Christmas page. Tap the Christmas banner on the menu.
+- New: the Peel-a-thon. Every potato anyone peels this Christmas goes into one count, and everyone who helps shares the rewards when it reaches a goal.
+- The Peel-a-thon has 5 goals: 500, 1,000, 1,500 and 2,500 TaterCoins, and the new Snowflake peeler for the last one.
+- New: the Christmas leaderboard, for who's peeled the most from December 1 to January 5. It's in Online > Leaderboard.
+- The 12 Days of Christmas now open from the Christmas page.
+- The Christmas banner on the menu has an arrow, so you can tell it opens something.
+- The website's icon and the loading screen wear a Santa hat until January 6.
+- When a new update comes out while you're playing, "A new TaterPeeler update is available." shows at the bottom again, with an Update button. It's in your language now, and it shows sooner.
+- The Christmas words are in every language, and a few more Chinese and Korean characters show properly.
+
 == 47 | Dec 19, 2026
 - Welcome back! Everyone who opens the Christmas update gets the Candy Cane peeler, and players who were already here get 3,000 TaterCoins with it.
 - New peelers: the Candy Cane (red and white stripes), the Evergreen and the legendary Gold Star. They're Christmas gifts.

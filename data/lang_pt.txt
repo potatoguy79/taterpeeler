@@ -2007,3 +2007,23 @@ Jan 2	2 jan
 Jan 3	3 jan
 Jan 4	4 jan
 Jan 5	5 jan
+Peel-a-thon	Descascatona
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Cada batata que alguém descascar neste Natal entra numa só contagem. Quando ela chegar a uma meta, todos que ajudaram ganham a recompensa.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Não foi possível conectar. Suas batatas ainda contam: elas são enviadas quando você voltar a ficar online.
+potatoes peeled together	batatas descascadas juntos
+The Peel-a-thon is over. Thank you for peeling!	A Descascatona acabou. Obrigado por descascar!
+Next goal: {0}. {1} to go.	Próxima meta: {0}. Faltam {1}.
+Every goal reached. Thank you, everyone!	Todas as metas alcançadas. Obrigado a todos!
+Snowflake peeler	Descascador Floco de Neve
+Snowflake	Floco de Neve
+Claim	Resgatar
+Claimed	Resgatado
+Peel one to claim	Descasque uma para resgatar
+You've added {0} potato.	Você contribuiu com {0} batata.
+You've added {0} potatoes.	Você contribuiu com {0} batatas.
+Christmas leaderboard	Ranking de Natal
+Who's peeled the most since December 1	Quem descascou mais desde 1º de dezembro
+Potatoes peeled this Christmas, from December 1 to January 5.	Batatas descascadas neste Natal, de 1º de dezembro a 5 de janeiro.
+Peel-a-thon: a reward to claim	Descascatona: uma recompensa para resgatar
+Peel-a-thon: {0} potatoes peeled together	Descascatona: {0} batatas descascadas juntos
+The Snowflake peeler is yours	O descascador Floco de Neve é seu

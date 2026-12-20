@@ -2031,3 +2031,24 @@ Jan 2	2 sty
 Jan 3	3 sty
 Jan 4	4 sty
 Jan 5	5 sty
+Peel-a-thon	Obieraton
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Każdy ziemniak obrany przez kogokolwiek w te święta trafia do jednego licznika. Gdy osiągnie cel, każdy, kto pomógł, dostaje nagrodę.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	Brak połączenia. Twoje ziemniaki i tak się liczą: zostaną wysłane, gdy wrócisz do sieci.
+potatoes peeled together	ziemniaków obranych razem
+The Peel-a-thon is over. Thank you for peeling!	Obieraton się skończył. Dzięki za obieranie!
+Next goal: {0}. {1} to go.	Następny cel: {0}. Zostało {1}.
+Every goal reached. Thank you, everyone!	Wszystkie cele osiągnięte. Dziękujemy wszystkim!
+Snowflake peeler	Obieraczka Śnieżynka
+Snowflake	Śnieżynka
+Claim	Odbierz
+Claimed	Odebrane
+Peel one to claim	Obierz jednego, żeby odebrać
+You've added {0} potato.	Dodałeś {0} ziemniaka.
+You've added {0} potatoes.	Dodałeś {0} ziemniaków.
+You've added {0} potatoes.#few	Dodałeś {0} ziemniaki.
+Christmas leaderboard	Świąteczny ranking
+Who's peeled the most since December 1	Kto obrał najwięcej od 1 grudnia
+Potatoes peeled this Christmas, from December 1 to January 5.	Ziemniaki obrane w te święta, od 1 grudnia do 5 stycznia.
+Peel-a-thon: a reward to claim	Obieraton: nagroda do odebrania
+Peel-a-thon: {0} potatoes peeled together	Obieraton: razem obrano {0} ziemniaków
+The Snowflake peeler is yours	Obieraczka Śnieżynka jest twoja

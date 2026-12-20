@@ -2007,3 +2007,23 @@ Jan 2	2 ene
 Jan 3	3 ene
 Jan 4	4 ene
 Jan 5	5 ene
+Peel-a-thon	Pelatón
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	Cada patata que alguien pele esta Navidad suma a una sola cuenta. Cuando llegue a una meta, todos los que han ayudado reciben el premio.
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	No se ha podido conectar. Tus patatas cuentan igual: se envían cuando vuelvas a tener conexión.
+potatoes peeled together	patatas peladas entre todos
+The Peel-a-thon is over. Thank you for peeling!	El Pelatón ha terminado. ¡Gracias por pelar!
+Next goal: {0}. {1} to go.	Próxima meta: {0}. Faltan {1}.
+Every goal reached. Thank you, everyone!	Todas las metas cumplidas. ¡Gracias a todos!
+Snowflake peeler	Pelador Copo de Nieve
+Snowflake	Copo de Nieve
+Claim	Reclamar
+Claimed	Reclamado
+Peel one to claim	Pela una para reclamarlo
+You've added {0} potato.	Has aportado {0} patata.
+You've added {0} potatoes.	Has aportado {0} patatas.
+Christmas leaderboard	Clasificación de Navidad
+Who's peeled the most since December 1	Quién ha pelado más desde el 1 de diciembre
+Potatoes peeled this Christmas, from December 1 to January 5.	Patatas peladas esta Navidad, del 1 de diciembre al 5 de enero.
+Peel-a-thon: a reward to claim	Pelatón: un premio por reclamar
+Peel-a-thon: {0} potatoes peeled together	Pelatón: {0} patatas peladas entre todos
+The Snowflake peeler is yours	El pelador Copo de Nieve es tuyo

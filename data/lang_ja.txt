@@ -2007,3 +2007,23 @@ Jan 2	1月2日
 Jan 3	1月3日
 Jan 4	1月4日
 Jan 5	1月5日
+Peel-a-thon	みんなで皮むき
+Every potato anyone peels this Christmas goes into one count. When it reaches a goal, everyone who's helped gets the reward.	このクリスマスにみんながむいたジャガイモは、ひとつのカウントに入ります。目標に届いたら、参加した全員がごほうびをもらえます。
+Couldn't connect. Your potatoes still count: they're sent when you're back online.	接続できませんでした。むいたジャガイモはちゃんと数えられ、オンラインに戻ったら送られます。
+potatoes peeled together	個をみんなでむきました
+The Peel-a-thon is over. Thank you for peeling!	みんなで皮むきは終わりました。参加ありがとう！
+Next goal: {0}. {1} to go.	次の目標：{0}。あと{1}。
+Every goal reached. Thank you, everyone!	すべての目標を達成！みんなありがとう！
+Snowflake peeler	スノーフレークピーラー
+Snowflake	スノーフレーク
+Claim	受け取る
+Claimed	受け取り済み
+Peel one to claim	1個むくと受け取れます
+You've added {0} potato.	あなたは{0}個むきました。
+You've added {0} potatoes.	あなたは{0}個むきました。
+Christmas leaderboard	クリスマスランキング
+Who's peeled the most since December 1	12月1日からいちばんむいた人
+Potatoes peeled this Christmas, from December 1 to January 5.	このクリスマス（12月1日〜1月5日）にむいたジャガイモ。
+Peel-a-thon: a reward to claim	みんなで皮むき：ごほうびを受け取れます
+Peel-a-thon: {0} potatoes peeled together	みんなで皮むき：みんなで{0}個
+The Snowflake peeler is yours	スノーフレークピーラーを手に入れました
