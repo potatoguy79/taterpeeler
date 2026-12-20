@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 49 | Dec 20, 2026
+- The leaderboard has a new look: the top 3 stand on a podium with their pictures and medals, and everyone else is in one tidy list.
+- Your own place on the leaderboard is easier to find, and if you're not in the top 25 your place stays at the bottom.
+- Long names on the leaderboard shrink to fit instead of running into the numbers.
+
 == 48 | Dec 20, 2026
 - New: the Christmas page. Tap the Christmas banner on the menu.
 - New: the Peel-a-thon. Every potato anyone peels this Christmas goes into one count, and everyone who helps shares the rewards when it reaches a goal.
