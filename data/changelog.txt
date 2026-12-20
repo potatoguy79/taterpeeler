@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 47 | Dec 19, 2026
+- Welcome back! Everyone who opens the Christmas update gets the Candy Cane peeler, and players who were already here get 3,000 TaterCoins with it.
+- New peelers: the Candy Cane (red and white stripes), the Evergreen and the legendary Gold Star. They're Christmas gifts.
+- The 12 Days of Christmas: a present to open every day from December 25 to January 5. Tap the Christmas banner on the menu.
+- Day 5's present is the Evergreen peeler and day 12's is the Gold Star peeler. The rest are TaterCoins.
+- Missed a day? That present still opens, for 200 TaterCoins.
+- The Christmas words are in every language.
+- Chinese, Japanese and Korean: a few characters that showed as blanks now show properly.
+
 == 46 | Dec 19, 2026
 - Christmas is here! A new Christmas kitchen: a little fir tree with ornaments and lights, presents under it, candles, and snow falling outside the window. It's your kitchen until January 6 (pick another in Kitchens any time).
 - Light snow falls on the menu.

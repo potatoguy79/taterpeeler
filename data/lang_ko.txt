@@ -1964,3 +1964,46 @@ Build {0}	빌드 {0}
 See every fix	모든 수정 사항 보기
 Every fix	모든 수정 사항
 Everything that's been fixed or added, down to the smallest thing. The newest first.	고치거나 추가한 모든 것, 아주 작은 것까지. 최신순. (목록은 영어예요.)
+Christmas	크리스마스
+The Christmas kitchen, the snow and the banner, until January 6	크리스마스 주방, 눈, 배너 (1월 6일까지)
+It's Christmas Eve!	오늘은 크리스마스 이브!
+Merry Christmas!	메리 크리스마스!
+Happy New Year's Eve!	즐거운 새해 전야!
+Happy New Year!	새해 복 많이 받으세요!
+Snow in the kitchen until January 6	1월 6일까지 주방에 눈이 내려요
+The 12 Days of Christmas start December 25	크리스마스 12일은 12월 25일부터 시작해요
+12 Days of Christmas: {0} door to open	크리스마스 12일: 열 수 있는 선물 {0}개
+12 Days of Christmas: {0} doors to open	크리스마스 12일: 열 수 있는 선물 {0}개
+12 Days of Christmas: come back tomorrow	크리스마스 12일: 내일 또 와요
+Christmas gift	크리스마스 선물
+Candy Cane	캔디케인
+Evergreen	상록수
+Gold Star	골드 스타
+Welcome back!	다시 오신 걸 환영해요!
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeeler가 크리스마스 업데이트로 돌아왔어요. 기다려 줘서 고마워요: 3,000 TaterCoins와 캔디케인 필러를 드려요.
+Here's a Christmas gift to start you off: the Candy Cane peeler.	시작 선물로 크리스마스 선물을 드려요: 캔디케인 필러예요.
+Open	열기
+Opening a missed present takes {0} TaterCoins	놓친 선물을 열려면 {0} TaterCoins가 필요해요
+The first present opens on Christmas Day	첫 선물은 크리스마스 날 열려요
+This one opens on its day	이건 그날 열려요
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	크리스마스부터 1월 5일까지 매일 선물 하나를 열 수 있어요. 첫 선물은 12월 25일에 기다리고 있어요.
+That's all 12 days. Merry Christmas and a happy new year!	12일이 모두 끝났어요. 메리 크리스마스, 새해 복 많이 받으세요!
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	오늘의 선물이 준비됐어요. 놓친 날이 있나요? 약간의 TaterCoins로 열 수 있어요.
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	다음 선물은 내일 또 와요. 놓친 날이 있나요? 약간의 TaterCoins로 열 수 있어요.
+{0} of 12 opened	12개 중 {0}개 열었어요
+Evergreen peeler	상록수 필러
+Gold Star peeler	골드 스타 필러
+and {0} TaterCoins	그리고 {0} TaterCoins
+12 Days of Christmas	크리스마스 12일
+Dec 25	12월 25일
+Dec 26	12월 26일
+Dec 27	12월 27일
+Dec 28	12월 28일
+Dec 29	12월 29일
+Dec 30	12월 30일
+Dec 31	12월 31일
+Jan 1	1월 1일
+Jan 2	1월 2일
+Jan 3	1월 3일
+Jan 4	1월 4일
+Jan 5	1월 5일

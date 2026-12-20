@@ -1964,3 +1964,46 @@ Build {0}	版本号 {0}
 See every fix	查看所有修复
 Every fix	所有修复
 Everything that's been fixed or added, down to the smallest thing. The newest first.	所有修复和新增的内容，再小也算。最新的在前。（列表为英文）
+Christmas	圣诞节
+The Christmas kitchen, the snow and the banner, until January 6	圣诞厨房、雪花和横幅，持续到1月6日
+It's Christmas Eve!	今天是平安夜！
+Merry Christmas!	圣诞快乐！
+Happy New Year's Eve!	除夕快乐！
+Happy New Year!	新年快乐！
+Snow in the kitchen until January 6	厨房里的雪持续到1月6日
+The 12 Days of Christmas start December 25	圣诞十二天从12月25日开始
+12 Days of Christmas: {0} door to open	圣诞十二天：{0}个礼物待拆
+12 Days of Christmas: {0} doors to open	圣诞十二天：{0}个礼物待拆
+12 Days of Christmas: come back tomorrow	圣诞十二天：明天再来
+Christmas gift	圣诞礼物
+Candy Cane	拐杖糖
+Evergreen	常青
+Gold Star	金星
+Welcome back!	欢迎回来！
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeeler带着圣诞更新回来了。感谢你的等待：送你3,000 TaterCoins和拐杖糖削皮器。
+Here's a Christmas gift to start you off: the Candy Cane peeler.	送你一份圣诞礼物作为开始：拐杖糖削皮器。
+Open	打开
+Opening a missed present takes {0} TaterCoins	打开错过的礼物需要{0} TaterCoins
+The first present opens on Christmas Day	第一个礼物在圣诞节当天打开
+This one opens on its day	这个要到当天才能打开
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	从圣诞节到1月5日，每天都有一个礼物可以打开。第一个在12月25日等着你。
+That's all 12 days. Merry Christmas and a happy new year!	十二天全部结束啦。圣诞快乐，新年快乐！
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	今天的礼物准备好了。错过了哪天？花一点TaterCoins也能打开。
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	明天再来拿下一个。错过了哪天？花一点TaterCoins也能打开。
+{0} of 12 opened	已打开{0}/12
+Evergreen peeler	常青削皮器
+Gold Star peeler	金星削皮器
+and {0} TaterCoins	和{0} TaterCoins
+12 Days of Christmas	圣诞十二天
+Dec 25	12月25日
+Dec 26	12月26日
+Dec 27	12月27日
+Dec 28	12月28日
+Dec 29	12月29日
+Dec 30	12月30日
+Dec 31	12月31日
+Jan 1	1月1日
+Jan 2	1月2日
+Jan 3	1月3日
+Jan 4	1月4日
+Jan 5	1月5日

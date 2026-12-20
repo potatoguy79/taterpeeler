@@ -1987,3 +1987,47 @@ Build {0}	Сборка {0}
 See every fix	Все исправления
 Every fix	Все исправления
 Everything that's been fixed or added, down to the smallest thing. The newest first.	Всё, что исправлено или добавлено, до мелочей. Сначала новое. (Список на английском.)
+Christmas	Рождество
+The Christmas kitchen, the snow and the banner, until January 6	Рождественская кухня, снег и баннер до 6 января
+It's Christmas Eve!	Сегодня сочельник!
+Merry Christmas!	Счастливого Рождества!
+Happy New Year's Eve!	С наступающим Новым годом!
+Happy New Year!	С Новым годом!
+Snow in the kitchen until January 6	Снег на кухне до 6 января
+The 12 Days of Christmas start December 25	12 дней Рождества начнутся 25 декабря
+12 Days of Christmas: {0} door to open	12 дней Рождества: {0} подарок ждёт
+12 Days of Christmas: {0} doors to open	12 дней Рождества: {0} подарков ждут
+12 Days of Christmas: {0} doors to open#few	12 дней Рождества: {0} подарка ждут
+12 Days of Christmas: come back tomorrow	12 дней Рождества: приходи завтра
+Christmas gift	Рождественский подарок
+Candy Cane	Карамельная трость
+Evergreen	Ёлочка
+Gold Star	Золотая звезда
+Welcome back!	С возвращением!
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeeler вернулся с рождественским обновлением. Спасибо, что ждал: держи 3000 TaterCoins и овощечистку «Карамельная трость».
+Here's a Christmas gift to start you off: the Candy Cane peeler.	Рождественский подарок для начала: овощечистка «Карамельная трость».
+Open	Открыть
+Opening a missed present takes {0} TaterCoins	Открыть пропущенный подарок стоит {0} TaterCoins
+The first present opens on Christmas Day	Первый подарок откроется в Рождество
+This one opens on its day	Этот откроется в свой день
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	Каждый день один подарок, с Рождества до 5 января. Первый ждёт тебя 25 декабря.
+That's all 12 days. Merry Christmas and a happy new year!	Вот и все 12 дней. Счастливого Рождества и с Новым годом!
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	Сегодняшний подарок готов. Пропустил день? Его тоже можно открыть, за несколько TaterCoins.
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	Приходи завтра за следующим. Пропустил день? Его тоже можно открыть, за несколько TaterCoins.
+{0} of 12 opened	Открыто {0} из 12
+Evergreen peeler	Овощечистка «Ёлочка»
+Gold Star peeler	Овощечистка «Золотая звезда»
+and {0} TaterCoins	и {0} TaterCoins
+12 Days of Christmas	12 дней Рождества
+Dec 25	25 дек.
+Dec 26	26 дек.
+Dec 27	27 дек.
+Dec 28	28 дек.
+Dec 29	29 дек.
+Dec 30	30 дек.
+Dec 31	31 дек.
+Jan 1	1 янв.
+Jan 2	2 янв.
+Jan 3	3 янв.
+Jan 4	4 янв.
+Jan 5	5 янв.

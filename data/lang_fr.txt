@@ -1964,3 +1964,46 @@ Build {0}	Build {0}
 See every fix	Voir chaque correction
 Every fix	Toutes les corrections
 Everything that's been fixed or added, down to the smallest thing. The newest first.	Tout ce qui a été corrigé ou ajouté, jusqu'au moindre détail. Le plus récent d'abord. (La liste est en anglais.)
+Christmas	Noël
+The Christmas kitchen, the snow and the banner, until January 6	La cuisine de Noël, la neige et la bannière, jusqu’au 6 janvier
+It's Christmas Eve!	C’est le réveillon de Noël !
+Merry Christmas!	Joyeux Noël !
+Happy New Year's Eve!	Joyeux réveillon du Nouvel An !
+Happy New Year!	Bonne année !
+Snow in the kitchen until January 6	De la neige dans la cuisine jusqu’au 6 janvier
+The 12 Days of Christmas start December 25	Les 12 jours de Noël commencent le 25 décembre
+12 Days of Christmas: {0} door to open	12 jours de Noël : {0} cadeau à ouvrir
+12 Days of Christmas: {0} doors to open	12 jours de Noël : {0} cadeaux à ouvrir
+12 Days of Christmas: come back tomorrow	12 jours de Noël : reviens demain
+Christmas gift	Cadeau de Noël
+Candy Cane	Sucre d’orge
+Evergreen	Sapin
+Gold Star	Étoile d’or
+Welcome back!	Bon retour !
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeeler revient avec sa mise à jour de Noël. Merci d’avoir attendu : voici 3 000 TaterCoins et l’éplucheur Sucre d’orge.
+Here's a Christmas gift to start you off: the Candy Cane peeler.	Voici un cadeau de Noël pour bien commencer : l’éplucheur Sucre d’orge.
+Open	Ouvrir
+Opening a missed present takes {0} TaterCoins	Ouvrir un cadeau manqué coûte {0} TaterCoins
+The first present opens on Christmas Day	Le premier cadeau s’ouvre le jour de Noël
+This one opens on its day	Celui-ci s’ouvre le jour venu
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	Un cadeau à ouvrir chaque jour, de Noël au 5 janvier. Le premier t’attend le 25 décembre.
+That's all 12 days. Merry Christmas and a happy new year!	C’étaient les 12 jours. Joyeux Noël et bonne année !
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	Le cadeau du jour est prêt. Tu as manqué un jour ? Il s’ouvre quand même, pour quelques TaterCoins.
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	Reviens demain pour le suivant. Tu as manqué un jour ? Il s’ouvre quand même, pour quelques TaterCoins.
+{0} of 12 opened	{0} sur 12 ouverts
+Evergreen peeler	Éplucheur Sapin
+Gold Star peeler	Éplucheur Étoile d’or
+and {0} TaterCoins	et {0} TaterCoins
+12 Days of Christmas	12 jours de Noël
+Dec 25	25 déc.
+Dec 26	26 déc.
+Dec 27	27 déc.
+Dec 28	28 déc.
+Dec 29	29 déc.
+Dec 30	30 déc.
+Dec 31	31 déc.
+Jan 1	1 janv.
+Jan 2	2 janv.
+Jan 3	3 janv.
+Jan 4	4 janv.
+Jan 5	5 janv.

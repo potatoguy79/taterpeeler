@@ -1964,3 +1964,46 @@ Build {0}	Derleme {0}
 See every fix	Tüm düzeltmeleri gör
 Every fix	Tüm düzeltmeler
 Everything that's been fixed or added, down to the smallest thing. The newest first.	Düzeltilen ya da eklenen her şey, en küçüğüne kadar. En yenisi önce. (Liste İngilizce.)
+Christmas	Noel
+The Christmas kitchen, the snow and the banner, until January 6	Noel mutfağı, kar ve afiş, 6 Ocak’a kadar
+It's Christmas Eve!	Bugün Noel arifesi!
+Merry Christmas!	Mutlu Noeller!
+Happy New Year's Eve!	Mutlu yılbaşı gecesi!
+Happy New Year!	Mutlu yıllar!
+Snow in the kitchen until January 6	6 Ocak’a kadar mutfakta kar
+The 12 Days of Christmas start December 25	Noel’in 12 günü 25 Aralık’ta başlıyor
+12 Days of Christmas: {0} door to open	Noel’in 12 günü: açılacak {0} hediye
+12 Days of Christmas: {0} doors to open	Noel’in 12 günü: açılacak {0} hediye
+12 Days of Christmas: come back tomorrow	Noel’in 12 günü: yarın tekrar gel
+Christmas gift	Noel hediyesi
+Candy Cane	Baston şeker
+Evergreen	Çam
+Gold Star	Altın yıldız
+Welcome back!	Tekrar hoş geldin!
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeeler Noel güncellemesiyle geri döndü. Beklediğin için teşekkürler: işte 3.000 TaterCoins ve Baston şeker soyacağı.
+Here's a Christmas gift to start you off: the Candy Cane peeler.	Başlangıç için bir Noel hediyesi: Baston şeker soyacağı.
+Open	Aç
+Opening a missed present takes {0} TaterCoins	Kaçırılan bir hediyeyi açmak {0} TaterCoins
+The first present opens on Christmas Day	İlk hediye Noel günü açılıyor
+This one opens on its day	Bu, kendi gününde açılıyor
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	Noel gününden 5 Ocak’a kadar her gün açılacak bir hediye. İlki 25 Aralık’ta seni bekliyor.
+That's all 12 days. Merry Christmas and a happy new year!	12 günün hepsi bu kadar. Mutlu Noeller ve mutlu yıllar!
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	Bugünün hediyesi hazır. Bir günü mü kaçırdın? Onlar da birkaç TaterCoins karşılığında açılır.
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	Bir sonraki için yarın gel. Bir günü mü kaçırdın? Onlar da birkaç TaterCoins karşılığında açılır.
+{0} of 12 opened	12’de {0} açıldı
+Evergreen peeler	Çam soyacağı
+Gold Star peeler	Altın yıldız soyacağı
+and {0} TaterCoins	ve {0} TaterCoins
+12 Days of Christmas	Noel’in 12 günü
+Dec 25	25 Ara
+Dec 26	26 Ara
+Dec 27	27 Ara
+Dec 28	28 Ara
+Dec 29	29 Ara
+Dec 30	30 Ara
+Dec 31	31 Ara
+Jan 1	1 Oca
+Jan 2	2 Oca
+Jan 3	3 Oca
+Jan 4	4 Oca
+Jan 5	5 Oca

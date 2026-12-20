@@ -1964,3 +1964,46 @@ Build {0}	ビルド {0}
 See every fix	すべての修正を見る
 Every fix	すべての修正
 Everything that's been fixed or added, down to the smallest thing. The newest first.	修正・追加したすべて、どんな小さなことも。新しい順。（一覧は英語です）
+Christmas	クリスマス
+The Christmas kitchen, the snow and the banner, until January 6	クリスマスのキッチン、雪、バナー（1月6日まで）
+It's Christmas Eve!	今日はクリスマスイブ！
+Merry Christmas!	メリークリスマス！
+Happy New Year's Eve!	良い大晦日を！
+Happy New Year!	あけましておめでとう！
+Snow in the kitchen until January 6	1月6日までキッチンに雪
+The 12 Days of Christmas start December 25	クリスマスの12日間は12月25日から
+12 Days of Christmas: {0} door to open	クリスマスの12日間：開けられるプレゼント {0}個
+12 Days of Christmas: {0} doors to open	クリスマスの12日間：開けられるプレゼント {0}個
+12 Days of Christmas: come back tomorrow	クリスマスの12日間：また明日
+Christmas gift	クリスマスプレゼント
+Candy Cane	キャンディケイン
+Evergreen	エバーグリーン
+Gold Star	ゴールドスター
+Welcome back!	おかえりなさい！
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeelerがクリスマスアップデートで帰ってきました。お待たせしました：3,000 TaterCoinsとキャンディケインのピーラーをどうぞ。
+Here's a Christmas gift to start you off: the Candy Cane peeler.	はじめのクリスマスプレゼント：キャンディケインのピーラーです。
+Open	開ける
+Opening a missed present takes {0} TaterCoins	見逃したプレゼントを開けるには {0} TaterCoins
+The first present opens on Christmas Day	最初のプレゼントはクリスマス当日に開きます
+This one opens on its day	これはその日に開きます
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	クリスマス当日から1月5日まで、毎日プレゼントがひとつ開けられます。最初のひとつは12月25日に。
+That's all 12 days. Merry Christmas and a happy new year!	12日間はこれでおしまい。メリークリスマス、そして良いお年を！
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	今日のプレゼントが届いています。見逃した日の分も、少しのTaterCoinsで開けられます。
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	次のプレゼントはまた明日。見逃した日の分も、少しのTaterCoinsで開けられます。
+{0} of 12 opened	12個中{0}個オープン
+Evergreen peeler	エバーグリーンのピーラー
+Gold Star peeler	ゴールドスターのピーラー
+and {0} TaterCoins	＋{0} TaterCoins
+12 Days of Christmas	クリスマスの12日間
+Dec 25	12月25日
+Dec 26	12月26日
+Dec 27	12月27日
+Dec 28	12月28日
+Dec 29	12月29日
+Dec 30	12月30日
+Dec 31	12月31日
+Jan 1	1月1日
+Jan 2	1月2日
+Jan 3	1月3日
+Jan 4	1月4日
+Jan 5	1月5日

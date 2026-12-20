@@ -1964,3 +1964,46 @@ Build {0}	Build {0}
 See every fix	See every fix
 Every fix	Every fix
 Everything that's been fixed or added, down to the smallest thing. The newest first.	Everything that's been fixed or added, down to the smallest thing. The newest first.
+Christmas	Christmas
+The Christmas kitchen, the snow and the banner, until January 6	The Christmas galley, the snow an’ the banner, till January 6
+It's Christmas Eve!	It be Christmas Eve!
+Merry Christmas!	Merry Christmas, matey!
+Happy New Year's Eve!	Happy New Year’s Eve, ye scallywags!
+Happy New Year!	Happy New Year, me hearties!
+Snow in the kitchen until January 6	Snow in the galley till January 6
+The 12 Days of Christmas start December 25	The 12 Days o’ Christmas start December 25
+12 Days of Christmas: {0} door to open	12 Days o’ Christmas: {0} present to plunder
+12 Days of Christmas: {0} doors to open	12 Days o’ Christmas: {0} presents to plunder
+12 Days of Christmas: come back tomorrow	12 Days o’ Christmas: come back on the morrow
+Christmas gift	Christmas booty
+Candy Cane	Candy Cane
+Evergreen	Evergreen
+Gold Star	Gold Star
+Welcome back!	Welcome back aboard!
+TaterPeeler is back with its Christmas update. Thanks for waiting: here are 3,000 TaterCoins and the Candy Cane peeler.	TaterPeeler be back with its Christmas update. Thanks fer waitin’: here be 3,000 TaterCoins an’ the Candy Cane peeler.
+Here's a Christmas gift to start you off: the Candy Cane peeler.	Here be a Christmas gift to start ye off: the Candy Cane peeler.
+Open	Open
+Opening a missed present takes {0} TaterCoins	Openin’ a missed present costs {0} TaterCoins
+The first present opens on Christmas Day	The first present opens on Christmas Day
+This one opens on its day	This one opens on its own day
+A present to open every day from Christmas Day to January 5. The first one is waiting on December 25.	A present to plunder every day from Christmas Day to January 5. The first be waitin’ on December 25.
+That's all 12 days. Merry Christmas and a happy new year!	That be all 12 days. Merry Christmas an’ a happy new year!
+Today's present is ready. Missed a day? Those still open, for a few TaterCoins.	Today’s present be ready. Missed a day? Those still open, fer a few TaterCoins.
+Come back tomorrow for the next one. Missed a day? Those still open, for a few TaterCoins.	Come back on the morrow fer the next. Missed a day? Those still open, fer a few TaterCoins.
+{0} of 12 opened	{0} o’ 12 plundered
+Evergreen peeler	Evergreen peeler
+Gold Star peeler	Gold Star peeler
+and {0} TaterCoins	an’ {0} TaterCoins
+12 Days of Christmas	12 Days o’ Christmas
+Dec 25	Dec 25
+Dec 26	Dec 26
+Dec 27	Dec 27
+Dec 28	Dec 28
+Dec 29	Dec 29
+Dec 30	Dec 30
+Dec 31	Dec 31
+Jan 1	Jan 1
+Jan 2	Jan 2
+Jan 3	Jan 3
+Jan 4	Jan 4
+Jan 5	Jan 5
