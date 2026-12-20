@@ -2106,3 +2106,47 @@ Counting down to {0}	{0} için geri sayım
 {0} minutes until {1}	{1}’e {0} dakika kaldı
 Happy New Year {0}!	Mutlu yıllar {0}!
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	{1}’e başlarken {0} TaterCoin senin. Bizimle soyduğun için teşekkürler!
+Jan	Oca
+Feb	Şub
+Mar	Mar
+Apr	Nis
+May	May
+Jun	Haz
+Jul	Tem
+Aug	Ağu
+Sep	Eyl
+Oct	Eki
+Nov	Kas
+Dec	Ara
+{0}: {1}	{0}: {1}
+{0}, {1}	{0} {1}
+Yesterday {0}	Dün {0}
+Read	Okundu
+Delivered	İletildi
+Sending...	Gönderiliyor...
+Not sent. Tap it to try again	Gönderilmedi. Tekrar denemek için dokun
+typing...	yazıyor...
+Say hi to {0}	{0}’e merhaba de
+New message	Yeni mesaj
+New message from {0}	{0}’den yeni mesaj
+No conversations yet. Start one with New message, or from someone's portfolio.	Henüz sohbet yok. Yeni mesaj ile ya da birinin portfolyosundan başlat.
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	Henüz mesaj yok. TaterPeeler ekibinden biri sana yazınca burada görünür.
+Save your progress to the cloud to get messages from the TaterPeeler team.	TaterPeeler ekibinden mesaj almak için ilerlemeni buluta kaydet.
+Search by name	Adla ara
+Search: {0}	Arama: {0}
+Who do you want to message?	Kime mesaj atmak istiyorsun?
+Nobody by that name	Bu adla kimse yok
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	Bir oyuncuyu adıyla bul. Sıralamada birine dokunarak portfolyosundan da sohbet başlatabilirsin.
+Only the TaterPeeler team and Helpers can start a conversation	Sohbeti yalnızca TaterPeeler ekibi ve Yardımcılar başlatabilir
+Slow down a little, then try again	Biraz yavaşla, sonra tekrar dene
+That's a lot of messages today. Try again tomorrow	Bugün çok mesaj attın. Yarın tekrar dene
+Only the two of you see it	Yalnızca ikiniz görürsünüz
+Make Helper	Yardımcı yap
+Remove Helper	Yardımcılığı kaldır
+Helpers can start conversations in Messages	Yardımcılar Mesajlar’da sohbet başlatabilir
+They're a Helper now: they can start conversations	Artık Yardımcı: sohbet başlatabilir
+They're not a Helper any more	Artık Yardımcı değil
+Couldn't change that. Try again	Değiştirilemedi. Tekrar dene
+Log in to the admin page again	Yönetici sayfasına yeniden giriş yap
+Helper	Yardımcı
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Yardımcılar, TaterPeeler ekibinin başkalarına yardım etmesi için güvendiği oyunculardır. Mesajlar’da seninle sohbet başlatabilirler.

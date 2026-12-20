@@ -2106,3 +2106,47 @@ Counting down to {0}	Compte à rebours jusqu’à {0}
 {0} minutes until {1}	Encore {0} minutes avant {1}
 Happy New Year {0}!	Bonne année {0} !
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	Voici {0} TaterCoins pour bien commencer {1}. Merci d’éplucher avec nous !
+Jan	janv.
+Feb	févr.
+Mar	mars
+Apr	avr.
+May	mai
+Jun	juin
+Jul	juil.
+Aug	août
+Sep	sept.
+Oct	oct.
+Nov	nov.
+Dec	déc.
+{0}: {1}	{0} : {1}
+{0}, {1}	{0}, {1}
+Yesterday {0}	Hier {0}
+Read	Lu
+Delivered	Distribué
+Sending...	Envoi...
+Not sent. Tap it to try again	Non envoyé. Touche-le pour réessayer
+typing...	écrit...
+Say hi to {0}	Dis bonjour à {0}
+New message	Nouveau message
+New message from {0}	Nouveau message de {0}
+No conversations yet. Start one with New message, or from someone's portfolio.	Pas encore de conversations. Commence-en une avec Nouveau message, ou depuis le portfolio de quelqu’un.
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	Pas encore de messages. Quand quelqu’un de l’équipe TaterPeeler t’écrit, ça apparaît ici.
+Save your progress to the cloud to get messages from the TaterPeeler team.	Sauvegarde ta progression dans le cloud pour recevoir les messages de l’équipe TaterPeeler.
+Search by name	Chercher par nom
+Search: {0}	Recherche : {0}
+Who do you want to message?	À qui veux-tu écrire ?
+Nobody by that name	Personne avec ce nom
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	Trouve un joueur par son nom. Tu peux aussi commencer une conversation depuis le portfolio de quelqu’un (touche-le dans le classement).
+Only the TaterPeeler team and Helpers can start a conversation	Seuls l’équipe TaterPeeler et les Assistants peuvent commencer une conversation
+Slow down a little, then try again	Ralentis un peu, puis réessaie
+That's a lot of messages today. Try again tomorrow	Ça fait beaucoup de messages aujourd’hui. Réessaie demain
+Only the two of you see it	Vous seuls le voyez
+Make Helper	Nommer Assistant
+Remove Helper	Retirer Assistant
+Helpers can start conversations in Messages	Les Assistants peuvent commencer des conversations dans Messages
+They're a Helper now: they can start conversations	C’est maintenant un Assistant : il peut commencer des conversations
+They're not a Helper any more	Ce n’est plus un Assistant
+Couldn't change that. Try again	Impossible de changer ça. Réessaie
+Log in to the admin page again	Reconnecte-toi à la page d’administration
+Helper	Assistant
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Les Assistants sont des joueurs à qui l’équipe TaterPeeler fait confiance pour aider les autres. Ils peuvent commencer une conversation avec toi dans Messages.

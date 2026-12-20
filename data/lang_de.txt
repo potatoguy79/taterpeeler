@@ -2106,3 +2106,47 @@ Counting down to {0}	Countdown bis {0}
 {0} minutes until {1}	Noch {0} Minuten bis {1}
 Happy New Year {0}!	Frohes neues Jahr {0}!
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	Hier sind {0} TaterCoins für den Start in {1}. Danke, dass du mit uns schälst!
+Jan	Jan.
+Feb	Feb.
+Mar	März
+Apr	Apr.
+May	Mai
+Jun	Juni
+Jul	Juli
+Aug	Aug.
+Sep	Sep.
+Oct	Okt.
+Nov	Nov.
+Dec	Dez.
+{0}: {1}	{0}: {1}
+{0}, {1}	{0}, {1}
+Yesterday {0}	Gestern {0}
+Read	Gelesen
+Delivered	Zugestellt
+Sending...	Wird gesendet...
+Not sent. Tap it to try again	Nicht gesendet. Tippe darauf, um es nochmal zu versuchen
+typing...	schreibt...
+Say hi to {0}	Sag {0} Hallo
+New message	Neue Nachricht
+New message from {0}	Neue Nachricht von {0}
+No conversations yet. Start one with New message, or from someone's portfolio.	Noch keine Unterhaltungen. Starte eine mit „Neue Nachricht“ oder über das Portfolio von jemandem.
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	Noch keine Nachrichten. Wenn dir jemand vom TaterPeeler-Team schreibt, erscheint es hier.
+Save your progress to the cloud to get messages from the TaterPeeler team.	Speichere deinen Fortschritt in der Cloud, um Nachrichten vom TaterPeeler-Team zu bekommen.
+Search by name	Nach Namen suchen
+Search: {0}	Suche: {0}
+Who do you want to message?	Wem möchtest du schreiben?
+Nobody by that name	Niemand mit diesem Namen
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	Finde einen Spieler über seinen Namen. Du kannst auch über das Portfolio von jemandem eine Unterhaltung starten (tippe ihn in der Bestenliste an).
+Only the TaterPeeler team and Helpers can start a conversation	Nur das TaterPeeler-Team und Helfer können eine Unterhaltung starten
+Slow down a little, then try again	Etwas langsamer, dann versuch es nochmal
+That's a lot of messages today. Try again tomorrow	Das sind heute viele Nachrichten. Versuch es morgen wieder
+Only the two of you see it	Nur ihr beide seht es
+Make Helper	Zum Helfer machen
+Remove Helper	Helfer entfernen
+Helpers can start conversations in Messages	Helfer können in Nachrichten Unterhaltungen starten
+They're a Helper now: they can start conversations	Jetzt ist die Person Helfer und kann Unterhaltungen starten
+They're not a Helper any more	Die Person ist kein Helfer mehr
+Couldn't change that. Try again	Das hat nicht geklappt. Versuch es nochmal
+Log in to the admin page again	Melde dich nochmal auf der Admin-Seite an
+Helper	Helfer
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Helfer sind Spieler, denen das TaterPeeler-Team vertraut, anderen zu helfen. Sie können in Nachrichten eine Unterhaltung mit dir starten.

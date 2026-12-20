@@ -2106,3 +2106,47 @@ Counting down to {0}	Countin’ down to {0}
 {0} minutes until {1}	{0} minutes till {1}
 Happy New Year {0}!	Happy New Year {0}, me hearties!
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	Here be {0} TaterCoins to start {1}. Thanks for peelin’ with us!
+Jan	Jan
+Feb	Feb
+Mar	Mar
+Apr	Apr
+May	May
+Jun	Jun
+Jul	Jul
+Aug	Aug
+Sep	Sep
+Oct	Oct
+Nov	Nov
+Dec	Dec
+{0}: {1}	{0}: {1}
+{0}, {1}	{0}, {1}
+Yesterday {0}	Yesterday {0}
+Read	Read
+Delivered	Delivered
+Sending...	Sendin’...
+Not sent. Tap it to try again	Not sent. Tap it to try again
+typing...	scribblin’...
+Say hi to {0}	Say ahoy to {0}
+New message	New message
+New message from {0}	New message from {0}
+No conversations yet. Start one with New message, or from someone's portfolio.	No conversations yet. Start one with New message, or from someone’s portfolio.
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	No messages yet. When someone from the TaterPeeler crew writes to ye, it shows up here.
+Save your progress to the cloud to get messages from the TaterPeeler team.	Stash yer progress in the cloud to get messages from the TaterPeeler crew.
+Search by name	Search by name
+Search: {0}	Search: {0}
+Who do you want to message?	Who do ye want to message?
+Nobody by that name	Nobody by that name
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	Find a sailor by their name. Ye can also start a conversation from anyone’s portfolio (tap them on the leaderboard).
+Only the TaterPeeler team and Helpers can start a conversation	Only the TaterPeeler crew an’ Helpers can start a conversation
+Slow down a little, then try again	Slow yer sails a little, then try again
+That's a lot of messages today. Try again tomorrow	That be a lot o’ messages today. Try again tomorrow
+Only the two of you see it	Only the two o’ ye see it
+Make Helper	Make Helper
+Remove Helper	Remove Helper
+Helpers can start conversations in Messages	Helpers can start conversations in Messages
+They're a Helper now: they can start conversations	They be a Helper now: they can start conversations
+They're not a Helper any more	They be no Helper any more
+Couldn't change that. Try again	Couldn’t change that. Try again
+Log in to the admin page again	Log in to the admin page again
+Helper	Helper
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Helpers be sailors the TaterPeeler crew trusts to help others. They can start a conversation with ye in Messages.

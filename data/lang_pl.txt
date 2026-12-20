@@ -2134,3 +2134,47 @@ Counting down to {0}	Odliczanie do {0}
 {0} minutes until {1}#few	{0} minuty do {1}
 Happy New Year {0}!	Szczęśliwego Nowego Roku {0}!
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	Oto {0} TaterCoins na start {1}. Dzięki, że obierasz z nami!
+Jan	sty
+Feb	lut
+Mar	mar
+Apr	kwi
+May	maj
+Jun	cze
+Jul	lip
+Aug	sie
+Sep	wrz
+Oct	paź
+Nov	lis
+Dec	gru
+{0}: {1}	{0}: {1}
+{0}, {1}	{0}, {1}
+Yesterday {0}	Wczoraj {0}
+Read	Przeczytano
+Delivered	Dostarczono
+Sending...	Wysyłanie...
+Not sent. Tap it to try again	Nie wysłano. Dotknij, żeby spróbować ponownie
+typing...	pisze...
+Say hi to {0}	Przywitaj się z {0}
+New message	Nowa wiadomość
+New message from {0}	Nowa wiadomość od {0}
+No conversations yet. Start one with New message, or from someone's portfolio.	Nie ma jeszcze rozmów. Zacznij od Nowej wiadomości albo z czyjegoś portfolio.
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	Nie ma jeszcze wiadomości. Gdy ktoś z zespołu TaterPeeler do ciebie napisze, pojawi się to tutaj.
+Save your progress to the cloud to get messages from the TaterPeeler team.	Zapisz postęp w chmurze, żeby dostawać wiadomości od zespołu TaterPeeler.
+Search by name	Szukaj po nazwie
+Search: {0}	Szukaj: {0}
+Who do you want to message?	Do kogo chcesz napisać?
+Nobody by that name	Nikogo o tej nazwie
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	Znajdź gracza po nazwie. Możesz też zacząć rozmowę z czyjegoś portfolio (dotknij go w rankingu).
+Only the TaterPeeler team and Helpers can start a conversation	Tylko zespół TaterPeeler i Pomocnicy mogą zacząć rozmowę
+Slow down a little, then try again	Zwolnij trochę i spróbuj ponownie
+That's a lot of messages today. Try again tomorrow	To dużo wiadomości jak na dziś. Spróbuj jutro
+Only the two of you see it	Widzicie to tylko wy dwoje
+Make Helper	Zrób Pomocnikiem
+Remove Helper	Usuń Pomocnika
+Helpers can start conversations in Messages	Pomocnicy mogą zaczynać rozmowy w Wiadomościach
+They're a Helper now: they can start conversations	Teraz jest Pomocnikiem: może zaczynać rozmowy
+They're not a Helper any more	Nie jest już Pomocnikiem
+Couldn't change that. Try again	Nie udało się zmienić. Spróbuj ponownie
+Log in to the admin page again	Zaloguj się ponownie do panelu administratora
+Helper	Pomocnik
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	Pomocnicy to gracze, którym zespół TaterPeeler ufa, że pomogą innym. Mogą zacząć z tobą rozmowę w Wiadomościach.

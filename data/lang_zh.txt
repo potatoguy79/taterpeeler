@@ -2106,3 +2106,47 @@ Counting down to {0}	{0} 倒计时
 {0} minutes until {1}	距离 {1} 还有 {0} 分钟
 Happy New Year {0}!	{0} 新年快乐！
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	这是开启 {1} 的 {0} 个 TaterCoins。谢谢你和我们一起削皮！
+Jan	1月
+Feb	2月
+Mar	3月
+Apr	4月
+May	5月
+Jun	6月
+Jul	7月
+Aug	8月
+Sep	9月
+Oct	10月
+Nov	11月
+Dec	12月
+{0}: {1}	{0}：{1}
+{0}, {1}	{0} {1}
+Yesterday {0}	昨天 {0}
+Read	已读
+Delivered	已送达
+Sending...	正在发送...
+Not sent. Tap it to try again	未发送。点一下重试
+typing...	正在输入...
+Say hi to {0}	和 {0} 打个招呼
+New message	新消息
+New message from {0}	来自 {0} 的新消息
+No conversations yet. Start one with New message, or from someone's portfolio.	还没有对话。用“新消息”或从别人的作品集开始吧。
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	还没有消息。TaterPeeler 团队给你发消息时会显示在这里。
+Save your progress to the cloud to get messages from the TaterPeeler team.	把进度保存到云端，才能收到 TaterPeeler 团队的消息。
+Search by name	按名字搜索
+Search: {0}	搜索：{0}
+Who do you want to message?	你想给谁发消息？
+Nobody by that name	没有叫这个名字的人
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	按名字查找玩家。你也可以在排行榜里点某人，从他的作品集开始对话。
+Only the TaterPeeler team and Helpers can start a conversation	只有 TaterPeeler 团队和帮手可以发起对话
+Slow down a little, then try again	慢一点，再试一次
+That's a lot of messages today. Try again tomorrow	今天消息太多了，明天再试吧
+Only the two of you see it	只有你们两个能看到
+Make Helper	设为帮手
+Remove Helper	取消帮手
+Helpers can start conversations in Messages	帮手可以在消息里发起对话
+They're a Helper now: they can start conversations	现在是帮手了：可以发起对话
+They're not a Helper any more	已不再是帮手
+Couldn't change that. Try again	没能更改，请再试一次
+Log in to the admin page again	请重新登录管理页面
+Helper	帮手
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	帮手是 TaterPeeler 团队信任、可以帮助别人的玩家。他们可以在消息里和你发起对话。

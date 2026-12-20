@@ -635,8 +635,53 @@
     im.onerror = () => { URL.revokeObjectURL(url); bad(); };
     im.src = url;
   }
+  /* 5.0: Messages' bar: docked at the bottom like a texting app, open for as long as the conversation is. Each message
+     sent is answered on the same request (the bar stays); typing tells the game (for "typing..."); kind -1 closes it */
+  function openChatBar(req, title, maxlen) {
+    if (!document.getElementById('tp-chat-style')) {
+      const st = document.createElement('style'); st.id = 'tp-chat-style';
+      st.textContent = `
+        #tp-chat { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; justify-content: center;
+          padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); pointer-events: none;
+          font-family: Archivo, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+        #tp-chat .bar { pointer-events: auto; width: 100%; max-width: 640px; display: flex; gap: 8px; align-items: flex-end; }
+        #tp-chat textarea { flex: 1; resize: none; box-sizing: border-box; min-height: 40px; max-height: 120px; border-radius: 20px;
+          border: 1px solid rgba(60,50,40,.22); padding: 9px 15px; font: 16px/20px inherit; font-family: inherit; outline: none;
+          background: rgba(255,255,255,.96); color: #1f1c19; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+        #tp-chat textarea:focus { border-color: rgba(10,132,255,.6); }
+        #tp-chat button { flex: none; width: 40px; height: 40px; border-radius: 20px; border: 0; background: #0a84ff; color: #fff;
+          font-size: 20px; line-height: 40px; cursor: pointer; box-shadow: 0 2px 10px rgba(10,132,255,.3); transition: opacity .12s, transform .12s; }
+        #tp-chat button:disabled { opacity: .35; cursor: default; box-shadow: none; }
+        #tp-chat button:active { transform: scale(.94); }
+        #tp-chat.dark textarea { background: rgba(44,44,46,.96); color: #f2f2f2; border-color: rgba(255,255,255,.14); }`;
+      document.head.appendChild(st);
+    }
+    const wrap = document.createElement('div'); wrap.id = 'tp-chat';
+    try { if (ex && ex.tp_theme_dark && ex.tp_theme_dark()) wrap.className = 'dark'; } catch (e) {}   /* (the game's own dark mode) */
+    const bar = document.createElement('div'); bar.className = 'bar';
+    const field = document.createElement('textarea'); field.rows = 1; field.placeholder = title || 'Message'; if (maxlen > 0) field.maxLength = maxlen;
+    field.setAttribute('enterkeyhint', 'send'); field.spellcheck = true;
+    const send = document.createElement('button'); send.type = 'button'; send.setAttribute('aria-label', 'Send'); send.textContent = '\u2191';
+    bar.append(field, send); wrap.appendChild(bar); document.body.appendChild(wrap);
+    let closed = false, lastTyped = 0;
+    const grow = () => { field.style.height = 'auto'; field.style.height = Math.min(120, field.scrollHeight) + 'px'; send.disabled = !field.value.trim(); };
+    const go = () => {
+      const t = field.value.trim(); if (!t || !ex) return;
+      const b = te.encode(t), p = ex.tp_net_buf(b.length + 1); views(); if (p) u8.set(b, p);
+      ex.tp_text_done(req, 1, p ? b.length : 0);
+      field.value = ''; grow(); try { field.focus(); } catch (e) {}
+    };
+    field.addEventListener('input', () => { grow(); const n = Date.now(); if (field.value && n - lastTyped > 1500 && ex && ex.tp_text_typing) { lastTyped = n; ex.tp_text_typing(req); } });
+    field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go(); } });
+    send.addEventListener('click', go);
+    grow();
+    const me = { cancel: () => { if (closed) return; closed = true; if (textBox === me) textBox = null; wrap.remove(); } };
+    textBox = me;
+  }
   function openTextBox(req, kind, title, initial, maxlen) {
     if (textBox) textBox.cancel();
+    if (kind === -1) return;              /* 5.0: just close whatever's open (Messages' bar) */
+    if (kind === 4) { openChatBar(req, title, maxlen); return; }
     tbStyle();
     const wrap = document.createElement('div'); wrap.id = 'tp-tb';
     const card = document.createElement('div'); card.className = 'card';

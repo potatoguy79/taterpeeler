@@ -2106,3 +2106,47 @@ Counting down to {0}	{0}までカウントダウン
 {0} minutes until {1}	{1}まであと{0}分
 Happy New Year {0}!	{0}年あけましておめでとう！
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	{1}年のスタートに{0} TaterCoinをどうぞ。一緒に皮むきしてくれてありがとう！
+Jan	1月
+Feb	2月
+Mar	3月
+Apr	4月
+May	5月
+Jun	6月
+Jul	7月
+Aug	8月
+Sep	9月
+Oct	10月
+Nov	11月
+Dec	12月
+{0}: {1}	{0}：{1}
+{0}, {1}	{0} {1}
+Yesterday {0}	昨日 {0}
+Read	既読
+Delivered	配信済み
+Sending...	送信中...
+Not sent. Tap it to try again	送信できませんでした。タップしてもう一度
+typing...	入力中...
+Say hi to {0}	{0}さんにあいさつしよう
+New message	新規メッセージ
+New message from {0}	{0}から新しいメッセージ
+No conversations yet. Start one with New message, or from someone's portfolio.	まだ会話はありません。「新規メッセージ」か、だれかのポートフォリオから始めよう。
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	まだメッセージはありません。TaterPeelerチームから届くとここに表示されます。
+Save your progress to the cloud to get messages from the TaterPeeler team.	TaterPeelerチームからのメッセージを受け取るには、進行状況をクラウドに保存してね。
+Search by name	名前で探す
+Search: {0}	検索：{0}
+Who do you want to message?	だれにメッセージを送りますか？
+Nobody by that name	その名前の人はいません
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	プレイヤーを名前で探そう。ランキングでだれかをタップして、ポートフォリオから会話を始めることもできます。
+Only the TaterPeeler team and Helpers can start a conversation	会話を始められるのはTaterPeelerチームとヘルパーだけです
+Slow down a little, then try again	少し待ってからもう一度どうぞ
+That's a lot of messages today. Try again tomorrow	今日はたくさん送りました。また明日どうぞ
+Only the two of you see it	見えるのは2人だけです
+Make Helper	ヘルパーにする
+Remove Helper	ヘルパーを外す
+Helpers can start conversations in Messages	ヘルパーはメッセージで会話を始められます
+They're a Helper now: they can start conversations	ヘルパーになりました。会話を始められます
+They're not a Helper any more	ヘルパーではなくなりました
+Couldn't change that. Try again	変更できませんでした。もう一度どうぞ
+Log in to the admin page again	管理ページにもう一度ログインしてください
+Helper	ヘルパー
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	ヘルパーは、TaterPeelerチームがほかのプレイヤーの手助けを任せているプレイヤーです。メッセージであなたと会話を始められます。

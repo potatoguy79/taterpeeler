@@ -1,6 +1,16 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 54 | Dec 20, 2026
+- New: Messages. Private messages are now conversations, like texting: bubbles, the time between them, and replies that arrive in a second or two.
+- You can see when your message has been delivered, when it's been read, and when the other person is typing.
+- Everyone's profile picture shows in Messages.
+- On the website, a message bar stays at the bottom of the conversation, so you can send one message after another.
+- A new message shows on the menu, with a blue dot on Online, and Messages has its own row at the top of the Online page.
+- The TaterPeeler team (the Owner, Co-owners, Admins and Mods) and Helpers can start a conversation. Everyone can answer one they're in.
+- New: Helpers, with a green heart badge. The Owner can make a player a Helper from their portfolio.
+- Older private messages moved into Messages.
+
 == 53 | Dec 20, 2026
 - New: New Year's Eve. On December 31 the Christmas banner counts down the hours to the new year.
 - In the last minute of the year, a countdown fills the middle of the menu, with the last ten seconds in big numbers.

@@ -2106,3 +2106,47 @@ Counting down to {0}	{0}까지 카운트다운
 {0} minutes until {1}	{1}까지 {0}분 남음
 Happy New Year {0}!	{0}년 새해 복 많이 받으세요!
 Here are {0} TaterCoins to start {1}. Thanks for peeling with us!	{1}년을 시작하는 {0} TaterCoin이에요. 함께 껍질 까 줘서 고마워요!
+Jan	1월
+Feb	2월
+Mar	3월
+Apr	4월
+May	5월
+Jun	6월
+Jul	7월
+Aug	8월
+Sep	9월
+Oct	10월
+Nov	11월
+Dec	12월
+{0}: {1}	{0}: {1}
+{0}, {1}	{0} {1}
+Yesterday {0}	어제 {0}
+Read	읽음
+Delivered	전송됨
+Sending...	보내는 중...
+Not sent. Tap it to try again	보내지 못했어요. 눌러서 다시 시도하세요
+typing...	입력 중...
+Say hi to {0}	{0} 님에게 인사해 보세요
+New message	새 메시지
+New message from {0}	{0} 님의 새 메시지
+No conversations yet. Start one with New message, or from someone's portfolio.	아직 대화가 없어요. 새 메시지나 다른 사람의 포트폴리오에서 시작해 보세요.
+No messages yet. When someone from the TaterPeeler team writes to you, it shows up here.	아직 메시지가 없어요. TaterPeeler 팀이 메시지를 보내면 여기에 표시돼요.
+Save your progress to the cloud to get messages from the TaterPeeler team.	TaterPeeler 팀의 메시지를 받으려면 진행 상황을 클라우드에 저장하세요.
+Search by name	이름으로 찾기
+Search: {0}	검색: {0}
+Who do you want to message?	누구에게 메시지를 보낼까요?
+Nobody by that name	그 이름을 가진 사람이 없어요
+Find a player by their name. You can also start a conversation from anyone's portfolio (tap them on the leaderboard).	이름으로 플레이어를 찾아보세요. 순위표에서 누군가를 눌러 포트폴리오에서 대화를 시작할 수도 있어요.
+Only the TaterPeeler team and Helpers can start a conversation	TaterPeeler 팀과 헬퍼만 대화를 시작할 수 있어요
+Slow down a little, then try again	조금 천천히 다시 해 보세요
+That's a lot of messages today. Try again tomorrow	오늘은 메시지를 많이 보냈어요. 내일 다시 해 보세요
+Only the two of you see it	두 사람만 볼 수 있어요
+Make Helper	헬퍼로 지정
+Remove Helper	헬퍼 해제
+Helpers can start conversations in Messages	헬퍼는 메시지에서 대화를 시작할 수 있어요
+They're a Helper now: they can start conversations	이제 헬퍼예요. 대화를 시작할 수 있어요
+They're not a Helper any more	더 이상 헬퍼가 아니에요
+Couldn't change that. Try again	바꾸지 못했어요. 다시 해 보세요
+Log in to the admin page again	관리자 페이지에 다시 로그인하세요
+Helper	헬퍼
+Helpers are players the TaterPeeler team trusts to help others. They can start a conversation with you in Messages.	헬퍼는 TaterPeeler 팀이 다른 사람을 돕도록 믿고 맡긴 플레이어예요. 메시지에서 여러분과 대화를 시작할 수 있어요.
