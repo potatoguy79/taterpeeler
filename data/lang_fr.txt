@@ -2301,3 +2301,6 @@ Peeler: off	Économe : non
 Stamp: on	Tampon : oui
 Stamp: off	Tampon : non
 Drag to turn the potato. Take the photo when it looks right	Fais glisser pour tourner la patate. Prends la photo quand c’est bien
+Potato pet	Patate de compagnie
+A little potato that runs around the menus. Turn it on to bring it back	Une petite patate qui court dans les menus. Active-le pour la faire revenir
+A raccoon took your potato!	Un raton laveur a pris ta patate !

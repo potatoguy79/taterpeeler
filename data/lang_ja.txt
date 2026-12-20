@@ -2301,3 +2301,6 @@ Peeler: off	ピーラー：なし
 Stamp: on	スタンプ：あり
 Stamp: off	スタンプ：なし
 Drag to turn the potato. Take the photo when it looks right	ドラッグでじゃがいもを回して、いい感じのときに撮影
+Potato pet	じゃがいもペット
+A little potato that runs around the menus. Turn it on to bring it back	メニューを走り回る小さなじゃがいも。オンにすると戻ってきます
+A raccoon took your potato!	アライグマがじゃがいもを連れていった！

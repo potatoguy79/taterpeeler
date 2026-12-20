@@ -2301,3 +2301,6 @@ Peeler: off	Peeler: off
 Stamp: on	Stamp: on
 Stamp: off	Stamp: off
 Drag to turn the potato. Take the photo when it looks right	Drag to turn the spud. Take the picture when it looks right
+Potato pet	Spud pet
+A little potato that runs around the menus. Turn it on to bring it back	A wee spud that runs about the menus. Turn it on to bring it back
+A raccoon took your potato!	A raccoon swiped yer spud!

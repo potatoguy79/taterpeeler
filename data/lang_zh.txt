@@ -2301,3 +2301,6 @@ Peeler: off	削皮器：隐藏
 Stamp: on	印章：显示
 Stamp: off	印章：隐藏
 Drag to turn the potato. Take the photo when it looks right	拖动来转动土豆，看着合适时就拍照
+Potato pet	土豆宠物
+A little potato that runs around the menus. Turn it on to bring it back	在菜单里跑来跑去的小土豆。打开就能把它找回来
+A raccoon took your potato!	浣熊把你的土豆抓走了！

@@ -2301,3 +2301,6 @@ Peeler: off	Pelador: no
 Stamp: on	Sello: sí
 Stamp: off	Sello: no
 Drag to turn the potato. Take the photo when it looks right	Arrastra para girar la papa. Toma la foto cuando se vea bien
+Potato pet	Papa mascota
+A little potato that runs around the menus. Turn it on to bring it back	Una papita que corre por los menús. Actívalo para traerla de vuelta
+A raccoon took your potato!	¡Un mapache se llevó tu papa!

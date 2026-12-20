@@ -2330,3 +2330,6 @@ Peeler: off	Овощечистка: нет
 Stamp: on	Штамп: да
 Stamp: off	Штамп: нет
 Drag to turn the potato. Take the photo when it looks right	Перетаскивай, чтобы повернуть картошку. Снимай, когда понравится
+Potato pet	Картошка-питомец
+A little potato that runs around the menus. Turn it on to bring it back	Маленькая картошка бегает по меню. Включи, чтобы вернуть её
+A raccoon took your potato!	Енот утащил твою картошку!

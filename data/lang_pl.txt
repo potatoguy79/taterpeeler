@@ -2330,3 +2330,6 @@ Peeler: off	Obieraczka: wył.
 Stamp: on	Pieczątka: wł.
 Stamp: off	Pieczątka: wył.
 Drag to turn the potato. Take the photo when it looks right	Przeciągnij, by obrócić ziemniaka. Zrób zdjęcie, gdy wygląda dobrze
+Potato pet	Ziemniaczek
+A little potato that runs around the menus. Turn it on to bring it back	Mały ziemniak, który biega po menu. Włącz, by wrócił
+A raccoon took your potato!	Szop zabrał twojego ziemniaka!

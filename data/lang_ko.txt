@@ -2301,3 +2301,6 @@ Peeler: off	필러: 끔
 Stamp: on	스탬프: 켬
 Stamp: off	스탬프: 끔
 Drag to turn the potato. Take the photo when it looks right	드래그해서 감자를 돌리고, 마음에 들면 사진을 찍어요
+Potato pet	감자 펫
+A little potato that runs around the menus. Turn it on to bring it back	메뉴를 뛰어다니는 작은 감자예요. 켜면 돌아와요
+A raccoon took your potato!	너구리가 감자를 데려갔어요!
