@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	Fais glisser pour to
 Potato pet	Patate de compagnie
 A little potato that runs around the menus. Turn it on to bring it back	Une petite patate qui court dans les menus. Active-le pour la faire revenir
 A raccoon took your potato!	Un raton laveur a pris ta patate !
+A little potato that runs around, and follows you into the games	Une petite patate qui court partout et te suit dans les jeux
+A raccoon took your potato! Santa's on it	Un raton laveur a pris ta patate ! Le père Noël s’en occupe

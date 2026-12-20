@@ -2333,3 +2333,5 @@ Drag to turn the potato. Take the photo when it looks right	Przeciągnij, by obr
 Potato pet	Ziemniaczek
 A little potato that runs around the menus. Turn it on to bring it back	Mały ziemniak, który biega po menu. Włącz, by wrócił
 A raccoon took your potato!	Szop zabrał twojego ziemniaka!
+A little potato that runs around, and follows you into the games	Mały ziemniak, który biega i idzie z tobą do gier
+A raccoon took your potato! Santa's on it	Szop zabrał twojego ziemniaka! Mikołaj już leci

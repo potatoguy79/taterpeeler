@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	Patatesi çevirmek i
 Potato pet	Evcil patates
 A little potato that runs around the menus. Turn it on to bring it back	Menülerde koşturan küçük bir patates. Geri getirmek için aç
 A raccoon took your potato!	Bir rakun patatesini kaptı!
+A little potato that runs around, and follows you into the games	Koşturan ve seni oyunlara kadar takip eden küçük bir patates
+A raccoon took your potato! Santa's on it	Bir rakun patatesini kaptı! Noel Baba peşinde

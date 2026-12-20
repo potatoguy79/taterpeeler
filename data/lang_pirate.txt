@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	Drag to turn the spu
 Potato pet	Spud pet
 A little potato that runs around the menus. Turn it on to bring it back	A wee spud that runs about the menus. Turn it on to bring it back
 A raccoon took your potato!	A raccoon swiped yer spud!
+A little potato that runs around, and follows you into the games	A wee spud that runs about an’ follows ye into the games
+A raccoon took your potato! Santa's on it	A raccoon swiped yer spud! Santa be on it

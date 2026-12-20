@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	Arrastra para girar 
 Potato pet	Patata mascota
 A little potato that runs around the menus. Turn it on to bring it back	Una patatita que corretea por los menús. Actívalo para que vuelva
 A raccoon took your potato!	¡Un mapache se ha llevado tu patata!
+A little potato that runs around, and follows you into the games	Una patatita que corretea y te sigue a los juegos
+A raccoon took your potato! Santa's on it	¡Un mapache se ha llevado tu patata! Papá Noel va a por ella

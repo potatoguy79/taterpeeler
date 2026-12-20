@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	Arraste para girar a
 Potato pet	Batata de estimação
 A little potato that runs around the menus. Turn it on to bring it back	Uma batatinha que corre pelos menus. Ligue para trazê-la de volta
 A raccoon took your potato!	Um guaxinim levou sua batata!
+A little potato that runs around, and follows you into the games	Uma batatinha que corre por aí e te segue nos jogos
+A raccoon took your potato! Santa's on it	Um guaxinim levou sua batata! O Papai Noel vai buscar

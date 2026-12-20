@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	ドラッグでじ�
 Potato pet	じゃがいもペット
 A little potato that runs around the menus. Turn it on to bring it back	メニューを走り回る小さなじゃがいも。オンにすると戻ってきます
 A raccoon took your potato!	アライグマがじゃがいもを連れていった！
+A little potato that runs around, and follows you into the games	走り回って、ゲームにもついてくる小さなじゃがいも
+A raccoon took your potato! Santa's on it	アライグマがじゃがいもを連れていった！サンタが取り返しに行くよ

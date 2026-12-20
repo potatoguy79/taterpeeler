@@ -1,6 +1,14 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 60 | Dec 20, 2026
+- The potato pet comes into the games now, keeping to the bottom corner out of the way.
+- In Peel it cheers every potato you finish. In Rush it gets jumpy (and a bit scared) in the last 10 seconds.
+- At the fry station it nibbles a fry. In TaterSlice it dodges about, and in TaterMaster it trembles.
+- When the raccoon takes it, Santa brings it back 15 seconds later ("Ho ho ho!"), carrying it in and putting it down.
+- The raccoon now comes from the far side of the screen, so you see it run all the way across.
+- Settings > Potato pet turns it on or off.
+
 == 59 | Dec 20, 2026
 - New: a little pixel potato lives at the bottom of the screen. It wanders about, hops up onto buttons, and follows you from screen to screen (it waits outside the games).
 - Tap it and a sneaky raccoon runs in, stuffs it (very scared) in a sack and runs off with it.

@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	拖动来转动土�
 Potato pet	土豆宠物
 A little potato that runs around the menus. Turn it on to bring it back	在菜单里跑来跑去的小土豆。打开就能把它找回来
 A raccoon took your potato!	浣熊把你的土豆抓走了！
+A little potato that runs around, and follows you into the games	到处跑、还会跟你进游戏的小土豆
+A raccoon took your potato! Santa's on it	浣熊把你的土豆抓走了！圣诞老人去找了

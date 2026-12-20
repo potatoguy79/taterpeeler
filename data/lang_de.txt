@@ -2304,3 +2304,5 @@ Drag to turn the potato. Take the photo when it looks right	Zieh, um die Kartoff
 Potato pet	Kartoffel-Haustier
 A little potato that runs around the menus. Turn it on to bring it back	Eine kleine Kartoffel, die durch die Menüs flitzt. Schalte es ein, um sie zurückzuholen
 A raccoon took your potato!	Ein Waschbär hat deine Kartoffel geklaut!
+A little potato that runs around, and follows you into the games	Eine kleine Kartoffel, die herumflitzt und dir in die Spiele folgt
+A raccoon took your potato! Santa's on it	Ein Waschbär hat deine Kartoffel geklaut! Der Weihnachtsmann kümmert sich

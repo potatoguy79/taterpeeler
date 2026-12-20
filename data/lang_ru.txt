@@ -2333,3 +2333,5 @@ Drag to turn the potato. Take the photo when it looks right	Перетаскив
 Potato pet	Картошка-питомец
 A little potato that runs around the menus. Turn it on to bring it back	Маленькая картошка бегает по меню. Включи, чтобы вернуть её
 A raccoon took your potato!	Енот утащил твою картошку!
+A little potato that runs around, and follows you into the games	Маленькая картошка бегает вокруг и ходит с тобой в игры
+A raccoon took your potato! Santa's on it	Енот утащил твою картошку! Санта уже в пути
