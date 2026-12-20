@@ -2280,3 +2280,17 @@ Something from the shop, with your name on it	Mağazadan bir şey, üstünde sen
 Santa's sack is empty for this year. Merry Christmas!	Noel Baba’nın torbası bu yıl için boş. Mutlu Noeller!
 Santa gave you a present: 10 TaterCoins ({0} of {1})	Noel Baba sana bir hediye verdi: 10 TaterCoin ({1} içinden {0})
 From a seed ({0} left after this one)	Bir tohumdan (bundan sonra {0} kaldı)
+Report	Bildir
+Report {0}?	{0} bildirilsin mi?
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	Sahip ve ortak sahip ne olduğunu görmek için bu konuşmanın tamamını okuyabilecek. {0}, bunun sen olduğunu öğrenmeyecek.
+Reported. The TaterPeeler team can read this conversation now	Bildirildi. TaterPeeler ekibi artık bu konuşmayı okuyabilir
+You've reported this conversation. The TaterPeeler team can read it	Bu konuşmayı bildirdin. TaterPeeler ekibi okuyabilir
+Couldn't send the report. Try again	Bildirim gönderilemedi. Tekrar dene
+{0} gets a notification with each message you send	{0}, gönderdiğin her mesajla bir bildirim alır
+Notifications off. Your messages arrive quietly	Bildirimler kapalı. Mesajların sessizce ulaşır
+Your message notifications were turned off by the TaterPeeler team	Mesaj bildirimlerin TaterPeeler ekibi tarafından kapatıldı
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	Mesaj bildirimlerin TaterPeeler ekibi tarafından kapatıldı. Mesaj bildirimsiz gönderildi
+That's a lot of notifications for now. The message was sent without one	Şimdilik çok fazla bildirim oldu. Mesaj bildirimsiz gönderildi
+{0} sent you a message	{0} sana bir mesaj gönderdi
+Delivered, with a notification	Bildirimle teslim edildi
+Message notifications are coming soon	Mesaj bildirimleri yakında geliyor

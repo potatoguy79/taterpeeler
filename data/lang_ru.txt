@@ -2309,3 +2309,17 @@ Something from the shop, with your name on it	Что-нибудь из мага�
 Santa's sack is empty for this year. Merry Christmas!	Мешок Санты в этом году пуст. С Рождеством!
 Santa gave you a present: 10 TaterCoins ({0} of {1})	Санта подарил тебе 10 TaterCoins ({0} из {1})
 From a seed ({0} left after this one)	Из семени (после этой осталось {0})
+Report	Пожаловаться
+Report {0}?	Пожаловаться на {0}?
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	Владелец и совладелец смогут прочитать весь этот разговор, чтобы понять, что случилось. {0} не узнает, что это был ты.
+Reported. The TaterPeeler team can read this conversation now	Жалоба отправлена. Команда TaterPeeler теперь может прочитать этот разговор
+You've reported this conversation. The TaterPeeler team can read it	Ты уже пожаловался на этот разговор. Команда TaterPeeler может его прочитать
+Couldn't send the report. Try again	Не удалось отправить жалобу. Попробуй ещё раз
+{0} gets a notification with each message you send	{0} будет получать уведомление о каждом твоём сообщении
+Notifications off. Your messages arrive quietly	Уведомления выключены. Сообщения приходят тихо
+Your message notifications were turned off by the TaterPeeler team	Команда TaterPeeler отключила тебе уведомления о сообщениях
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	Команда TaterPeeler отключила тебе уведомления о сообщениях. Сообщение ушло без уведомления
+That's a lot of notifications for now. The message was sent without one	Пока что слишком много уведомлений. Сообщение ушло без уведомления
+{0} sent you a message	{0} прислал(а) тебе сообщение
+Delivered, with a notification	Доставлено, с уведомлением
+Message notifications are coming soon	Уведомления о сообщениях скоро появятся

@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 57 | Dec 20, 2026
+- New: a bell in each conversation in Messages. Turn it on and the other player gets a notification with each message you send, if they aren't already reading the conversation.
+- A message sent with the bell comes down as a banner in the other player's game, whatever they're doing. Tap it to open the conversation.
+- If they aren't playing, a browser of theirs that allowed notifications gets one too.
+- Under your last message it says "Delivered, with a notification" when the bell went with it.
+- No more than 12 notifications an hour each. The message still sends after that, just without one.
+- New: a flag in each conversation to report it. The person you report isn't told it was you.
+- The owner and co-owner can read a conversation once it's reported, and turn off someone's notifications if they're spamming.
+
 == 56 | Dec 20, 2026
 - Fixed: replies in Messages weren't sending, and some conversations wouldn't load their messages. Both work now.
 - Fixed: conversations moved over from the old messages all said "1m ago". They show their real time again.

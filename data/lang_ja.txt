@@ -2280,3 +2280,17 @@ Something from the shop, with your name on it	あなたの名前つきで、シ�
 Santa's sack is empty for this year. Merry Christmas!	サンタの袋は今年はもう空っぽ。メリークリスマス！
 Santa gave you a present: 10 TaterCoins ({0} of {1})	サンタからプレゼント：10 TaterCoins（{1}中{0}）
 From a seed ({0} left after this one)	種から（このあと残り{0}）
+Report	報告
+Report {0}?	{0}を報告しますか？
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	オーナーと共同オーナーが、何があったか確かめるためにこの会話をすべて読めるようになります。あなたが報告したことは{0}には伝わりません。
+Reported. The TaterPeeler team can read this conversation now	報告しました。TaterPeelerチームがこの会話を読めるようになりました
+You've reported this conversation. The TaterPeeler team can read it	この会話は報告済みです。TaterPeelerチームが読めます
+Couldn't send the report. Try again	報告を送れませんでした。もう一度どうぞ
+{0} gets a notification with each message you send	送るメッセージごとに{0}に通知が届きます
+Notifications off. Your messages arrive quietly	通知オフ。メッセージは静かに届きます
+Your message notifications were turned off by the TaterPeeler team	メッセージ通知はTaterPeelerチームによってオフにされました
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	メッセージ通知はTaterPeelerチームによってオフにされました。メッセージは通知なしで送られました
+That's a lot of notifications for now. The message was sent without one	今は通知が多すぎます。メッセージは通知なしで送られました
+{0} sent you a message	{0}からメッセージが届きました
+Delivered, with a notification	通知つきで配信済み
+Message notifications are coming soon	メッセージ通知はもうすぐです

@@ -2280,3 +2280,17 @@ Something from the shop, with your name on it	商店里的东西，写着你的�
 Santa's sack is empty for this year. Merry Christmas!	圣诞老人今年的袋子空了。圣诞快乐！
 Santa gave you a present: 10 TaterCoins ({0} of {1})	圣诞老人送你一份礼物：10 TaterCoins（{0}/{1}）
 From a seed ({0} left after this one)	来自种子（这个之后还剩 {0} 个）
+Report	举报
+Report {0}?	举报 {0}？
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	所有者和共同所有者将可以阅读整段对话，了解发生了什么。{0} 不会知道是你举报的。
+Reported. The TaterPeeler team can read this conversation now	已举报。TaterPeeler 团队现在可以阅读这段对话
+You've reported this conversation. The TaterPeeler team can read it	你已举报这段对话，TaterPeeler 团队可以阅读
+Couldn't send the report. Try again	举报没发出去，请再试一次
+{0} gets a notification with each message you send	你发的每条消息 {0} 都会收到通知
+Notifications off. Your messages arrive quietly	通知已关闭，消息会悄悄送达
+Your message notifications were turned off by the TaterPeeler team	TaterPeeler 团队关闭了你的消息通知
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	TaterPeeler 团队关闭了你的消息通知。消息已发送，但没有通知
+That's a lot of notifications for now. The message was sent without one	通知暂时太多了。消息已发送，但没有通知
+{0} sent you a message	{0} 给你发了一条消息
+Delivered, with a notification	已送达，并附通知
+Message notifications are coming soon	消息通知即将推出

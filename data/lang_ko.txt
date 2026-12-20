@@ -2280,3 +2280,17 @@ Something from the shop, with your name on it	내 이름이 적힌 상점 물건
 Santa's sack is empty for this year. Merry Christmas!	올해 산타의 자루는 텅 비었어요. 메리 크리스마스!
 Santa gave you a present: 10 TaterCoins ({0} of {1})	산타가 선물을 줬어요: 10 TaterCoins ({1} 중 {0})
 From a seed ({0} left after this one)	씨앗에서 자람 (이번 뒤 {0}개 남음)
+Report	신고
+Report {0}?	{0}을(를) 신고할까요?
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	무슨 일이 있었는지 보기 위해 오너와 공동 오너가 이 대화 전체를 읽을 수 있게 돼요. {0}은(는) 신고한 사람이 나라는 걸 알 수 없어요.
+Reported. The TaterPeeler team can read this conversation now	신고했어요. 이제 TaterPeeler 팀이 이 대화를 읽을 수 있어요
+You've reported this conversation. The TaterPeeler team can read it	이 대화를 신고했어요. TaterPeeler 팀이 읽을 수 있어요
+Couldn't send the report. Try again	신고를 보내지 못했어요. 다시 해 보세요
+{0} gets a notification with each message you send	내가 보내는 메시지마다 {0}에게 알림이 가요
+Notifications off. Your messages arrive quietly	알림 꺼짐. 메시지가 조용히 도착해요
+Your message notifications were turned off by the TaterPeeler team	TaterPeeler 팀이 내 메시지 알림을 껐어요
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	TaterPeeler 팀이 내 메시지 알림을 껐어요. 메시지는 알림 없이 보냈어요
+That's a lot of notifications for now. The message was sent without one	지금은 알림이 너무 많아요. 메시지는 알림 없이 보냈어요
+{0} sent you a message	{0}님이 메시지를 보냈어요
+Delivered, with a notification	알림과 함께 전달됨
+Message notifications are coming soon	메시지 알림은 곧 나와요

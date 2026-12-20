@@ -2280,3 +2280,17 @@ Something from the shop, with your name on it	Algo da loja, com o seu nome
 Santa's sack is empty for this year. Merry Christmas!	O saco do Papai Noel está vazio este ano. Feliz Natal!
 Santa gave you a present: 10 TaterCoins ({0} of {1})	O Papai Noel te deu um presente: 10 TaterCoins ({0} de {1})
 From a seed ({0} left after this one)	De uma semente (restam {0} depois desta)
+Report	Denunciar
+Report {0}?	Denunciar {0}?
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	O dono e o codono vão poder ler a conversa inteira para ver o que aconteceu. {0} não vai saber que foi você.
+Reported. The TaterPeeler team can read this conversation now	Denunciado. A equipe do TaterPeeler agora pode ler esta conversa
+You've reported this conversation. The TaterPeeler team can read it	Você denunciou esta conversa. A equipe do TaterPeeler pode ler
+Couldn't send the report. Try again	Não foi possível enviar a denúncia. Tente de novo
+{0} gets a notification with each message you send	{0} recebe uma notificação a cada mensagem que você enviar
+Notifications off. Your messages arrive quietly	Notificações desligadas. Suas mensagens chegam em silêncio
+Your message notifications were turned off by the TaterPeeler team	A equipe do TaterPeeler desligou suas notificações de mensagens
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	A equipe do TaterPeeler desligou suas notificações de mensagens. A mensagem foi enviada sem ela
+That's a lot of notifications for now. The message was sent without one	São muitas notificações por agora. A mensagem foi enviada sem ela
+{0} sent you a message	{0} te enviou uma mensagem
+Delivered, with a notification	Entregue, com notificação
+Message notifications are coming soon	As notificações de mensagens chegam em breve

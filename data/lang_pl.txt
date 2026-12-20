@@ -2309,3 +2309,17 @@ Something from the shop, with your name on it	Coś ze sklepu, z twoim imieniem
 Santa's sack is empty for this year. Merry Christmas!	Worek Mikołaja jest w tym roku pusty. Wesołych Świąt!
 Santa gave you a present: 10 TaterCoins ({0} of {1})	Mikołaj dał ci prezent: 10 TaterCoins ({0} z {1})
 From a seed ({0} left after this one)	Z nasiona (po tym zostało {0})
+Report	Zgłoś
+Report {0}?	Zgłosić {0}?
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	Właściciel i współwłaściciel będą mogli przeczytać całą rozmowę, żeby zobaczyć, co się stało. {0} nie dowie się, że to ty.
+Reported. The TaterPeeler team can read this conversation now	Zgłoszono. Zespół TaterPeeler może teraz przeczytać tę rozmowę
+You've reported this conversation. The TaterPeeler team can read it	Ta rozmowa została zgłoszona. Zespół TaterPeeler może ją przeczytać
+Couldn't send the report. Try again	Nie udało się wysłać zgłoszenia. Spróbuj ponownie
+{0} gets a notification with each message you send	{0} dostanie powiadomienie przy każdej twojej wiadomości
+Notifications off. Your messages arrive quietly	Powiadomienia wyłączone. Wiadomości dotrą po cichu
+Your message notifications were turned off by the TaterPeeler team	Zespół TaterPeeler wyłączył twoje powiadomienia o wiadomościach
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	Zespół TaterPeeler wyłączył twoje powiadomienia o wiadomościach. Wiadomość poszła bez powiadomienia
+That's a lot of notifications for now. The message was sent without one	Na razie to dużo powiadomień. Wiadomość poszła bez powiadomienia
+{0} sent you a message	{0} wysłał(a) ci wiadomość
+Delivered, with a notification	Dostarczono, z powiadomieniem
+Message notifications are coming soon	Powiadomienia o wiadomościach już wkrótce

@@ -2280,3 +2280,17 @@ Something from the shop, with your name on it	Somethin’ from the shop, with ye
 Santa's sack is empty for this year. Merry Christmas!	Santa’s sack be empty fer this year. Merry Christmas!
 Santa gave you a present: 10 TaterCoins ({0} of {1})	Santa gave ye a present: 10 TaterCoins ({0} o’ {1})
 From a seed ({0} left after this one)	From a seed ({0} left after this one)
+Report	Report
+Report {0}?	Report {0}?
+The owner and co-owner will be able to read this whole conversation, to see what happened. {0} won't be told it was you.	The captain an’ first mate will be able to read this whole conversation, to see what happened. {0} won’t be told it was ye.
+Reported. The TaterPeeler team can read this conversation now	Reported. The TaterPeeler crew can read this conversation now
+You've reported this conversation. The TaterPeeler team can read it	Ye reported this conversation. The TaterPeeler crew can read it
+Couldn't send the report. Try again	Couldn’t send the report. Try again
+{0} gets a notification with each message you send	{0} gets a notification with every message ye send
+Notifications off. Your messages arrive quietly	Notifications off. Yer messages arrive quiet-like
+Your message notifications were turned off by the TaterPeeler team	The TaterPeeler crew turned off yer message notifications
+Your message notifications were turned off by the TaterPeeler team. The message was sent without one	The TaterPeeler crew turned off yer message notifications. The message went without one
+That's a lot of notifications for now. The message was sent without one	That be a lot o’ notifications fer now. The message went without one
+{0} sent you a message	{0} sent ye a message
+Delivered, with a notification	Delivered, with a notification
+Message notifications are coming soon	Message notifications be comin’ soon
