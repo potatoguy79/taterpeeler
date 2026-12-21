@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 61 | Dec 20, 2026
+- Online games: everyone's potato pets come along now, side by side at the bottom with their player's name over them.
+- The pets play together: high fives, chasing each other, and hugs.
+- In TaterMaster, pets stay calm now. A pet is only scared while the sink is coming down on its player, then sad once they're out. Another pet comes over to cheer up a sad one.
+- At the fry station, your pet has a proper carton of fries now, and eats them one at a time.
+- Your pet comes to work with you in TaterCorner too, out of the way in the corner.
+- When Santa brings your pet back during a game, he does it quietly.
+- The pet looks at the game when it's standing still.
+
 == 60 | Dec 20, 2026
 - The potato pet comes into the games now, keeping to the bottom corner out of the way.
 - In Peel it cheers every potato you finish. In Rush it gets jumpy (and a bit scared) in the last 10 seconds.
