@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 70 | Dec 21, 2026
+- Achievements show how far along you are, with a bar and the numbers.
+- Three tabs for them in the Collection: All, To do (the closest ones first) and Earned.
+- Seven new achievements: Have a Heart, Name That Tater, Home Decorator, Say Cheese, Gift Giver, Last Spud Sitting and Over the Hill.
+
 == 69 | Dec 21, 2026
 - Levels: every player has one now, from 1 to 99, from the potatoes they've peeled. It's on a little fruit sticker that changes colour every ten levels.
 - Yours is on the menu, and at the top of the Collection with how many potatoes to the next one.

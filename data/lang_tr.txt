@@ -2381,3 +2381,21 @@ Level {0}	Seviye {0}
 Level {0}!	Seviye {0}!
 {0} potato to level {1}	Seviye {1} için {0} patates
 {0} potatoes to level {1}	Seviye {1} için {0} patates
+All	Tümü
+To do	Yapılacak
+Earned	Kazanılan
+All done. Every single one!	Hepsi tamam. Tek tek hepsi!
+Have a Heart	Yürekten
+Heart a message	Bir mesaja kalp bırak
+Name That Tater	Patatesin Adı
+Give your potato pet a name	Patates dostuna bir ad ver
+Home Decorator	Dekoratör
+Put three things on your counter	Tezgahına üç şey koy
+Say Cheese	Gülümse
+Take a picture in photo mode	Fotoğraf modunda bir fotoğraf çek
+Gift Giver	Cömert El
+Send a friend a gift	Bir arkadaşına hediye gönder
+Last Spud Sitting	Son Patates
+Win a game of TaterMaster	Bir TaterMaster oyunu kazan
+Over the Hill	Yarı Yolu Geçtin
+Reach level 50	50. seviyeye ulaş

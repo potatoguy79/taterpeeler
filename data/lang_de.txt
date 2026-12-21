@@ -2381,3 +2381,21 @@ Level {0}	Level {0}
 Level {0}!	Level {0}!
 {0} potato to level {1}	Noch {0} Kartoffel bis Level {1}
 {0} potatoes to level {1}	Noch {0} Kartoffeln bis Level {1}
+All	Alle
+To do	Offen
+Earned	Erreicht
+All done. Every single one!	Alles geschafft. Wirklich alles!
+Have a Heart	Herz gezeigt
+Heart a message	Gib einer Nachricht ein Herz
+Name That Tater	Wie heißt die Kartoffel?
+Give your potato pet a name	Gib deinem Kartoffel-Haustier einen Namen
+Home Decorator	Dekorateur
+Put three things on your counter	Stell drei Dinge auf deine Theke
+Say Cheese	Bitte lächeln
+Take a picture in photo mode	Mach ein Bild im Fotomodus
+Gift Giver	Gute Fee
+Send a friend a gift	Schick einem Freund ein Geschenk
+Last Spud Sitting	Die letzte Kartoffel
+Win a game of TaterMaster	Gewinne eine Runde TaterMaster
+Over the Hill	Über den Berg
+Reach level 50	Erreiche Level 50

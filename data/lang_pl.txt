@@ -2410,3 +2410,21 @@ Level {0}	Poziom {0}
 Level {0}!	Poziom {0}!
 {0} potato to level {1}	{0} ziemniak do poziomu {1}
 {0} potatoes to level {1}	Do poziomu {1}: jeszcze {0}
+All	Wszystkie
+To do	Do zrobienia
+Earned	Zdobyte
+All done. Every single one!	Wszystko zrobione. Co do jednego!
+Have a Heart	Od serca
+Heart a message	Daj serce wiadomości
+Name That Tater	Ziemniaczane chrzciny
+Give your potato pet a name	Nadaj imię swojemu ziemniaczkowi
+Home Decorator	Dekorator
+Put three things on your counter	Ustaw trzy rzeczy na blacie
+Say Cheese	Uśmiech!
+Take a picture in photo mode	Zrób zdjęcie w trybie foto
+Gift Giver	Hojna dłoń
+Send a friend a gift	Wyślij prezent znajomemu
+Last Spud Sitting	Ostatni ziemniak
+Win a game of TaterMaster	Wygraj grę w TaterMaster
+Over the Hill	Z górki
+Reach level 50	Osiągnij poziom 50

@@ -2381,3 +2381,21 @@ Level {0}	Rank {0}
 Level {0}!	Rank {0}, arr!
 {0} potato to level {1}	{0} spud to rank {1}
 {0} potatoes to level {1}	{0} spuds to rank {1}
+All	All
+To do	Still to plunder
+Earned	Plundered
+All done. Every single one!	All done. Every last one, captain!
+Have a Heart	Have a Heart
+Heart a message	Heart a message
+Name That Tater	Name That Spud
+Give your potato pet a name	Give yer spud mate a name
+Home Decorator	Galley Decorator
+Put three things on your counter	Put three things on yer counter
+Say Cheese	Say Grog
+Take a picture in photo mode	Take a picture in portrait mode
+Gift Giver	Generous Matey
+Send a friend a gift	Send a mate a gift
+Last Spud Sitting	Last Spud Sittin'
+Win a game of TaterMaster	Win a game o' TaterMaster
+Over the Hill	Over the Swell
+Reach level 50	Reach rank 50

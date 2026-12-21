@@ -2381,3 +2381,21 @@ Level {0}	Nivel {0}
 Level {0}!	¡Nivel {0}!
 {0} potato to level {1}	{0} papa para el nivel {1}
 {0} potatoes to level {1}	{0} papas para el nivel {1}
+All	Todos
+To do	Por hacer
+Earned	Logrados
+All done. Every single one!	¡Todo listo. Absolutamente todos!
+Have a Heart	De corazón
+Heart a message	Dale un corazón a un mensaje
+Name That Tater	Bautizo de papa
+Give your potato pet a name	Ponle nombre a tu mascota papa
+Home Decorator	Decorador
+Put three things on your counter	Pon tres cosas en tu encimera
+Say Cheese	Di papa
+Take a picture in photo mode	Toma una foto en el modo foto
+Gift Giver	Mano generosa
+Send a friend a gift	Envíale un regalo a un amigo
+Last Spud Sitting	La última papa sentada
+Win a game of TaterMaster	Gana una partida de TaterMaster
+Over the Hill	Cuesta abajo
+Reach level 50	Llega al nivel 50

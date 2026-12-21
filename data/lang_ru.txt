@@ -2410,3 +2410,21 @@ Level {0}	Уровень {0}
 Level {0}!	Уровень {0}!
 {0} potato to level {1}	До уровня {1}: ещё {0}
 {0} potatoes to level {1}	До уровня {1}: ещё {0}
+All	Все
+To do	Впереди
+Earned	Получено
+All done. Every single one!	Всё готово. Все до единого!
+Have a Heart	От всего сердца
+Heart a message	Поставь сердечко сообщению
+Name That Tater	Как картошку назовёшь
+Give your potato pet a name	Дай имя картошке-питомцу
+Home Decorator	Декоратор
+Put three things on your counter	Поставь на стол три вещи
+Say Cheese	Скажи «сыр»
+Take a picture in photo mode	Сделай снимок в фоторежиме
+Gift Giver	Щедрая душа
+Send a friend a gift	Отправь подарок другу
+Last Spud Sitting	Последняя картошка
+Win a game of TaterMaster	Выиграй в TaterMaster
+Over the Hill	За перевалом
+Reach level 50	Достигни 50-го уровня

@@ -2381,3 +2381,21 @@ Level {0}	{0}级
 Level {0}!	升到{0}级！
 {0} potato to level {1}	再削{0}个到{1}级
 {0} potatoes to level {1}	再削{0}个到{1}级
+All	全部
+To do	未完成
+Earned	已获得
+All done. Every single one!	全部完成，一个不落！
+Have a Heart	满满爱心
+Heart a message	给一条消息送上爱心
+Name That Tater	土豆起名师
+Give your potato pet a name	给土豆宠物起名字
+Home Decorator	家居达人
+Put three things on your counter	在台面上摆三样东西
+Say Cheese	茄子！
+Take a picture in photo mode	用拍照模式拍一张照片
+Gift Giver	送礼达人
+Send a friend a gift	给朋友送一份礼物
+Last Spud Sitting	最后一颗土豆
+Win a game of TaterMaster	赢下一局TaterMaster
+Over the Hill	翻过山头
+Reach level 50	达到50级

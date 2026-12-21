@@ -2381,3 +2381,21 @@ Level {0}	레벨 {0}
 Level {0}!	레벨 {0} 달성!
 {0} potato to level {1}	레벨 {1}까지 감자 {0}개
 {0} potatoes to level {1}	레벨 {1}까지 감자 {0}개
+All	전체
+To do	남은 업적
+Earned	달성
+All done. Every single one!	모두 달성했어요. 하나도 빠짐없이!
+Have a Heart	마음을 담아
+Heart a message	메시지에 하트 남기기
+Name That Tater	감자 작명소
+Give your potato pet a name	감자 펫에게 이름 지어 주기
+Home Decorator	인테리어 장인
+Put three things on your counter	조리대에 소품 세 개 놓기
+Say Cheese	김치!
+Take a picture in photo mode	사진 모드에서 사진 찍기
+Gift Giver	선물 요정
+Send a friend a gift	친구에게 선물 보내기
+Last Spud Sitting	마지막 감자
+Win a game of TaterMaster	TaterMaster에서 이기기
+Over the Hill	반환점
+Reach level 50	레벨 50 달성하기

@@ -2381,3 +2381,21 @@ Level {0}	Niveau {0}
 Level {0}!	Niveau {0} !
 {0} potato to level {1}	{0} patate avant le niveau {1}
 {0} potatoes to level {1}	{0} patates avant le niveau {1}
+All	Tous
+To do	À faire
+Earned	Obtenus
+All done. Every single one!	Tout est fait. Absolument tout !
+Have a Heart	Du cœur
+Heart a message	Mets un cœur à un message
+Name That Tater	Baptême de patate
+Give your potato pet a name	Donne un nom à ta patate de compagnie
+Home Decorator	Déco maison
+Put three things on your counter	Pose trois objets sur ton comptoir
+Say Cheese	Souriez
+Take a picture in photo mode	Prends une photo en mode photo
+Gift Giver	Âme généreuse
+Send a friend a gift	Envoie un cadeau à un ami
+Last Spud Sitting	Dernière patate assise
+Win a game of TaterMaster	Gagne une partie de TaterMaster
+Over the Hill	Passé le sommet
+Reach level 50	Atteins le niveau 50

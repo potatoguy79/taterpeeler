@@ -2381,3 +2381,21 @@ Level {0}	レベル{0}
 Level {0}!	レベル{0}になった！
 {0} potato to level {1}	レベル{1}まであと{0}個
 {0} potatoes to level {1}	レベル{1}まであと{0}個
+All	すべて
+To do	これから
+Earned	達成済み
+All done. Every single one!	全部達成。ひとつ残らず！
+Have a Heart	ハートをこめて
+Heart a message	メッセージにハートをつける
+Name That Tater	名づけ親
+Give your potato pet a name	ポテトペットに名前をつける
+Home Decorator	インテリア名人
+Put three things on your counter	カウンターに3つ飾る
+Say Cheese	はい、ポテト
+Take a picture in photo mode	フォトモードで写真を撮る
+Gift Giver	おくりもの上手
+Send a friend a gift	友だちにプレゼントを送る
+Last Spud Sitting	最後のひとつ
+Win a game of TaterMaster	TaterMasterで勝つ
+Over the Hill	折り返し地点
+Reach level 50	レベル50になる
