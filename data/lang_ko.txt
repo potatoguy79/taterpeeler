@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	메뉴�
 A raccoon took your potato!	너구리가 감자를 데려갔어요!
 A little potato that runs around, and follows you into the games	뛰어다니고 게임에도 따라오는 작은 감자
 A raccoon took your potato! Santa's on it	너구리가 감자를 데려갔어요! 산타가 찾으러 가요
+Couldn't send the heart. Try again	하트를 보내지 못했어요. 다시 해 보세요

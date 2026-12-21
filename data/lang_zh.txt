@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	在菜�
 A raccoon took your potato!	浣熊把你的土豆抓走了！
 A little potato that runs around, and follows you into the games	到处跑、还会跟你进游戏的小土豆
 A raccoon took your potato! Santa's on it	浣熊把你的土豆抓走了！圣诞老人去找了
+Couldn't send the heart. Try again	爱心没发出去，请再试一次

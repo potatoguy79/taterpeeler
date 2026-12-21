@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 63 | Dec 20, 2026
+- Messages: double-tap a message to heart it. A heart pops onto its corner, and the other player sees it too. Double-tap again to take it back.
+- Any new message now shows as a small card in the top corner, even in the middle of a game. Tap it to open the conversation. It goes away by itself after a few seconds.
+- Messages sent with the bell still get the bigger card at the top.
+
 == 62 | Dec 20, 2026
 - TaterPeeler is version 4.5 now.
 - A small refresh for the buttons: a soft edge underneath, and they press down a little when you tap them.

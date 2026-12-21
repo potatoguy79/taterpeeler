@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	Uma bata
 A raccoon took your potato!	Um guaxinim levou sua batata!
 A little potato that runs around, and follows you into the games	Uma batatinha que corre por aí e te segue nos jogos
 A raccoon took your potato! Santa's on it	Um guaxinim levou sua batata! O Papai Noel vai buscar
+Couldn't send the heart. Try again	Não foi possível enviar o coração. Tente de novo

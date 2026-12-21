@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	メニ�
 A raccoon took your potato!	アライグマがじゃがいもを連れていった！
 A little potato that runs around, and follows you into the games	走り回って、ゲームにもついてくる小さなじゃがいも
 A raccoon took your potato! Santa's on it	アライグマがじゃがいもを連れていった！サンタが取り返しに行くよ
+Couldn't send the heart. Try again	ハートを送れませんでした。もう一度どうぞ

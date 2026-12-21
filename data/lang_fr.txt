@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	Une peti
 A raccoon took your potato!	Un raton laveur a pris ta patate !
 A little potato that runs around, and follows you into the games	Une petite patate qui court partout et te suit dans les jeux
 A raccoon took your potato! Santa's on it	Un raton laveur a pris ta patate ! Le père Noël s’en occupe
+Couldn't send the heart. Try again	Le cœur n’est pas parti. Réessaie

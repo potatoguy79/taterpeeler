@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	Menüler
 A raccoon took your potato!	Bir rakun patatesini kaptı!
 A little potato that runs around, and follows you into the games	Koşturan ve seni oyunlara kadar takip eden küçük bir patates
 A raccoon took your potato! Santa's on it	Bir rakun patatesini kaptı! Noel Baba peşinde
+Couldn't send the heart. Try again	Kalp gönderilemedi. Tekrar dene

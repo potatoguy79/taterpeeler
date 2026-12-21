@@ -2306,3 +2306,4 @@ A little potato that runs around the menus. Turn it on to bring it back	Eine kle
 A raccoon took your potato!	Ein Waschbär hat deine Kartoffel geklaut!
 A little potato that runs around, and follows you into the games	Eine kleine Kartoffel, die herumflitzt und dir in die Spiele folgt
 A raccoon took your potato! Santa's on it	Ein Waschbär hat deine Kartoffel geklaut! Der Weihnachtsmann kümmert sich
+Couldn't send the heart. Try again	Das Herz ging nicht raus. Versuch es noch einmal
