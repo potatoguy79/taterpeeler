@@ -673,18 +673,25 @@
       const st = document.createElement('style'); st.id = 'tp-chat-style';
       st.textContent = `
         #tp-chat { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; justify-content: center;
-          padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); pointer-events: none;
+          padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); pointer-events: none; --ink: #1f1c19; --soft: #8a8178; --field: #fff; --line: rgba(60,50,40,.16); --page: 255,255,255;
+          background: linear-gradient(rgba(var(--page),0), rgba(var(--page),.94) 38%, rgb(var(--page)));
           font-family: Archivo, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
-        #tp-chat .bar { pointer-events: auto; width: 100%; max-width: 640px; display: flex; gap: 8px; align-items: flex-end; }
-        #tp-chat textarea { flex: 1; resize: none; box-sizing: border-box; min-height: 40px; max-height: 120px; border-radius: 20px;
-          border: 1px solid rgba(60,50,40,.22); padding: 9px 15px; font: 16px/20px inherit; font-family: inherit; outline: none;
-          background: rgba(255,255,255,.96); color: #1f1c19; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
-        #tp-chat textarea:focus { border-color: rgba(10,132,255,.6); }
-        #tp-chat button { flex: none; width: 40px; height: 40px; border-radius: 20px; border: 0; background: #0a84ff; color: #fff;
-          font-size: 20px; line-height: 40px; cursor: pointer; box-shadow: 0 2px 10px rgba(10,132,255,.3); transition: opacity .12s, transform .12s; }
-        #tp-chat button:disabled { opacity: .35; cursor: default; box-shadow: none; }
-        #tp-chat button:active { transform: scale(.94); }
-        #tp-chat.dark textarea { background: rgba(44,44,46,.96); color: #f2f2f2; border-color: rgba(255,255,255,.14); }`;
+        #tp-chat.dark { --ink: #f2f0ed; --soft: #a39c94; --field: #2a2725; --line: rgba(255,255,255,.13); --page: 27,25,22; }
+        #tp-chat .bar { pointer-events: auto; position: relative; width: 100%; max-width: 640px; display: flex; align-items: flex-end; box-sizing: border-box; padding: 6px;
+          background: var(--field); border: 1px solid var(--line); border-radius: 28px; box-shadow: 0 1px 0 var(--line), 0 4px 16px rgba(0,0,0,.06); cursor: text; transition: border-color .15s; }
+        #tp-chat .bar:focus-within { border-color: rgba(10,132,255,.65); }
+        #tp-chat textarea { flex: 1; min-width: 0; resize: none; box-sizing: border-box; margin: 0; height: 44px; min-height: 44px; max-height: 146px; overflow-y: hidden; border: 0; border-radius: 0;
+          padding: 10px 8px 10px 16px; font-family: inherit; font-size: 17px; line-height: 24px; outline: none; background: transparent; color: var(--ink); -webkit-appearance: none; appearance: none; }
+        #tp-chat textarea::placeholder { color: var(--soft); opacity: 1; }
+        #tp-chat .left { flex: none; align-self: center; padding: 0 8px; font-size: 13px; color: var(--soft); font-variant-numeric: tabular-nums; }
+        #tp-chat .left:empty { display: none; }
+        #tp-chat .left.low { color: #d3352f; }
+        #tp-chat button { flex: none; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border-radius: 22px; border: 0; background: #0a84ff; color: #fff;
+          cursor: pointer; transition: background .15s, color .15s, transform .1s; }
+        #tp-chat button svg { display: block; width: 22px; height: 22px; }
+        #tp-chat button:disabled { background: transparent; color: var(--soft); cursor: default; }
+        #tp-chat button:not(:disabled):active { transform: scale(.93); }
+        #tp-chat button:focus-visible { outline: 2px solid #0a84ff; outline-offset: 2px; }`;
       document.head.appendChild(st);
     }
     const wrap = document.createElement('div'); wrap.id = 'tp-chat';
@@ -692,10 +699,25 @@
     const bar = document.createElement('div'); bar.className = 'bar';
     const field = document.createElement('textarea'); field.rows = 1; field.placeholder = title || 'Message'; if (maxlen > 0) field.maxLength = maxlen;
     field.setAttribute('enterkeyhint', 'send'); field.spellcheck = true;
-    const send = document.createElement('button'); send.type = 'button'; send.setAttribute('aria-label', 'Send'); send.textContent = '\u2191';
-    bar.append(field, send); wrap.appendChild(bar); document.body.appendChild(wrap);
+    const send = document.createElement('button'); send.type = 'button'; send.setAttribute('aria-label', 'Send');
+    send.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11.2l6-6 6 6"/></svg>';
+    const left = document.createElement('div'); left.className = 'left';   /* (near the limit: how many letters are left) */
+    bar.addEventListener('pointerdown', e => { if (e.target === bar || e.target === left) { e.preventDefault(); field.focus(); } });
+    bar.append(field, left, send); wrap.appendChild(bar); document.body.appendChild(wrap);
+    let tall = 0;
+    const place = () => {   /* (in line with the conversation above it; the game keeps its last message clear of it) */
+      if (closed || !ex || !ex.tp_dm_col) return;
+      const x = ex.tp_dm_col(0), w = ex.tp_dm_col(1), over = window.innerWidth < 700 ? 6 : 0;
+      if (w > 100) { bar.style.maxWidth = 'none'; bar.style.position = 'absolute'; bar.style.left = (x - over) + 'px'; bar.style.width = (w + 2 * over) + 'px'; bar.style.bottom = getComputedStyle(wrap).paddingBottom; }
+      const h = Math.round(bar.getBoundingClientRect().height + parseFloat(getComputedStyle(wrap).paddingBottom) + 12);
+      wrap.style.height = h + 'px'; wrap.style.boxSizing = 'border-box';
+      if (h !== tall) { tall = h; ex.tp_dm_bar_h(h); }
+    };
+    const onSize = () => { place(); setTimeout(place, 120); setTimeout(place, 500); };
+    window.addEventListener('resize', onSize);
     let closed = false, lastTyped = 0;
-    const grow = () => { field.style.height = 'auto'; field.style.height = Math.min(120, field.scrollHeight) + 'px'; send.disabled = !field.value.trim(); };
+    const grow = () => { field.style.height = '44px'; const h = Math.min(146, Math.max(44, field.scrollHeight)); field.style.height = h + 'px'; field.style.overflowY = field.scrollHeight > 146 ? 'auto' : 'hidden';
+      send.disabled = !field.value.trim(); const n = maxlen > 0 ? maxlen - field.value.length : 999; left.textContent = n <= 80 ? n : ''; left.classList.toggle('low', n <= 20); place(); };
     const go = () => {
       const t = field.value.trim(); if (!t || !ex) return;
       const b = te.encode(t), p = ex.tp_net_buf(b.length + 1); views(); if (p) u8.set(b, p);
@@ -706,8 +728,8 @@
     field.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go(); } });
     send.addEventListener('click', go);
     grow();
-    const me = { cancel: () => { if (closed) return; closed = true; if (textBox === me) textBox = null; wrap.remove(); } };
-    textBox = me;
+    const me = { cancel: () => { if (closed) return; closed = true; window.removeEventListener('resize', onSize); if (textBox === me) textBox = null; wrap.remove(); } };
+    textBox = me; onSize();
   }
   function openTextBox(req, kind, title, initial, maxlen) {
     if (textBox) textBox.cancel();
