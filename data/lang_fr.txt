@@ -2338,3 +2338,31 @@ Put away	Rangé
 Put it out	Le sortir
 Put it away	Le ranger
 The credits	Le générique
+Wizard hat	Chapeau de magicien
+Baseball cap	Casquette
+Headphones	Casque audio
+Bow	Nœud
+Flower	Fleur
+Sprout	Pousse
+Glasses	Lunettes
+Sunglasses	Lunettes de soleil
+Moustache	Moustache
+Eye patch	Cache-œil
+Scarf	Écharpe
+Bow tie	Nœud papillon
+Bandana	Bandana
+Russet	Rousse
+Sprouting	Germée
+Your potato pet	Ta patate de compagnie
+Rename	Renommer
+Name it	Lui donner un nom
+Name your potato pet	Donne un nom à ta patate de compagnie
+Colours	Couleurs
+Extras	Extras
+On the screen	À l'écran
+It runs around, and follows you into the games	Elle se balade et te suit dans les jeux
+In online games, others see its hat, colour and extra. Its name is just for you.	En ligne, les autres voient son chapeau, sa couleur et son extra. Son nom reste entre vous.
+Its name, hats and colours, and whether it runs around	Son nom, ses chapeaux, ses couleurs, et si elle se balade
+Hats, colours and extras for your potato pet. They're free.	Chapeaux, couleurs et extras pour ta patate de compagnie. C'est gratuit.
+Dress it up	L'habiller
+Here's {0}!	Voilà {0} !

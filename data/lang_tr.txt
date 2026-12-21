@@ -2338,3 +2338,31 @@ Put away	Kaldırıldı
 Put it out	Çıkar
 Put it away	Kaldır
 The credits	Emeği geçenler
+Wizard hat	Büyücü şapkası
+Baseball cap	Beyzbol şapkası
+Headphones	Kulaklık
+Bow	Fiyonk
+Flower	Çiçek
+Sprout	Filiz
+Glasses	Gözlük
+Sunglasses	Güneş gözlüğü
+Moustache	Bıyık
+Eye patch	Göz bandı
+Scarf	Atkı
+Bow tie	Papyon
+Bandana	Bandana
+Russet	Kızıl kahve
+Sprouting	Filizlenmiş
+Your potato pet	Patates dostun
+Rename	Adını değiştir
+Name it	Ad ver
+Name your potato pet	Patates dostuna ad ver
+Colours	Renkler
+Extras	Ekstralar
+On the screen	Ekranda
+It runs around, and follows you into the games	Ortalıkta koşar, oyunlara da gelir
+In online games, others see its hat, colour and extra. Its name is just for you.	Çevrimiçi oyunlarda başkaları şapkasını, rengini ve ekstrasını görür. Adını yalnızca sen görürsün.
+Its name, hats and colours, and whether it runs around	Adı, şapkaları, renkleri ve ortalıkta koşup koşmadığı
+Hats, colours and extras for your potato pet. They're free.	Patates dostun için şapkalar, renkler ve ekstralar. Ücretsiz.
+Dress it up	Giydir
+Here's {0}!	İşte {0}!

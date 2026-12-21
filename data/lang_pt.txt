@@ -2338,3 +2338,31 @@ Put away	Guardado
 Put it out	Colocar
 Put it away	Guardar
 The credits	Os créditos
+Wizard hat	Chapéu de mago
+Baseball cap	Boné
+Headphones	Fones
+Bow	Laço
+Flower	Flor
+Sprout	Broto
+Glasses	Óculos
+Sunglasses	Óculos de sol
+Moustache	Bigode
+Eye patch	Tapa-olho
+Scarf	Cachecol
+Bow tie	Gravata-borboleta
+Bandana	Bandana
+Russet	Avermelhada
+Sprouting	Brotando
+Your potato pet	Sua batata de estimação
+Rename	Renomear
+Name it	Dar um nome
+Name your potato pet	Dê um nome à sua batata
+Colours	Cores
+Extras	Extras
+On the screen	Na tela
+It runs around, and follows you into the games	Ela corre por aí e te segue nos jogos
+In online games, others see its hat, colour and extra. Its name is just for you.	Nos jogos online, os outros veem o chapéu, a cor e o extra. O nome é só para você.
+Its name, hats and colours, and whether it runs around	Nome, chapéus, cores e se ela corre por aí
+Hats, colours and extras for your potato pet. They're free.	Chapéus, cores e extras para a sua batata. São grátis.
+Dress it up	Vestir
+Here's {0}!	Olha {0} aqui!

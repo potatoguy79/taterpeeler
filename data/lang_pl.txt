@@ -2367,3 +2367,31 @@ Put away	Schowane
 Put it out	Wystaw
 Put it away	Schowaj
 The credits	Napisy końcowe
+Wizard hat	Kapelusz czarodzieja
+Baseball cap	Czapka z daszkiem
+Headphones	Słuchawki
+Bow	Kokarda
+Flower	Kwiatek
+Sprout	Kiełek
+Glasses	Okulary
+Sunglasses	Okulary słoneczne
+Moustache	Wąsy
+Eye patch	Opaska na oko
+Scarf	Szalik
+Bow tie	Muszka
+Bandana	Bandana
+Russet	Rdzawy
+Sprouting	Kiełkujący
+Your potato pet	Twój ziemniaczek
+Rename	Zmień imię
+Name it	Nazwij
+Name your potato pet	Nazwij swojego ziemniaczka
+Colours	Kolory
+Extras	Dodatki
+On the screen	Na ekranie
+It runs around, and follows you into the games	Biega i idzie za tobą do gier
+In online games, others see its hat, colour and extra. Its name is just for you.	W grach online inni widzą kapelusz, kolor i dodatek. Imię widzisz tylko ty.
+Its name, hats and colours, and whether it runs around	Imię, kapelusze, kolory i czy biega po ekranie
+Hats, colours and extras for your potato pet. They're free.	Kapelusze, kolory i dodatki dla ziemniaczka. Za darmo.
+Dress it up	Ubierz go
+Here's {0}!	Oto {0}!

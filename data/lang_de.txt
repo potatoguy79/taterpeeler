@@ -2338,3 +2338,31 @@ Put away	Weggeräumt
 Put it out	Aufstellen
 Put it away	Wegräumen
 The credits	Der Abspann
+Wizard hat	Zauberhut
+Baseball cap	Baseballcap
+Headphones	Kopfhörer
+Bow	Schleife
+Flower	Blume
+Sprout	Keimling
+Glasses	Brille
+Sunglasses	Sonnenbrille
+Moustache	Schnurrbart
+Eye patch	Augenklappe
+Scarf	Schal
+Bow tie	Fliege
+Bandana	Bandana
+Russet	Rotbraun
+Sprouting	Keimend
+Your potato pet	Dein Kartoffel-Haustier
+Rename	Umbenennen
+Name it	Benennen
+Name your potato pet	Gib deinem Kartoffel-Haustier einen Namen
+Colours	Farben
+Extras	Extras
+On the screen	Auf dem Bildschirm
+It runs around, and follows you into the games	Es läuft herum und kommt mit in die Spiele
+In online games, others see its hat, colour and extra. Its name is just for you.	In Online-Spielen sehen andere Hut, Farbe und Extra. Den Namen siehst nur du.
+Its name, hats and colours, and whether it runs around	Name, Hüte und Farben, und ob es herumläuft
+Hats, colours and extras for your potato pet. They're free.	Hüte, Farben und Extras für dein Kartoffel-Haustier. Sie sind kostenlos.
+Dress it up	Einkleiden
+Here's {0}!	Hier ist {0}!

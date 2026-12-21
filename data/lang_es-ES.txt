@@ -2338,3 +2338,31 @@ Put away	Guardado
 Put it out	Ponerla
 Put it away	Guardarla
 The credits	Los créditos
+Wizard hat	Sombrero de mago
+Baseball cap	Gorra
+Headphones	Auriculares
+Bow	Lazo
+Flower	Flor
+Sprout	Brote
+Glasses	Gafas
+Sunglasses	Gafas de sol
+Moustache	Bigote
+Eye patch	Parche
+Scarf	Bufanda
+Bow tie	Pajarita
+Bandana	Pañuelo
+Russet	Rojiza
+Sprouting	Con brotes
+Your potato pet	Tu mascota patata
+Rename	Cambiar nombre
+Name it	Ponle nombre
+Name your potato pet	Ponle nombre a tu mascota patata
+Colours	Colores
+Extras	Extras
+On the screen	En la pantalla
+It runs around, and follows you into the games	Corretea y te sigue en los juegos
+In online games, others see its hat, colour and extra. Its name is just for you.	En los juegos en línea, los demás ven su sombrero, color y extra. Su nombre es solo para ti.
+Its name, hats and colours, and whether it runs around	Su nombre, sombreros y colores, y si corretea
+Hats, colours and extras for your potato pet. They're free.	Sombreros, colores y extras para tu mascota. Son gratis.
+Dress it up	Vestirla
+Here's {0}!	¡Aquí está {0}!

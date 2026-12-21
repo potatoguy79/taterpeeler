@@ -2338,3 +2338,31 @@ Put away	치워 둠
 Put it out	꺼내 놓기
 Put it away	치우기
 The credits	크레딧
+Wizard hat	마법사 모자
+Baseball cap	야구 모자
+Headphones	헤드폰
+Bow	리본
+Flower	꽃
+Sprout	새싹
+Glasses	안경
+Sunglasses	선글라스
+Moustache	콧수염
+Eye patch	안대
+Scarf	목도리
+Bow tie	나비넥타이
+Bandana	반다나
+Russet	적갈색
+Sprouting	싹 튼 색
+Your potato pet	내 감자 펫
+Rename	이름 바꾸기
+Name it	이름 짓기
+Name your potato pet	감자 펫의 이름을 지어 주세요
+Colours	색
+Extras	소품
+On the screen	화면에 표시
+It runs around, and follows you into the games	돌아다니며 게임에도 따라가요
+In online games, others see its hat, colour and extra. Its name is just for you.	온라인 게임에서는 모자, 색, 소품이 다른 사람에게 보여요. 이름은 나만 볼 수 있어요.
+Its name, hats and colours, and whether it runs around	이름, 모자, 색, 돌아다닐지 여부
+Hats, colours and extras for your potato pet. They're free.	감자 펫의 모자, 색, 소품. 무료예요.
+Dress it up	꾸미기
+Here's {0}!	{0} 왔어요!

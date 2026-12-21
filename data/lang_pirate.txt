@@ -2338,3 +2338,31 @@ Put away	Stowed
 Put it out	Haul it out
 Put it away	Stow it
 The credits	The crew list
+Wizard hat	Sorcerer's hat
+Baseball cap	Deckhand's cap
+Headphones	Ear shells
+Bow	Ribbon
+Flower	Flower
+Sprout	Sprout
+Glasses	Spectacles
+Sunglasses	Dark spectacles
+Moustache	Whiskers
+Eye patch	Proper eye patch
+Scarf	Scarf
+Bow tie	Bow tie
+Bandana	Bandana
+Russet	Russet
+Sprouting	Sproutin'
+Your potato pet	Yer spud mate
+Rename	Rename
+Name it	Name it
+Name your potato pet	Name yer spud mate
+Colours	Colours
+Extras	Trinkets
+On the screen	On deck
+It runs around, and follows you into the games	It scurries about, and follows ye into the games
+In online games, others see its hat, colour and extra. Its name is just for you.	In online games, others see its hat, colour and trinket. Its name be just fer ye.
+Its name, hats and colours, and whether it runs around	Its name, hats and colours, and whether it scurries about
+Hats, colours and extras for your potato pet. They're free.	Hats, colours and trinkets fer yer spud mate. Free, they be.
+Dress it up	Rig it out
+Here's {0}!	Here be {0}!

@@ -2338,3 +2338,31 @@ Put away	已收起
 Put it out	摆出来
 Put it away	收起来
 The credits	片尾曲
+Wizard hat	巫师帽
+Baseball cap	棒球帽
+Headphones	耳机
+Bow	蝴蝶结
+Flower	花
+Sprout	嫩芽
+Glasses	眼镜
+Sunglasses	墨镜
+Moustache	小胡子
+Eye patch	眼罩
+Scarf	围巾
+Bow tie	领结
+Bandana	头巾
+Russet	赤褐色
+Sprouting	发芽绿
+Your potato pet	你的土豆宠物
+Rename	改名
+Name it	起名字
+Name your potato pet	给土豆宠物起个名字
+Colours	颜色
+Extras	配饰
+On the screen	显示在屏幕上
+It runs around, and follows you into the games	它会到处跑，还会跟你进游戏
+In online games, others see its hat, colour and extra. Its name is just for you.	联机时别人能看到它的帽子、颜色和配饰。名字只有你能看到。
+Its name, hats and colours, and whether it runs around	名字、帽子、颜色，以及要不要到处跑
+Hats, colours and extras for your potato pet. They're free.	土豆宠物的帽子、颜色和配饰，全部免费。
+Dress it up	打扮一下
+Here's {0}!	{0}回来啦！

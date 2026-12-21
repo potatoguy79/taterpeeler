@@ -2367,3 +2367,31 @@ Put away	Убрано
 Put it out	Выставить
 Put it away	Убрать
 The credits	Титры
+Wizard hat	Колпак волшебника
+Baseball cap	Бейсболка
+Headphones	Наушники
+Bow	Бант
+Flower	Цветок
+Sprout	Росток
+Glasses	Очки
+Sunglasses	Тёмные очки
+Moustache	Усы
+Eye patch	Повязка на глаз
+Scarf	Шарф
+Bow tie	Бабочка
+Bandana	Бандана
+Russet	Рыжая
+Sprouting	Проросшая
+Your potato pet	Твоя картошка-питомец
+Rename	Переименовать
+Name it	Назвать
+Name your potato pet	Назови свою картошку
+Colours	Цвета
+Extras	Дополнения
+On the screen	На экране
+It runs around, and follows you into the games	Бегает вокруг и ходит за тобой в игры
+In online games, others see its hat, colour and extra. Its name is just for you.	В сетевых играх другие видят шляпу, цвет и дополнение. Имя видишь только ты.
+Its name, hats and colours, and whether it runs around	Имя, шляпы, цвета и бегает ли она
+Hats, colours and extras for your potato pet. They're free.	Шляпы, цвета и дополнения для питомца. Бесплатно.
+Dress it up	Нарядить
+Here's {0}!	А вот и {0}!

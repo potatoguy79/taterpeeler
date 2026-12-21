@@ -2338,3 +2338,31 @@ Put away	しまい中
 Put it out	飾る
 Put it away	しまう
 The credits	クレジット
+Wizard hat	魔法使いの帽子
+Baseball cap	キャップ
+Headphones	ヘッドホン
+Bow	リボン
+Flower	花
+Sprout	芽
+Glasses	メガネ
+Sunglasses	サングラス
+Moustache	口ひげ
+Eye patch	眼帯
+Scarf	マフラー
+Bow tie	蝶ネクタイ
+Bandana	バンダナ
+Russet	赤茶色
+Sprouting	芽吹き
+Your potato pet	あなたのポテトペット
+Rename	名前を変える
+Name it	名前をつける
+Name your potato pet	ポテトペットに名前をつけよう
+Colours	色
+Extras	おまけ
+On the screen	画面に出す
+It runs around, and follows you into the games	走り回って、ゲームにもついてきます
+In online games, others see its hat, colour and extra. Its name is just for you.	オンラインでは、帽子と色とおまけがほかの人にも見えます。名前が見えるのはあなただけです。
+Its name, hats and colours, and whether it runs around	名前、帽子、色、画面に出すかどうか
+Hats, colours and extras for your potato pet. They're free.	ポテトペットの帽子、色、おまけ。無料です。
+Dress it up	着せ替える
+Here's {0}!	{0}だよ！

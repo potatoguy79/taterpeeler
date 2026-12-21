@@ -1,6 +1,12 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 67 | Dec 21, 2026
+- Dress up your potato pet: 12 hats, 10 colours and 7 extras like glasses, a scarf and an eye patch. All free. It's in Settings > Potato pet, and in the shop's Hats tab.
+- Give your potato pet a name. Point at it to see it, and Santa says it when he brings your pet back.
+- In online games, other players see what your pet is wearing.
+- Your pet's look and name are saved with your progress and carry over to your linked devices.
+
 == 66 | Dec 21, 2026
 - Messages: a new message bar. It's bigger, lines up with the conversation, grows as you type (up to five lines), and shows how many letters are left near the limit.
 - Messages: the other player's picture, name and status are in the header now, so there's more room for the messages. Tap them for their portfolio.
