@@ -2376,3 +2376,8 @@ Tap the camera while you peel to take a picture of your potato.	Tippe beim Schä
 A small refresh	Eine kleine Auffrischung
 Buttons, cards, switches and the leaderboard have been tidied up.	Knöpfe, Karten, Schalter und die Bestenliste wurden aufgeräumt.
 Tap the build number at the bottom of Settings to read about every change, big or small.	Tippe unten in den Einstellungen auf die Build-Nummer, um jede Änderung zu lesen, ob groß oder klein.
+Photo mode	Fotomodus
+Level {0}	Level {0}
+Level {0}!	Level {0}!
+{0} potato to level {1}	Noch {0} Kartoffel bis Level {1}
+{0} potatoes to level {1}	Noch {0} Kartoffeln bis Level {1}

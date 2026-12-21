@@ -2405,3 +2405,8 @@ Tap the camera while you peel to take a picture of your potato.	Нажми на 
 A small refresh	Лёгкое обновление
 Buttons, cards, switches and the leaderboard have been tidied up.	Кнопки, карточки, переключатели и таблица лидеров стали аккуратнее.
 Tap the build number at the bottom of Settings to read about every change, big or small.	Нажми на номер сборки внизу Настроек, чтобы прочитать обо всех изменениях.
+Photo mode	Фоторежим
+Level {0}	Уровень {0}
+Level {0}!	Уровень {0}!
+{0} potato to level {1}	До уровня {1}: ещё {0}
+{0} potatoes to level {1}	До уровня {1}: ещё {0}

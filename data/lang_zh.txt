@@ -2376,3 +2376,8 @@ Tap the camera while you peel to take a picture of your potato.	削皮时点相�
 A small refresh	小小的翻新
 Buttons, cards, switches and the leaderboard have been tidied up.	按钮、卡片、开关和排行榜都整理了一番。
 Tap the build number at the bottom of Settings to read about every change, big or small.	点设置最下方的版本号，可以查看大大小小的每一处改动。
+Photo mode	拍照模式
+Level {0}	{0}级
+Level {0}!	升到{0}级！
+{0} potato to level {1}	再削{0}个到{1}级
+{0} potatoes to level {1}	再削{0}个到{1}级

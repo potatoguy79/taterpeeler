@@ -2405,3 +2405,8 @@ Tap the camera while you peel to take a picture of your potato.	Dotknij aparatu 
 A small refresh	Małe odświeżenie
 Buttons, cards, switches and the leaderboard have been tidied up.	Przyciski, karty, przełączniki i ranking są teraz schludniejsze.
 Tap the build number at the bottom of Settings to read about every change, big or small.	Dotknij numeru kompilacji na dole Ustawień, aby przeczytać o każdej zmianie.
+Photo mode	Tryb foto
+Level {0}	Poziom {0}
+Level {0}!	Poziom {0}!
+{0} potato to level {1}	{0} ziemniak do poziomu {1}
+{0} potatoes to level {1}	Do poziomu {1}: jeszcze {0}

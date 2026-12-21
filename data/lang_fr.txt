@@ -2376,3 +2376,8 @@ Tap the camera while you peel to take a picture of your potato.	Touche l'apparei
 A small refresh	Un petit coup de frais
 Buttons, cards, switches and the leaderboard have been tidied up.	Les boutons, les cartes, les interrupteurs et le classement ont été soignés.
 Tap the build number at the bottom of Settings to read about every change, big or small.	Touche le numéro de build en bas des Réglages pour lire chaque changement, grand ou petit.
+Photo mode	Mode photo
+Level {0}	Niveau {0}
+Level {0}!	Niveau {0} !
+{0} potato to level {1}	{0} patate avant le niveau {1}
+{0} potatoes to level {1}	{0} patates avant le niveau {1}

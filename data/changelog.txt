@@ -1,6 +1,12 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 69 | Dec 21, 2026
+- Levels: every player has one now, from 1 to 99, from the potatoes they've peeled. It's on a little fruit sticker that changes colour every ten levels.
+- Yours is on the menu, and at the top of the Collection with how many potatoes to the next one.
+- See everyone's level on the potatoes leaderboard, on portfolios, and when you pick someone to message.
+- Fixed: other players' potato pets didn't show in online games (TaterMaster, races and rooms), and yours didn't show for them.
+
 == 68 | Dec 21, 2026
 - The small button refresh is everywhere now: cards all share one look, switches and sliders have a proper knob with an edge under it, and popups have a clean outline.
 - Tabs slide over to the one you pick.

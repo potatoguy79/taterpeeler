@@ -2376,3 +2376,8 @@ Tap the camera while you peel to take a picture of your potato.	껍질을 벗기
 A small refresh	작은 새 단장
 Buttons, cards, switches and the leaderboard have been tidied up.	버튼, 카드, 스위치, 순위표를 다듬었어요.
 Tap the build number at the bottom of Settings to read about every change, big or small.	설정 맨 아래의 빌드 번호를 탭하면 크고 작은 모든 변경 사항을 볼 수 있어요.
+Photo mode	사진 모드
+Level {0}	레벨 {0}
+Level {0}!	레벨 {0} 달성!
+{0} potato to level {1}	레벨 {1}까지 감자 {0}개
+{0} potatoes to level {1}	레벨 {1}까지 감자 {0}개
