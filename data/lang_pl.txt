@@ -2336,3 +2336,6 @@ A raccoon took your potato!	Szop zabrał twojego ziemniaka!
 A little potato that runs around, and follows you into the games	Mały ziemniak, który biega i idzie z tobą do gier
 A raccoon took your potato! Santa's on it	Szop zabrał twojego ziemniaka! Mikołaj już leci
 Couldn't send the heart. Try again	Nie udało się wysłać serca. Spróbuj ponownie
+Online a moment ago	Online przed chwilą
+Last online a while ago	Ostatnio online dawno temu
+Last online {0} ago	Ostatnio online {0} temu

@@ -2307,3 +2307,6 @@ A raccoon took your potato!	¡Un mapache se ha llevado tu patata!
 A little potato that runs around, and follows you into the games	Una patatita que corretea y te sigue a los juegos
 A raccoon took your potato! Santa's on it	¡Un mapache se ha llevado tu patata! Papá Noel va a por ella
 Couldn't send the heart. Try again	No se ha podido enviar el corazón. Inténtalo de nuevo
+Online a moment ago	En línea hace un momento
+Last online a while ago	En línea por última vez hace tiempo
+Last online {0} ago	En línea hace {0}

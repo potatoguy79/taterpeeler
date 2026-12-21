@@ -2307,3 +2307,6 @@ A raccoon took your potato!	Bir rakun patatesini kaptı!
 A little potato that runs around, and follows you into the games	Koşturan ve seni oyunlara kadar takip eden küçük bir patates
 A raccoon took your potato! Santa's on it	Bir rakun patatesini kaptı! Noel Baba peşinde
 Couldn't send the heart. Try again	Kalp gönderilemedi. Tekrar dene
+Online a moment ago	Az önce çevrimiçiydi
+Last online a while ago	Son çevrimiçi: bir süre önce
+Last online {0} ago	Son çevrimiçi: {0} önce

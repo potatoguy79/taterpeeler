@@ -2307,3 +2307,6 @@ A raccoon took your potato!	너구리가 감자를 데려갔어요!
 A little potato that runs around, and follows you into the games	뛰어다니고 게임에도 따라오는 작은 감자
 A raccoon took your potato! Santa's on it	너구리가 감자를 데려갔어요! 산타가 찾으러 가요
 Couldn't send the heart. Try again	하트를 보내지 못했어요. 다시 해 보세요
+Online a moment ago	방금 전 온라인
+Last online a while ago	마지막 접속: 꽤 전
+Last online {0} ago	마지막 접속: {0} 전

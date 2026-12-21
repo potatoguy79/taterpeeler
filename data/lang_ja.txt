@@ -2307,3 +2307,6 @@ A raccoon took your potato!	アライグマがじゃがいもを連れていっ�
 A little potato that runs around, and follows you into the games	走り回って、ゲームにもついてくる小さなじゃがいも
 A raccoon took your potato! Santa's on it	アライグマがじゃがいもを連れていった！サンタが取り返しに行くよ
 Couldn't send the heart. Try again	ハートを送れませんでした。もう一度どうぞ
+Online a moment ago	さっきまでオンライン
+Last online a while ago	しばらくオンラインではありません
+Last online {0} ago	最終オンライン：{0}前

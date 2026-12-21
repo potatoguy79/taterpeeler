@@ -2336,3 +2336,6 @@ A raccoon took your potato!	Енот утащил твою картошку!
 A little potato that runs around, and follows you into the games	Маленькая картошка бегает вокруг и ходит с тобой в игры
 A raccoon took your potato! Santa's on it	Енот утащил твою картошку! Санта уже в пути
 Couldn't send the heart. Try again	Не удалось отправить сердечко. Попробуй ещё раз
+Online a moment ago	Был в сети только что
+Last online a while ago	Был в сети давно
+Last online {0} ago	Был в сети {0} назад

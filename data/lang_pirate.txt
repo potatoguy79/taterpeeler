@@ -2307,3 +2307,6 @@ A raccoon took your potato!	A raccoon swiped yer spud!
 A little potato that runs around, and follows you into the games	A wee spud that runs about an’ follows ye into the games
 A raccoon took your potato! Santa's on it	A raccoon swiped yer spud! Santa be on it
 Couldn't send the heart. Try again	Couldn’t send the heart. Try again
+Online a moment ago	Aboard a moment ago
+Last online a while ago	Last aboard a while back
+Last online {0} ago	Last aboard {0} ago
