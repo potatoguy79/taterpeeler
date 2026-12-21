@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	爱心没发出去，请再试一次
 Online a moment ago	刚刚在线
 Last online a while ago	很久没上线了
 Last online {0} ago	{0}前在线
+Counter decorations	台面装饰
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	摆在土豆后面的台面上。最多同时四个，手机竖屏时两个。
+Pot of basil	罗勒盆栽
+A leafy little plant in a clay pot.	陶盆里的一株小绿植。
+Bowl of lemons	一碗柠檬
+Bright yellow lemons in a blue bowl.	蓝碗里的黄柠檬。
+Cookie jar	饼干罐
+Cream stripes, a wooden knob. Cookies not included.	奶油色条纹，木头盖钮。不含饼干。
+Counter lamp	台灯
+A small brass lamp with a warm glow.	一盏发着暖光的小铜灯。
+Potato snow globe	土豆雪景球
+A tiny potato in a tiny snowfall.	小小的雪里有颗小小的土豆。
+Wind-up robot	发条机器人
+A tin robot with a key that never stops turning.	铁皮机器人，发条一直转个不停。
+Jukebox	点唱机
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	选择菜单和削皮时的音乐。它会亮着灯摆在台面上。
+Fry station extras	炸薯条台小物
+They stand behind the cutting board while you make fries.	做薯条时摆在砧板后面。
+Sauce bottles	酱料瓶
+Ketchup and mustard, standing by.	番茄酱和芥末酱，随时待命。
+Counter bell	柜台铃
+It rings when a batch of fries is done.	一批薯条做好时会响。
+A glass jar that fills up as you make more fries.	薯条做得越多，罐子就越满。
+On show	展示中
+Put away	已收起
+Put it out	摆出来
+Put it away	收起来
+The credits	片尾曲

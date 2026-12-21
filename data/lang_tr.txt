@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	Kalp gönderilemedi. Tekrar dene
 Online a moment ago	Az önce çevrimiçiydi
 Last online a while ago	Son çevrimiçi: bir süre önce
 Last online {0} ago	Son çevrimiçi: {0} önce
+Counter decorations	Tezgah süsleri
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Patatesinin arkasında, tezgahın üstünde durur. Aynı anda en çok dört, dik tutulan telefonda iki.
+Pot of basil	Fesleğen saksısı
+A leafy little plant in a clay pot.	Toprak saksıda yapraklı küçük bir bitki.
+Bowl of lemons	Limon kasesi
+Bright yellow lemons in a blue bowl.	Mavi kasede sapsarı limonlar.
+Cookie jar	Kurabiye kavanozu
+Cream stripes, a wooden knob. Cookies not included.	Krem çizgiler, tahta bir topuz. Kurabiye dahil değil.
+Counter lamp	Tezgah lambası
+A small brass lamp with a warm glow.	Sıcak ışıklı küçük bir pirinç lamba.
+Potato snow globe	Patatesli kar küresi
+A tiny potato in a tiny snowfall.	Minicik karda minicik bir patates.
+Wind-up robot	Kurmalı robot
+A tin robot with a key that never stops turning.	Anahtarı hiç durmadan dönen teneke bir robot.
+Jukebox	Müzik kutusu
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Menüde ve soyarken çalan müziği seç. Işıklarıyla tezgahında durur.
+Fry station extras	Kızartma tezgahı ekleri
+They stand behind the cutting board while you make fries.	Patates kızartırken kesme tahtasının arkasında durur.
+Sauce bottles	Sos şişeleri
+Ketchup and mustard, standing by.	Ketçap ve hardal hazır bekliyor.
+Counter bell	Tezgah zili
+It rings when a batch of fries is done.	Bir parti patates hazır olunca çalar.
+A glass jar that fills up as you make more fries.	Sen patates kızarttıkça dolan cam bir kavanoz.
+On show	Sergide
+Put away	Kaldırıldı
+Put it out	Çıkar
+Put it away	Kaldır
+The credits	Emeği geçenler

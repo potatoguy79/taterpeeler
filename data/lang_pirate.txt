@@ -1916,7 +1916,7 @@ Hotter fryer	Hotter fryer
 Hotter oil: fries cook faster each level (and burn faster, so keep an eye on them)	Hotter oil: fries cook faster each level (an' burn faster, so keep an eye on 'em)
 Price board	Price board
 A proper menu board: every batch sells for more (10%, then 20%, then 35%)	A proper menu board: every batch sells fer more (10%, then 20%, then 35%)
-Tip jar	Tip jar
+Tip jar	Doubloon jar
 Sometimes a good batch earns a tip on top, more often and bigger each level	Sometimes a good batch earns a tip on top, more often an' bigger each level
 Fry timer	Fry timer
 A bell rings the moment the fries turn golden	A bell rings the moment the fries turn golden
@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	Couldn’t send the heart. Try again
 Online a moment ago	Aboard a moment ago
 Last online a while ago	Last aboard a while back
 Last online {0} ago	Last aboard {0} ago
+Counter decorations	Galley trinkets
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	They stand on the counter behind yer spud. Four at once, or two on a phone held upright.
+Pot of basil	Pot o' basil
+A leafy little plant in a clay pot.	A leafy wee plant in a clay pot.
+Bowl of lemons	Bowl o' lemons
+Bright yellow lemons in a blue bowl.	Yellow lemons in a blue bowl. Keeps the scurvy off.
+Cookie jar	Hardtack jar
+Cream stripes, a wooden knob. Cookies not included.	Cream stripes, a wooden knob. No biscuits inside, matey.
+Counter lamp	Galley lantern
+A small brass lamp with a warm glow.	A small brass lamp with a warm glow.
+Potato snow globe	Spud snow globe
+A tiny potato in a tiny snowfall.	A wee spud in a wee snowfall.
+Wind-up robot	Wind-up tin man
+A tin robot with a key that never stops turning.	A tin robot with a key that never stops turnin'.
+Jukebox	Shanty box
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Pick the shanties fer the menu and while ye peel. It stands on yer counter, lights and all.
+Fry station extras	Fry station extras
+They stand behind the cutting board while you make fries.	They stand behind the cuttin' board while ye make fries.
+Sauce bottles	Sauce bottles
+Ketchup and mustard, standing by.	Ketchup and mustard, awaitin' orders.
+Counter bell	Galley bell
+It rings when a batch of fries is done.	It rings when a batch o' fries be done.
+A glass jar that fills up as you make more fries.	A glass jar that fills as ye make more fries.
+On show	On deck
+Put away	Stowed
+Put it out	Haul it out
+Put it away	Stow it
+The credits	The crew list

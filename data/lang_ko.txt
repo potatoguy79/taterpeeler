@@ -1916,7 +1916,7 @@ Hotter fryer	더 뜨거운 튀김기
 Hotter oil: fries cook faster each level (and burn faster, so keep an eye on them)	기름이 더 뜨거워져 레벨마다 더 빨리 익어요(더 빨리 타기도 하니 잘 보세요)
 Price board	가격판
 A proper menu board: every batch sells for more (10%, then 20%, then 35%)	제대로 된 메뉴판: 매번 더 비싸게 팔려요(10%, 20%, 35%)
-Tip jar	팁 항아리
+Tip jar	팁 병
 Sometimes a good batch earns a tip on top, more often and bigger each level	잘 만든 감자튀김에 가끔 팁이 붙어요. 레벨마다 더 자주, 더 많이
 Fry timer	튀김 타이머
 A bell rings the moment the fries turn golden	감자튀김이 노릇해지는 순간 벨이 울려요
@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	하트를 보내지 못했어요. 다시 해 
 Online a moment ago	방금 전 온라인
 Last online a while ago	마지막 접속: 꽤 전
 Last online {0} ago	마지막 접속: {0} 전
+Counter decorations	조리대 장식
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	감자 뒤 조리대에 놓입니다. 한 번에 네 개까지, 세로로 든 휴대폰에서는 두 개까지.
+Pot of basil	바질 화분
+A leafy little plant in a clay pot.	토분에 담긴 작은 초록 식물.
+Bowl of lemons	레몬 그릇
+Bright yellow lemons in a blue bowl.	파란 그릇에 담긴 샛노란 레몬.
+Cookie jar	쿠키 단지
+Cream stripes, a wooden knob. Cookies not included.	크림색 줄무늬에 나무 손잡이. 쿠키는 별도입니다.
+Counter lamp	조리대 램프
+A small brass lamp with a warm glow.	따뜻하게 빛나는 작은 황동 램프.
+Potato snow globe	감자 스노볼
+A tiny potato in a tiny snowfall.	작은 눈 속의 작은 감자.
+Wind-up robot	태엽 로봇
+A tin robot with a key that never stops turning.	태엽이 멈추지 않는 양철 로봇.
+Jukebox	주크박스
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	메뉴와 껍질을 벗길 때의 음악을 고르세요. 불빛까지 그대로 조리대에 놓입니다.
+Fry station extras	튀김대 소품
+They stand behind the cutting board while you make fries.	감자튀김을 만드는 동안 도마 뒤에 놓입니다.
+Sauce bottles	소스 병
+Ketchup and mustard, standing by.	케첩과 머스터드, 대기 중.
+Counter bell	카운터 벨
+It rings when a batch of fries is done.	감자튀김이 다 되면 울립니다.
+A glass jar that fills up as you make more fries.	감자튀김을 만들수록 차오르는 유리병.
+On show	놓여 있음
+Put away	치워 둠
+Put it out	꺼내 놓기
+Put it away	치우기
+The credits	크레딧

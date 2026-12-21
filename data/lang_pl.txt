@@ -2339,3 +2339,31 @@ Couldn't send the heart. Try again	Nie udało się wysłać serca. Spróbuj pono
 Online a moment ago	Online przed chwilą
 Last online a while ago	Ostatnio online dawno temu
 Last online {0} ago	Ostatnio online {0} temu
+Counter decorations	Ozdoby na blat
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Stoją na blacie za twoim ziemniakiem. Do czterech naraz, a na telefonie trzymanym pionowo dwie.
+Pot of basil	Doniczka bazylii
+A leafy little plant in a clay pot.	Mała, liściasta roślina w glinianej doniczce.
+Bowl of lemons	Miska cytryn
+Bright yellow lemons in a blue bowl.	Jaskrawożółte cytryny w niebieskiej misce.
+Cookie jar	Słoik na ciastka
+Cream stripes, a wooden knob. Cookies not included.	Kremowe paski, drewniana gałka. Ciastek brak w zestawie.
+Counter lamp	Lampka na blat
+A small brass lamp with a warm glow.	Mała mosiężna lampka o ciepłym świetle.
+Potato snow globe	Śnieżna kula z ziemniakiem
+A tiny potato in a tiny snowfall.	Malutki ziemniak w malutkim śniegu.
+Wind-up robot	Nakręcany robot
+A tin robot with a key that never stops turning.	Blaszany robot, którego kluczyk nigdy nie staje.
+Jukebox	Szafa grająca
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Wybierz muzykę w menu i podczas obierania. Stoi na blacie, ze wszystkimi światełkami.
+Fry station extras	Dodatki do smażalni
+They stand behind the cutting board while you make fries.	Stoją za deską, gdy robisz frytki.
+Sauce bottles	Butelki z sosem
+Ketchup and mustard, standing by.	Ketchup i musztarda w gotowości.
+Counter bell	Dzwonek na ladę
+It rings when a batch of fries is done.	Dzwoni, gdy porcja frytek jest gotowa.
+A glass jar that fills up as you make more fries.	Szklany słoik, który zapełnia się, gdy robisz więcej frytek.
+On show	Na widoku
+Put away	Schowane
+Put it out	Wystaw
+Put it away	Schowaj
+The credits	Napisy końcowe

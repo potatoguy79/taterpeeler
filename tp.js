@@ -546,6 +546,10 @@
     texParameteri: (t, pn, v) => gl.texParameteri(t, pn, v),
     genFramebuffer: () => add(objs.fb, gl.createFramebuffer()),
     bindFramebuffer: (t, f) => gl.bindFramebuffer(t, objs.fb[f] || null),
+    genRenderbuffer: () => add(objs.rb = objs.rb || [null], gl.createRenderbuffer()),
+    bindRenderbuffer: (t, r) => gl.bindRenderbuffer(t, objs.rb[r] || null),
+    renderbufferStorage: (t, f, w, h) => gl.renderbufferStorage(t, f, w, h),
+    framebufferRenderbuffer: (t, a, rt, r) => gl.framebufferRenderbuffer(t, a, rt, objs.rb[r] || null),
     framebufferTexture2D: (t, a, tt, x, l) => gl.framebufferTexture2D(t, a, tt, objs.tex[x], l),
     checkFramebufferStatus: t => gl.checkFramebufferStatus(t),
     getIntegerv: (pn, out) => {

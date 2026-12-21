@@ -1916,7 +1916,7 @@ Hotter fryer	Freidora más caliente
 Hotter oil: fries cook faster each level (and burn faster, so keep an eye on them)	Aceite más caliente: las patatas se hacen más rápido en cada nivel (y se queman antes, así que vigílalas)
 Price board	Tablero de precios
 A proper menu board: every batch sells for more (10%, then 20%, then 35%)	Un tablero de menú de verdad: cada tanda se vende por más (10 %, luego 20 %, luego 35 %)
-Tip jar	Bote de propinas
+Tip jar	Frasco de propinas
 Sometimes a good batch earns a tip on top, more often and bigger each level	A veces una buena tanda deja propina, más a menudo y más grande en cada nivel
 Fry timer	Temporizador
 A bell rings the moment the fries turn golden	Suena una campana en cuanto las patatas se doran
@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	No se ha podido enviar el corazón. Inténtal
 Online a moment ago	En línea hace un momento
 Last online a while ago	En línea por última vez hace tiempo
 Last online {0} ago	En línea hace {0}
+Counter decorations	Adornos para la encimera
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Van en la encimera, detrás de tu patata. Hasta cuatro a la vez, o dos en un móvil en vertical.
+Pot of basil	Maceta de albahaca
+A leafy little plant in a clay pot.	Una plantita frondosa en una maceta de barro.
+Bowl of lemons	Cuenco de limones
+Bright yellow lemons in a blue bowl.	Limones bien amarillos en un cuenco azul.
+Cookie jar	Tarro de galletas
+Cream stripes, a wooden knob. Cookies not included.	Rayas color crema y un pomo de madera. Galletas no incluidas.
+Counter lamp	Lámpara de encimera
+A small brass lamp with a warm glow.	Una lamparita de latón con luz cálida.
+Potato snow globe	Bola de nieve con patata
+A tiny potato in a tiny snowfall.	Una patatita bajo una nevadita.
+Wind-up robot	Robot de cuerda
+A tin robot with a key that never stops turning.	Un robot de hojalata con una llave que nunca deja de girar.
+Jukebox	Gramola
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Elige la música del menú y de cuando pelas. Va en tu encimera, con luces y todo.
+Fry station extras	Extras para la freidora
+They stand behind the cutting board while you make fries.	Van detrás de la tabla mientras haces patatas fritas.
+Sauce bottles	Botellas de salsa
+Ketchup and mustard, standing by.	Kétchup y mostaza, a la espera.
+Counter bell	Timbre de mostrador
+It rings when a batch of fries is done.	Suena cuando una tanda de patatas está lista.
+A glass jar that fills up as you make more fries.	Un frasco que se llena cuantas más patatas haces.
+On show	A la vista
+Put away	Guardado
+Put it out	Ponerla
+Put it away	Guardarla
+The credits	Los créditos

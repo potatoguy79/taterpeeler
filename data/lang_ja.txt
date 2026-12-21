@@ -1916,7 +1916,7 @@ Hotter fryer	高温フライヤー
 Hotter oil: fries cook faster each level (and burn faster, so keep an eye on them)	油が熱くなり、レベルごとに早く揚がります（焦げるのも早いので注意）
 Price board	メニューボード
 A proper menu board: every batch sells for more (10%, then 20%, then 35%)	本格的なメニューボード：毎回の売り上げがアップ（10％、20％、35％）
-Tip jar	チップ入れ
+Tip jar	チップの瓶
 Sometimes a good batch earns a tip on top, more often and bigger each level	うまく揚がるとチップがもらえることも。レベルが上がるほど頻繁に、多く
 Fry timer	揚げタイマー
 A bell rings the moment the fries turn golden	フライがきつね色になった瞬間にベルが鳴ります
@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	ハートを送れませんでした。もう
 Online a moment ago	さっきまでオンライン
 Last online a while ago	しばらくオンラインではありません
 Last online {0} ago	最終オンライン：{0}前
+Counter decorations	カウンターの飾り
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	じゃがいもの後ろのカウンターに並びます。一度に4つまで、スマホの縦画面では2つまで。
+Pot of basil	バジルの鉢
+A leafy little plant in a clay pot.	素焼きの鉢に入った小さな緑。
+Bowl of lemons	レモンの器
+Bright yellow lemons in a blue bowl.	青い器に入った黄色いレモン。
+Cookie jar	クッキージャー
+Cream stripes, a wooden knob. Cookies not included.	クリーム色のしま模様に木のつまみ。クッキーは入っていません。
+Counter lamp	カウンターランプ
+A small brass lamp with a warm glow.	あたたかく光る小さな真ちゅうのランプ。
+Potato snow globe	じゃがいものスノードーム
+A tiny potato in a tiny snowfall.	小さな雪の中の小さなじゃがいも。
+Wind-up robot	ぜんまいロボット
+A tin robot with a key that never stops turning.	ぜんまいがずっと回り続けるブリキのロボット。
+Jukebox	ジュークボックス
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	メニューと皮むき中の音楽を選べます。光るままカウンターに置かれます。
+Fry station extras	フライ台のおまけ
+They stand behind the cutting board while you make fries.	フライドポテトを作る間、まな板の後ろに並びます。
+Sauce bottles	ソースボトル
+Ketchup and mustard, standing by.	ケチャップとマスタード、準備よし。
+Counter bell	カウンターベル
+It rings when a batch of fries is done.	ポテトが仕上がると鳴ります。
+A glass jar that fills up as you make more fries.	ポテトを作るほどたまっていくガラスの瓶。
+On show	飾り中
+Put away	しまい中
+Put it out	飾る
+Put it away	しまう
+The credits	クレジット

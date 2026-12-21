@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	Não foi possível enviar o coração. Tente 
 Online a moment ago	Online há um momento
 Last online a while ago	Online pela última vez há um tempo
 Last online {0} ago	Online há {0}
+Counter decorations	Enfeites da bancada
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Ficam na bancada, atrás da sua batata. Até quatro de uma vez, ou dois com o celular em pé.
+Pot of basil	Vaso de manjericão
+A leafy little plant in a clay pot.	Uma plantinha cheia de folhas num vaso de barro.
+Bowl of lemons	Tigela de limões
+Bright yellow lemons in a blue bowl.	Limões bem amarelos numa tigela azul.
+Cookie jar	Pote de biscoitos
+Cream stripes, a wooden knob. Cookies not included.	Listras creme e um puxador de madeira. Biscoitos não inclusos.
+Counter lamp	Luminária de bancada
+A small brass lamp with a warm glow.	Uma pequena luminária de latão com luz quente.
+Potato snow globe	Globo de neve de batata
+A tiny potato in a tiny snowfall.	Uma batatinha numa nevasquinha.
+Wind-up robot	Robô de corda
+A tin robot with a key that never stops turning.	Um robô de lata com uma chave que nunca para de girar.
+Jukebox	Jukebox
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Escolha a música do menu e de quando você descasca. Fica na bancada, com luzes e tudo.
+Fry station extras	Extras da estação de fritura
+They stand behind the cutting board while you make fries.	Ficam atrás da tábua enquanto você faz batatas fritas.
+Sauce bottles	Frascos de molho
+Ketchup and mustard, standing by.	Ketchup e mostarda, a postos.
+Counter bell	Campainha de balcão
+It rings when a batch of fries is done.	Toca quando uma leva de batatas fica pronta.
+A glass jar that fills up as you make more fries.	Um pote de vidro que enche conforme você faz mais batatas.
+On show	À mostra
+Put away	Guardado
+Put it out	Colocar
+Put it away	Guardar
+The credits	Os créditos

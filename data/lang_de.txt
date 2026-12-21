@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	Das Herz ging nicht raus. Versuch es noch ein
 Online a moment ago	Vor einem Moment online
 Last online a while ago	Zuletzt vor einer Weile online
 Last online {0} ago	Zuletzt online vor {0}
+Counter decorations	Deko für die Theke
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Sie stehen auf der Theke hinter deiner Kartoffel. Bis zu vier gleichzeitig, oder zwei auf einem hochkant gehaltenen Handy.
+Pot of basil	Topf Basilikum
+A leafy little plant in a clay pot.	Eine kleine Pflanze in einem Tontopf.
+Bowl of lemons	Schale Zitronen
+Bright yellow lemons in a blue bowl.	Leuchtend gelbe Zitronen in einer blauen Schale.
+Cookie jar	Keksdose
+Cream stripes, a wooden knob. Cookies not included.	Cremefarbene Streifen, ein Holzknauf. Kekse nicht enthalten.
+Counter lamp	Thekenlampe
+A small brass lamp with a warm glow.	Eine kleine Messinglampe mit warmem Licht.
+Potato snow globe	Kartoffel-Schneekugel
+A tiny potato in a tiny snowfall.	Eine winzige Kartoffel in winzigem Schneefall.
+Wind-up robot	Aufzieh-Roboter
+A tin robot with a key that never stops turning.	Ein Blechroboter, dessen Schlüssel sich immer weiterdreht.
+Jukebox	Jukebox
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Such dir die Musik im Menü und beim Schälen aus. Sie steht mit allen Lichtern auf deiner Theke.
+Fry station extras	Extras für die Frittierstation
+They stand behind the cutting board while you make fries.	Sie stehen hinter dem Schneidebrett, während du Pommes machst.
+Sauce bottles	Soßenflaschen
+Ketchup and mustard, standing by.	Ketchup und Senf stehen bereit.
+Counter bell	Thekenklingel
+It rings when a batch of fries is done.	Sie klingelt, wenn eine Portion Pommes fertig ist.
+A glass jar that fills up as you make more fries.	Ein Glas, das voller wird, je mehr Pommes du machst.
+On show	Aufgestellt
+Put away	Weggeräumt
+Put it out	Aufstellen
+Put it away	Wegräumen
+The credits	Der Abspann

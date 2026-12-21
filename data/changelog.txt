@@ -1,6 +1,13 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 65 | Dec 21, 2026
+- New in the shop's Kitchen tab: counter decorations. A pot of basil, a bowl of lemons, a cookie jar, a lamp, a potato snow globe and a wind-up robot. They stand on the counter behind your potato, up to four at once (two on a phone held upright). Tap one to put it out or away.
+- A jukebox for the counter: pick which song plays on the menu and while you peel.
+- They sit in the same soft focus as the kitchen behind them, with proper shadows on the counter.
+- Extras for the fry station: sauce bottles, a counter bell that rings when a batch is done, and a tip jar.
+- The hat, trail, cutting board, banner and frame you're using now carry over to your other linked devices.
+
 == 64 | Dec 20, 2026
 - Messages: under the other player's name it now says when they were last online ("Last online 45m ago"), when they aren't online now.
 

@@ -2339,3 +2339,31 @@ Couldn't send the heart. Try again	Не удалось отправить сер
 Online a moment ago	Был в сети только что
 Last online a while ago	Был в сети давно
 Last online {0} ago	Был в сети {0} назад
+Counter decorations	Украшения для стола
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Они стоят на столе за картошкой. До четырёх сразу, а на телефоне вертикально до двух.
+Pot of basil	Горшок базилика
+A leafy little plant in a clay pot.	Пышное растеньице в глиняном горшке.
+Bowl of lemons	Миска лимонов
+Bright yellow lemons in a blue bowl.	Ярко-жёлтые лимоны в синей миске.
+Cookie jar	Банка для печенья
+Cream stripes, a wooden knob. Cookies not included.	Кремовые полоски, деревянная ручка. Печенье не прилагается.
+Counter lamp	Настольная лампа
+A small brass lamp with a warm glow.	Маленькая латунная лампа с тёплым светом.
+Potato snow globe	Снежный шар с картошкой
+A tiny potato in a tiny snowfall.	Крошечная картошка под крошечным снегом.
+Wind-up robot	Заводной робот
+A tin robot with a key that never stops turning.	Жестяной робот, чей ключик всегда крутится.
+Jukebox	Музыкальный автомат
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Выбирай музыку для меню и чистки. Стоит на столе и светится огоньками.
+Fry station extras	Мелочи для фритюра
+They stand behind the cutting board while you make fries.	Они стоят за доской, пока ты готовишь картошку фри.
+Sauce bottles	Бутылки соуса
+Ketchup and mustard, standing by.	Кетчуп и горчица наготове.
+Counter bell	Звонок
+It rings when a batch of fries is done.	Звенит, когда порция картошки готова.
+A glass jar that fills up as you make more fries.	Стеклянная банка: чем больше картошки фри, тем она полнее.
+On show	Выставлено
+Put away	Убрано
+Put it out	Выставить
+Put it away	Убрать
+The credits	Титры

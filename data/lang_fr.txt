@@ -2310,3 +2310,31 @@ Couldn't send the heart. Try again	Le cœur n’est pas parti. Réessaie
 Online a moment ago	En ligne il y a un instant
 Last online a while ago	En ligne il y a longtemps
 Last online {0} ago	En ligne il y a {0}
+Counter decorations	Décorations du comptoir
+They stand on the counter behind your potato. Up to four at once, or two on a phone held upright.	Elles se posent sur le comptoir, derrière ta pomme de terre. Jusqu'à quatre à la fois, ou deux sur un téléphone tenu droit.
+Pot of basil	Pot de basilic
+A leafy little plant in a clay pot.	Une petite plante feuillue dans un pot en terre cuite.
+Bowl of lemons	Bol de citrons
+Bright yellow lemons in a blue bowl.	Des citrons bien jaunes dans un bol bleu.
+Cookie jar	Pot à biscuits
+Cream stripes, a wooden knob. Cookies not included.	Des rayures crème, un bouton en bois. Biscuits non compris.
+Counter lamp	Lampe de comptoir
+A small brass lamp with a warm glow.	Une petite lampe en laiton à la lumière chaude.
+Potato snow globe	Boule à neige patate
+A tiny potato in a tiny snowfall.	Une toute petite patate sous une toute petite neige.
+Wind-up robot	Robot à remontoir
+A tin robot with a key that never stops turning.	Un robot en fer-blanc dont la clé ne s'arrête jamais de tourner.
+Jukebox	Juke-box
+Pick the music on the menu and while you peel. It stands on your counter, lights and all.	Choisis la musique du menu et de l'épluchage. Il trône sur ton comptoir, lumières comprises.
+Fry station extras	Extras du poste à frites
+They stand behind the cutting board while you make fries.	Ils se posent derrière la planche pendant que tu fais des frites.
+Sauce bottles	Flacons de sauce
+Ketchup and mustard, standing by.	Ketchup et moutarde, prêts à servir.
+Counter bell	Sonnette de comptoir
+It rings when a batch of fries is done.	Elle sonne quand une fournée de frites est prête.
+A glass jar that fills up as you make more fries.	Un bocal qui se remplit à mesure que tu fais des frites.
+On show	En place
+Put away	Rangé
+Put it out	Le sortir
+Put it away	Le ranger
+The credits	Le générique
