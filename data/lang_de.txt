@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	Name, Hüte und Farben, u
 Hats, colours and extras for your potato pet. They're free.	Hüte, Farben und Extras für dein Kartoffel-Haustier. Sie sind kostenlos.
 Dress it up	Einkleiden
 Here's {0}!	Hier ist {0}!
+Here's what's new in 4.5. Thanks for playing!	Das ist neu in 4.5. Danke fürs Spielen!
+The shop	Der Shop
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Gib TaterCoins für Schälspuren, TaterMaster-Hüte, Schneidebretter, Samen, Looks für dein Portfolio und Sachen für deine Küche aus, etwa eine Schneekugel, einen Roboter und eine Jukebox. Du kannst Freunden auch etwas schenken.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Schreib anderen Spielern, tippe doppelt auf eine Nachricht für ein Herz und sieh, wann jemand zuletzt online war. Neue Nachrichten erscheinen in der Ecke, auch mitten im Spiel.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Eine kleine Pixelkartoffel läuft über den Bildschirm und kommt mit in die Spiele. Gib ihr unter Einstellungen > Kartoffel-Haustier einen Namen, einen Hut und eine Farbe.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Eine verschneite Küche, Weihnachtsmützen in TaterMaster und die 12 Weihnachtstage ab dem 25. Dezember. Vielleicht gibt es auch die eine oder andere Überraschung.
+Tap the camera while you peel to take a picture of your potato.	Tippe beim Schälen auf die Kamera, um deine Kartoffel zu fotografieren.
+A small refresh	Eine kleine Auffrischung
+Buttons, cards, switches and the leaderboard have been tidied up.	Knöpfe, Karten, Schalter und die Bestenliste wurden aufgeräumt.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Tippe unten in den Einstellungen auf die Build-Nummer, um jede Änderung zu lesen, ob groß oder klein.

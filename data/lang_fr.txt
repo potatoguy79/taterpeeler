@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	Son nom, ses chapeaux, se
 Hats, colours and extras for your potato pet. They're free.	Chapeaux, couleurs et extras pour ta patate de compagnie. C'est gratuit.
 Dress it up	L'habiller
 Here's {0}!	Voilà {0} !
+Here's what's new in 4.5. Thanks for playing!	Voici les nouveautés de la 4.5. Merci de jouer !
+The shop	La boutique
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Dépense tes TaterCoins en traînées, chapeaux TaterMaster, planches, graines, styles pour ton portfolio et objets pour ta cuisine : boule à neige, robot, juke-box. Tu peux aussi offrir un cadeau à un ami.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Écris aux autres joueurs, touche deux fois un message pour mettre un cœur et vois quand quelqu'un était en ligne. Les nouveaux messages s'affichent dans le coin, même en pleine partie.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Une petite patate en pixels se balade à l'écran et te suit dans les jeux. Donne-lui un nom, un chapeau et une couleur dans Réglages > Patate de compagnie.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Une cuisine enneigée, des bonnets de Noël dans TaterMaster et les 12 jours de Noël dès le 25 décembre. Avec peut-être une surprise ou deux.
+Tap the camera while you peel to take a picture of your potato.	Touche l'appareil photo pendant l'épluchage pour photographier ta patate.
+A small refresh	Un petit coup de frais
+Buttons, cards, switches and the leaderboard have been tidied up.	Les boutons, les cartes, les interrupteurs et le classement ont été soignés.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Touche le numéro de build en bas des Réglages pour lire chaque changement, grand ou petit.

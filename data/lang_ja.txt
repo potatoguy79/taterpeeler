@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	名前、帽子、色、�
 Hats, colours and extras for your potato pet. They're free.	ポテトペットの帽子、色、おまけ。無料です。
 Dress it up	着せ替える
 Here's {0}!	{0}だよ！
+Here's what's new in 4.5. Thanks for playing!	4.5の新しいところです。遊んでくれてありがとう！
+The shop	ショップ
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	TaterCoinsで、皮むきの光、TaterMasterの帽子、まな板、種、ポートフォリオの飾り、スノードームやロボットやジュークボックスなどのキッチン用品が買えます。友だちにプレゼントも送れます。
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	ほかのプレイヤーにメッセージを送ったり、ダブルタップでハートをつけたり、最後にオンラインだった時間を見たりできます。新しいメッセージはゲーム中でも隅に表示されます。
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	小さなドット絵のポテトが画面を走り回り、ゲームにもついてきます。設定の「ポテトペット」で、名前と帽子と色を決めましょう。
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	雪のキッチン、TaterMasterのサンタ帽、12月25日からのクリスマスの12日間。サプライズもあるかも。
+Tap the camera while you peel to take a picture of your potato.	皮むき中にカメラをタップすると、じゃがいもの写真が撮れます。
+A small refresh	見た目を少し新しく
+Buttons, cards, switches and the leaderboard have been tidied up.	ボタン、カード、スイッチ、ランキングを整えました。
+Tap the build number at the bottom of Settings to read about every change, big or small.	設定のいちばん下のビルド番号をタップすると、大小すべての変更が読めます。

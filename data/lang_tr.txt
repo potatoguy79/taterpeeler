@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	Adı, şapkaları, renkle
 Hats, colours and extras for your potato pet. They're free.	Patates dostun için şapkalar, renkler ve ekstralar. Ücretsiz.
 Dress it up	Giydir
 Here's {0}!	İşte {0}!
+Here's what's new in 4.5. Thanks for playing!	4.5 ile gelenler bunlar. Oynadığın için teşekkürler!
+The shop	Mağaza
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	TaterCoins'ini soyma izlerine, TaterMaster şapkalarına, kesme tahtalarına, tohumlara, portfolyo görünümlerine ve kar küresi, robot, müzik kutusu gibi mutfak eşyalarına harca. Arkadaşına hediye de gönderebilirsin.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Diğer oyunculara yaz, bir mesaja iki kez dokunup kalp bırak, birinin en son ne zaman çevrimiçi olduğunu gör. Yeni mesajlar oyun sırasında bile köşede belirir.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Küçük bir piksel patates ekranda koşturur ve oyunlara seninle gelir. Ayarlardan ona bir ad, şapka ve renk ver.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Karlı bir mutfak, TaterMaster'da Noel Baba şapkaları ve 25 Aralık'tan itibaren Noel'in 12 Günü. Bir iki sürpriz de olabilir.
+Tap the camera while you peel to take a picture of your potato.	Soyarken kameraya dokunup patatesinin fotoğrafını çek.
+A small refresh	Küçük bir tazeleme
+Buttons, cards, switches and the leaderboard have been tidied up.	Düğmeler, kartlar, anahtarlar ve sıralama tablosu derlenip toparlandı.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Büyük küçük her değişikliği okumak için Ayarların altındaki sürüm numarasına dokun.

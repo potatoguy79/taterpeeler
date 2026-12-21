@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	名字、帽子、颜色�
 Hats, colours and extras for your potato pet. They're free.	土豆宠物的帽子、颜色和配饰，全部免费。
 Dress it up	打扮一下
 Here's {0}!	{0}回来啦！
+Here's what's new in 4.5. Thanks for playing!	这是4.5的新内容。感谢你来玩！
+The shop	商店
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	用TaterCoins购买削皮轨迹、TaterMaster帽子、砧板、种子、个人主页装扮，还有雪景球、机器人、点唱机等厨房摆件。你也可以给朋友送礼物。
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	给其他玩家写信，双击消息送上爱心，还能看到对方上次在线的时间。新消息会显示在角落，游戏中也一样。
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	一颗像素小土豆在屏幕上跑来跑去，还会陪你进游戏。到设置里的土豆宠物，给它起名、戴帽子、选颜色吧。
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	下雪的厨房、TaterMaster里的圣诞帽，还有12月25日开始的圣诞十二天。说不定还有一两个惊喜。
+Tap the camera while you peel to take a picture of your potato.	削皮时点相机，给你的土豆拍张照。
+A small refresh	小小的翻新
+Buttons, cards, switches and the leaderboard have been tidied up.	按钮、卡片、开关和排行榜都整理了一番。
+Tap the build number at the bottom of Settings to read about every change, big or small.	点设置最下方的版本号，可以查看大大小小的每一处改动。

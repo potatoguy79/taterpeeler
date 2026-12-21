@@ -2395,3 +2395,13 @@ Its name, hats and colours, and whether it runs around	Imię, kapelusze, kolory 
 Hats, colours and extras for your potato pet. They're free.	Kapelusze, kolory i dodatki dla ziemniaczka. Za darmo.
 Dress it up	Ubierz go
 Here's {0}!	Oto {0}!
+Here's what's new in 4.5. Thanks for playing!	Oto nowości w 4.5. Dzięki za grę!
+The shop	Sklep
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Wydawaj TaterCoins na smugi, kapelusze do TaterMaster, deski, nasiona, wygląd portfolio i rzeczy do kuchni: śnieżną kulę, robota czy szafę grającą. Możesz też wysłać prezent znajomemu.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Pisz do innych graczy, dotknij wiadomości dwa razy, by dać serce, i sprawdzaj, kiedy ktoś był online. Nowe wiadomości pojawiają się w rogu, nawet w trakcie gry.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Mały pikselowy ziemniak biega po ekranie i chodzi z tobą do gier. Nadaj mu imię, kapelusz i kolor w Ustawieniach.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Zaśnieżona kuchnia, czapki Mikołaja w TaterMaster i 12 dni świąt od 25 grudnia. Może trafi się też jakaś niespodzianka.
+Tap the camera while you peel to take a picture of your potato.	Dotknij aparatu podczas obierania, aby zrobić zdjęcie ziemniaka.
+A small refresh	Małe odświeżenie
+Buttons, cards, switches and the leaderboard have been tidied up.	Przyciski, karty, przełączniki i ranking są teraz schludniejsze.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Dotknij numeru kompilacji na dole Ustawień, aby przeczytać o każdej zmianie.

@@ -1,6 +1,12 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 68 | Dec 21, 2026
+- The small button refresh is everywhere now: cards all share one look, switches and sliders have a proper knob with an edge under it, and popups have a clean outline.
+- Tabs slide over to the one you pick.
+- What's new is about 4.5 now (it still talked about 4.3).
+- Kitchen: the line at the top no longer runs off the side of a phone.
+
 == 67 | Dec 21, 2026
 - Dress up your potato pet: 12 hats, 10 colours and 7 extras like glasses, a scarf and an eye patch. All free. It's in Settings > Potato pet, and in the shop's Hats tab.
 - Give your potato pet a name. Point at it to see it, and Santa says it when he brings your pet back.

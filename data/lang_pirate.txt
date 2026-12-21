@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	Its name, hats and colour
 Hats, colours and extras for your potato pet. They're free.	Hats, colours and trinkets fer yer spud mate. Free, they be.
 Dress it up	Rig it out
 Here's {0}!	Here be {0}!
+Here's what's new in 4.5. Thanks for playing!	Here be what's new in 4.5. Thank ye fer playin'!
+The shop	The tradin' post
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Spend yer TaterCoins on trails, TaterMaster hats, cuttin' boards, seeds, looks fer yer portfolio, and galley trinkets like a snow globe, a tin man and a shanty box. Ye can send a mate a gift too.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Write to other sailors, double-tap a message to heart it, and see when a mate was last aboard. New messages show in the corner, even mid-game.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	A wee pixel spud scurries about the screen and joins ye in the games. Give it a name, a hat and a colour in Settings > Potato pet.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	A snowy galley, Santa hats in TaterMaster, and the 12 Days o' Christmas from December 25. Might be a surprise or two.
+Tap the camera while you peel to take a picture of your potato.	Tap the camera while ye peel to take a picture o' yer spud.
+A small refresh	A fresh lick o' paint
+Buttons, cards, switches and the leaderboard have been tidied up.	Buttons, cards, switches and the leaderboard be shipshape now.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Tap the build number at the bottom o' Settings to read o' every change, big or small.

@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	Su nombre, sombreros y co
 Hats, colours and extras for your potato pet. They're free.	Sombreros, colores y extras para tu mascota. Son gratis.
 Dress it up	Vestirla
 Here's {0}!	¡Aquí está {0}!
+Here's what's new in 4.5. Thanks for playing!	Esto es lo nuevo en 4.5. ¡Gracias por jugar!
+The shop	La tienda
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Gasta TaterCoins en estelas, sombreros de TaterMaster, tablas, semillas, estilos para tu portafolio y cosas para tu cocina, como una bola de nieve, un robot y una rocola. También puedes enviarle un regalo a un amigo.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Escribe a otros jugadores, toca dos veces un mensaje para darle un corazón y mira cuándo se conectó alguien por última vez. Los mensajes nuevos salen en la esquina, incluso en plena partida.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Una papita de píxeles corretea por la pantalla y te acompaña en los juegos. Ponle nombre, sombrero y color en Ajustes > Mascota papa.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Una cocina nevada, gorros de Santa en TaterMaster y los 12 días de Navidad desde el 25 de diciembre. Puede que haya alguna sorpresa.
+Tap the camera while you peel to take a picture of your potato.	Toca la cámara mientras pelas para tomarle una foto a tu papa.
+A small refresh	Un pequeño retoque
+Buttons, cards, switches and the leaderboard have been tidied up.	Los botones, las tarjetas, los interruptores y la clasificación están más ordenados.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Toca el número de compilación al final de Ajustes para leer cada cambio, grande o pequeño.

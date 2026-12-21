@@ -2366,3 +2366,13 @@ Its name, hats and colours, and whether it runs around	Nome, chapéus, cores e s
 Hats, colours and extras for your potato pet. They're free.	Chapéus, cores e extras para a sua batata. São grátis.
 Dress it up	Vestir
 Here's {0}!	Olha {0} aqui!
+Here's what's new in 4.5. Thanks for playing!	Veja o que há de novo na 4.5. Obrigado por jogar!
+The shop	A loja
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Gaste TaterCoins em rastros, chapéus do TaterMaster, tábuas, sementes, visuais para o seu portfólio e coisas para a cozinha, como um globo de neve, um robô e um jukebox. Dá para mandar presente a um amigo também.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Escreva para outros jogadores, toque duas vezes numa mensagem para dar um coração e veja quando alguém esteve online. Mensagens novas aparecem no canto, até no meio de um jogo.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Uma batatinha de pixels corre pela tela e vai com você nos jogos. Dê a ela nome, chapéu e cor em Configurações.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Uma cozinha nevada, gorros de Papai Noel no TaterMaster e os 12 dias de Natal a partir de 25 de dezembro. Pode haver uma surpresa ou outra.
+Tap the camera while you peel to take a picture of your potato.	Toque na câmera enquanto descasca para tirar uma foto da sua batata.
+A small refresh	Um pequeno retoque
+Buttons, cards, switches and the leaderboard have been tidied up.	Botões, cartões, interruptores e a classificação foram arrumados.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Toque no número da compilação no fim das Configurações para ler sobre cada mudança, grande ou pequena.

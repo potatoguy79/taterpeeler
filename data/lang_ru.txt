@@ -2395,3 +2395,13 @@ Its name, hats and colours, and whether it runs around	Имя, шляпы, цв�
 Hats, colours and extras for your potato pet. They're free.	Шляпы, цвета и дополнения для питомца. Бесплатно.
 Dress it up	Нарядить
 Here's {0}!	А вот и {0}!
+Here's what's new in 4.5. Thanks for playing!	Вот что нового в 4.5. Спасибо за игру!
+The shop	Магазин
+Spend TaterCoins on peel trails, TaterMaster hats, cutting boards, seeds, looks for your portfolio, and things for your kitchen like a snow globe, a robot and a jukebox. You can send a friend a gift too.	Трать TaterCoins на следы, шляпы для TaterMaster, доски, семена, оформление портфолио и вещи для кухни: снежный шар, робота, музыкальный автомат. Ещё можно отправить подарок другу.
+Write to other players, double-tap a message to heart it, and see when someone was last online. New messages show up in the corner, even in the middle of a game.	Пиши другим игрокам, ставь сердечко двойным касанием и смотри, когда кто-то был в сети. Новые сообщения появляются в углу даже во время игры.
+A little pixel potato runs around the screen and comes with you into the games. Give it a name, a hat and a colour in Settings > Potato pet.	Маленькая пиксельная картошка бегает по экрану и ходит с тобой в игры. Имя, шляпу и цвет выбери в Настройках.
+A snowy kitchen, Santa hats in TaterMaster, and the 12 Days of Christmas from December 25. There might be a surprise or two.	Снежная кухня, колпаки Санты в TaterMaster и 12 дней Рождества с 25 декабря. Может, будет и сюрприз-другой.
+Tap the camera while you peel to take a picture of your potato.	Нажми на камеру во время чистки, чтобы сфотографировать картошку.
+A small refresh	Лёгкое обновление
+Buttons, cards, switches and the leaderboard have been tidied up.	Кнопки, карточки, переключатели и таблица лидеров стали аккуратнее.
+Tap the build number at the bottom of Settings to read about every change, big or small.	Нажми на номер сборки внизу Настроек, чтобы прочитать обо всех изменениях.
