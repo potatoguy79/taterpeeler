@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 62 | Dec 20, 2026
+- TaterPeeler is version 4.5 now.
+- A small refresh for the buttons: a soft edge underneath, and they press down a little when you tap them.
+- Outlines on the lighter buttons are thinner and cleaner.
+
 == 61 | Dec 20, 2026
 - Online games: everyone's potato pets come along now, side by side at the bottom with their player's name over them.
 - The pets play together: high fives, chasing each other, and hugs.
