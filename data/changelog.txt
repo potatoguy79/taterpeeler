@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 73 | Dec 21, 2026
+- Snowball fight: much more to look at behind the fight. A moon and stars, mountains, a frozen pond with a potato skating on it, a tree covered in lights, a wreath, lights and firewood at the cabin, and a snowy fence with a robin.
+- Watch the sky in a snowball fight: someone flies past now and then.
+- The snowball fight's sky is smoother.
+
 == 72 | Dec 21, 2026
 - Fixed: with a lot on your portfolio, the end of the page went missing, so you couldn't get to the part where you change it. Other very full pages can't run out of room any more either.
 - Your portfolio has an Edit button at the top that takes you straight there.
