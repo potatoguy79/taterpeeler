@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 75 | Dec 21, 2026
+- Your potato pet notices a lot more. It gasps when an epic or legendary potato comes in, or when you beat your longest peel.
+- It's proud of you: a star over its head for a new achievement, a level up, a Rush record or a TaterMaster win.
+- It gets hearts when you give it a name or something new to wear, spins a coin when you buy something, and holds up a letter when a message comes.
+- At the fry station it can't wait when the fries turn golden, and it coughs when they burn.
+- In a snowball fight, it gets snow on its head when you're hit, and cheers when you hit someone.
+- Leave the game alone for a bit and it nods off (sooner at night). Come back and it wakes up.
+- It bobs along when the jukebox is playing, gets dizzy if you scroll really fast, and looks at your mouse when it's close by.
+
 == 74 | Dec 21, 2026
 - New: Explore, on the menu. Everything in TaterPeeler on one page, with a picture and a line about each thing, so nothing's hidden any more.
 - Explore puts a dot on what you haven't tried yet, picks out something to try next, and counts how much of the game you've seen.
