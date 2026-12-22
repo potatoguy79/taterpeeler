@@ -1,6 +1,9 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 84 | Dec 21, 2026
+- The potato pet doesn't talk any more. It still reacts to everything, with its face, its hops and little pictures.
+
 == 83 | Dec 21, 2026
 - Your potato pet knows 45 new tricks! Every hat and every extra has several now. In a chef's hat it can flip pancakes, chop a carrot, toss a pizza, taste the soup, bake cookies or salt the fries.
 - It has a few tricks for when it isn't wearing anything too, like playing football or blowing bubbles.
