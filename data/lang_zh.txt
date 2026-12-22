@@ -2571,3 +2571,708 @@ Then pick the potatoes that grow there.	然后选出那里种的土豆。
 A new best!	新纪录！
 That's all five	五处都完成了
 {0} of 50,000 points	{0}/50,000分
+Co-op	合作
+One potato, together	一起削一个
+One potato, and everyone peels it. See how many you can finish together in {0}	所有人一起削同一个土豆，看看{0}内能削完多少个
+Peel one potato together, everyone at once.	大家同时削同一个土豆。
+Find a teammate	寻找队友
+Finding a teammate	正在寻找队友
+New teammate	换个队友
+Go again	再来一次
+They want to go again!	队友想再来一次！
+You and {0}	你和{0}
+Nice work, you two	两位干得好
+Peeling now	正在削皮
+together	个（一起）
+potato, peeled together	个土豆，一起削完
+potatoes, peeled together	个土豆，一起削完
+potatoes, peeled together#few	个土豆，一起削完
+Your best team yet!	最佳团队成绩！
+The best game of TaterGuessr, out of 50,000 points.	TaterGuessr最佳成绩，满分50,000分。
+Zimbabwe	津巴布韦
+Zambia	赞比亚
+Yemen	也门
+Vietnam	越南
+Venezuela	委内瑞拉
+Vatican	梵蒂冈
+Vanuatu	瓦努阿图
+Uzbekistan	乌兹别克斯坦
+Uruguay	乌拉圭
+Micronesia	密克罗尼西亚联邦
+Guam	关岛
+American Samoa	美属萨摩亚
+Puerto Rico	波多黎各
+United States	美国
+Saint Helena	圣赫勒拿
+Anguilla	安圭拉
+Bermuda	百慕大
+Montserrat	蒙特塞拉特
+Jersey	泽西
+Guernsey	根西
+Isle of Man	马恩岛
+United Kingdom	英国
+United Arab Emirates	阿拉伯联合酋长国
+Ukraine	乌克兰
+Uganda	乌干达
+Turkmenistan	土库曼斯坦
+Turkey	土耳其
+Tunisia	突尼斯
+Trinidad and Tobago	特立尼达和多巴哥
+Tonga	汤加
+Togo	多哥
+Timor-Leste	东帝汶
+Thailand	泰国
+Tanzania	坦桑尼亚
+Tajikistan	塔吉克斯坦
+Taiwan	台湾
+Syria	叙利亚
+Switzerland	瑞士
+Sweden	瑞典
+Eswatini	斯威士兰
+Suriname	苏里南
+South Sudan	南苏丹
+Sudan	苏丹
+Sri Lanka	斯里兰卡
+Spain	西班牙
+South Korea	韩国
+South Africa	南非
+Somalia	索马里
+Somaliland	索马里兰
+Solomon Islands	所罗门群岛
+Slovakia	斯洛伐克
+Slovenia	斯洛文尼亚
+Singapore	新加坡
+Sierra Leone	塞拉利昂
+Seychelles	塞舌尔
+Serbia	塞尔维亚
+Senegal	塞内加尔
+Saudi Arabia	沙特阿拉伯
+São Tomé and Principe	圣多美和普林西比
+San Marino	圣马力诺
+Samoa	萨摩亚
+Saint Lucia	圣卢西亚
+Rwanda	卢旺达
+Russia	俄罗斯
+Romania	罗马尼亚
+Qatar	卡塔尔
+Portugal	葡萄牙
+Poland	波兰
+Philippines	菲律宾
+Peru	秘鲁
+Paraguay	巴拉圭
+Papua New Guinea	巴布亚新几内亚
+Panama	巴拿马
+Palau	帕劳
+Pakistan	巴基斯坦
+Oman	阿曼
+Norway	挪威
+North Korea	朝鲜
+Nigeria	尼日利亚
+Niger	尼日尔
+Nicaragua	尼加拉瓜
+New Zealand	新西兰
+Niue	纽埃
+Netherlands	荷兰
+Aruba	阿鲁巴
+Curaçao	库拉索
+Nepal	尼泊尔
+Nauru	瑙鲁
+Namibia	纳米比亚
+Mozambique	莫桑比克
+Morocco	摩洛哥
+Western Sahara	西撒哈拉
+Montenegro	黑山
+Mongolia	蒙古
+Moldova	摩尔多瓦
+Monaco	摩纳哥
+Mexico	墨西哥
+Mauritius	毛里求斯
+Mauritania	毛里塔尼亚
+Malta	马耳他
+Mali	马里
+Maldives	马尔代夫
+Malaysia	马来西亚
+Malawi	马拉维
+Madagascar	马达加斯加
+North Macedonia	北马其顿
+Luxembourg	卢森堡
+Lithuania	立陶宛
+Liechtenstein	列支敦士登
+Libya	利比亚
+Liberia	利比里亚
+Lesotho	莱索托
+Lebanon	黎巴嫩
+Latvia	拉脱维亚
+Laos	老挝
+Kyrgyzstan	吉尔吉斯斯坦
+Kuwait	科威特
+Kosovo	科索沃
+Kiribati	基里巴斯
+Kenya	肯尼亚
+Kazakhstan	哈萨克斯坦
+Jordan	约旦
+Japan	日本
+Jamaica	牙买加
+Italy	意大利
+Israel	以色列
+Palestine	巴勒斯坦
+Ireland	爱尔兰
+Iraq	伊拉克
+Iran	伊朗
+Indonesia	印度尼西亚
+India	印度
+Iceland	冰岛
+Hungary	匈牙利
+Honduras	洪都拉斯
+Haiti	海地
+Guyana	圭亚那
+Guinea-Bissau	几内亚比绍
+Guinea	几内亚
+Guatemala	危地马拉
+Grenada	格林纳达
+Greece	希腊
+Ghana	加纳
+Germany	德国
+Georgia	格鲁吉亚
+Gambia	冈比亚
+Gabon	加蓬
+France	法国
+St-Martin	法属圣马丁
+St-Barthélemy	圣巴泰勒米
+New Caledonia	新喀里多尼亚
+Åland	奥兰
+Finland	芬兰
+Fiji	斐济
+Ethiopia	埃塞俄比亚
+Estonia	爱沙尼亚
+Eritrea	厄立特里亚
+Equatorial Guinea	赤道几内亚
+El Salvador	萨尔瓦多
+Egypt	埃及
+Ecuador	厄瓜多尔
+Dominican Republic	多米尼加
+Dominica	多米尼克
+Djibouti	吉布提
+Greenland	格陵兰
+Denmark	丹麦
+Czechia	捷克
+Cyprus	塞浦路斯
+Cuba	古巴
+Croatia	克罗地亚
+Côte d'Ivoire	科特迪瓦
+Costa Rica	哥斯达黎加
+DR Congo	刚果民主共和国
+Congo	刚果共和国
+Comoros	科摩罗
+Colombia	哥伦比亚
+China	中国
+Macao	澳门
+Hong Kong	香港
+Chile	智利
+Chad	乍得
+Central African Republic	中非共和国
+Cabo Verde	佛得角
+Canada	加拿大
+Cameroon	喀麦隆
+Cambodia	柬埔寨
+Myanmar	缅甸
+Burundi	布隆迪
+Burkina Faso	布基纳法索
+Bulgaria	保加利亚
+Brunei	文莱
+Brazil	巴西
+Botswana	博茨瓦纳
+Bosnia and Herzegovina	波斯尼亚和黑塞哥维那
+Bolivia	玻利维亚
+Bhutan	不丹
+Benin	贝宁
+Belize	伯利兹
+Belgium	比利时
+Belarus	白俄罗斯
+Barbados	巴巴多斯
+Bangladesh	孟加拉国
+Bahrain	巴林
+Bahamas	巴哈马
+Azerbaijan	阿塞拜疆
+Austria	奥地利
+Australia	澳大利亚
+Norfolk Island	诺福克岛
+Armenia	亚美尼亚
+Argentina	阿根廷
+Angola	安哥拉
+Andorra	安道尔
+Algeria	阿尔及利亚
+Albania	阿尔巴尼亚
+Afghanistan	阿富汗
+Siachen Glacier	锡亚琴冰川
+Sint Maarten	荷属圣马丁
+Tuvalu	图瓦卢
+Alberta	阿尔伯塔省
+British Columbia	不列颠哥伦比亚
+Manitoba	曼尼托巴
+New Brunswick	新不伦瑞克
+Newfoundland and Labrador	纽芬兰-拉布拉多
+Nova Scotia	新斯科舍
+Northwest Territories	西北地区
+Nunavut	努纳武特
+Ontario	安大略省
+Prince Edward Island	爱德华王子岛
+Québec	魁北克
+Saskatchewan	萨斯喀彻温
+Yukon	育空
+Alaska	阿拉斯加州
+Alabama	亚拉巴马州
+Arkansas	阿肯色州
+Arizona	亚利桑那州
+California	加利福尼亚州
+Colorado	科罗拉多州
+Connecticut	康涅狄格州
+Delaware	特拉华州
+Florida	佛罗里达州
+Hawaii	夏威夷州
+Iowa	艾奥瓦州
+Idaho	爱达荷州
+Illinois	伊利诺伊州
+Indiana	印第安纳州
+Kansas	堪萨斯州
+Kentucky	肯塔基州
+Louisiana	路易斯安那州
+Massachusetts	马萨诸塞州
+Maryland	马里兰州
+Maine	缅因州
+Michigan	密歇根州
+Minnesota	明尼苏达州
+Missouri	密苏里州
+Mississippi	密西西比州
+Montana	蒙大拿州
+North Carolina	北卡罗来纳州
+North Dakota	北达科他州
+Nebraska	內布拉斯加州
+New Hampshire	新罕布什尔州
+New Jersey	新泽西州
+New Mexico	新墨西哥州
+Nevada	内华达州
+New York	纽约州
+Ohio	俄亥俄州
+Oklahoma	俄克拉荷马州
+Oregon	俄勒冈州
+Pennsylvania	宾夕法尼亚州
+Rhode Island	罗得岛州
+South Carolina	南卡罗来纳州
+South Dakota	南达科他州
+Tennessee	田纳西州
+Texas	得克萨斯州
+Utah	犹他州
+Virginia	弗吉尼亚州
+Vermont	佛蒙特州
+Washington	华盛顿州
+Wisconsin	威斯康星州
+West Virginia	西維吉尼亞州
+Wyoming	怀俄明州
+Arctic Ocean	北冰洋
+North Atlantic Ocean	大西洋
+North Pacific Ocean	太平洋
+South Pacific Ocean	太平洋
+Indian Ocean	印度洋
+South Atlantic Ocean	大西洋
+Black Sea	黑海
+Philippine Sea	菲律宾海
+Tasman Sea	塔斯曼海
+Bay of Bengal	孟加拉灣
+South China Sea	南海
+Arabian Sea	阿拉伯海
+Beaufort Sea	波弗特海
+Caribbean Sea	加勒比海
+Gulf of Mexico	墨西哥湾
+Labrador Sea	拉布拉多海
+Hudson Bay	哈德森湾
+Caspian Sea	裏海
+Baffin Bay	巴芬灣
+Gulf of Alaska	阿拉斯加湾
+Red Sea	红海
+Sea of Okhotsk	鄂霍次克海
+Persian Gulf	波斯湾
+Mediterranean Sea	地中海
+Coral Sea	珊瑚海
+Sea of Japan	日本海
+Celebes Sea	西里伯斯海
+Sulu Sea	苏禄海
+Norwegian Sea	挪威海
+Greenland Sea	格陵兰海
+Banda Sea	班达海
+Bay of Biscay	比斯開灣
+Mozambique Channel	莫桑比克海峡
+Gulf of Guinea	几内亚湾
+Baltic Sea	波罗的海
+Barents Sea	巴倫支海
+North Sea	北海
+Irish Sea	愛爾蘭海
+Java Sea	爪哇海
+Andaman Sea	安达曼海
+Yellow Sea	黄海
+East China Sea	东海
+Chukchi Sea	楚科奇海
+Arafura Sea	阿拉弗拉海
+Timor Sea	帝汶海
+Gulf of Thailand	泰国湾
+Laccadive Sea	拉克代夫海
+Davis Strait	戴维斯海峡
+Kara Sea	喀拉海
+Laptev Sea	拉普捷夫海
+Bering Sea	白令海
+San Bernardino	圣贝纳迪诺
+Bridgeport	布里奇波特
+Rochester	羅徹斯特
+Manchester	曼彻斯特
+International Falls	国际瀑布城
+St.  Paul	圣保罗
+Billings	比灵斯
+Great Falls	大瀑布城
+Missoula	米苏拉
+Minot	迈诺特
+Fargo	法戈
+Hilo	希洛
+Olympia	奥林匹亚
+Spokane	斯波坎
+Vancouver	温哥华
+Flagstaff	弗拉格斯塔夫
+Tucson	图森
+Santa Barbara	圣巴巴拉
+Fresno	弗雷斯诺
+Eureka	尤里卡
+Colorado Springs	科罗拉多斯普林斯
+Reno	雷諾
+Elko	埃尔科
+Albuquerque	阿尔伯克基
+Salem	塞勒姆
+Casper	卡斯珀
+Topeka	托皮卡
+Kansas City	堪萨斯城
+Tulsa	塔尔萨
+Sioux Falls	苏瀑
+Shreveport	什里夫波特
+Baton Rouge	巴吞魯日
+Ft.  Worth	沃思堡
+Corpus Christi	科珀斯克里斯蒂
+Austin	奥斯汀
+Amarillo	阿马里洛
+El Paso	艾尔帕索
+Laredo	拉雷多
+Burlington	南柏林頓
+Montgomery	蒙哥马利
+Tallahassee	塔拉赫西
+Orlando	奥兰多
+Jacksonville	杰克逊维尔
+Savannah	萨凡纳
+Columbia	哥伦比亚
+Indianapolis	印第安纳波利斯
+Wilmington	威尔明顿
+Knoxville	诺克斯维尔
+Richmond	里士满
+Charleston	查尔斯顿
+Baltimore	巴尔的摩
+Syracuse	锡拉丘兹
+Augusta	奥古斯塔
+Sault Ste. Marie	苏圣玛丽
+Sitka	锡特卡
+Birmingham	伯明翰
+Belfast	贝尔法斯特
+Piura	皮乌拉
+Arequipa	阿雷基帕
+Chimbote	钦博特
+Pucallpa	普兰尔帕
+Iquitos	伊基托斯
+Huancayo	万卡约
+The Hague	海牙
+Zamboanga	三宝颜
+Laoag	拉瓦格
+Baguio	碧瑶
+General Santos	三投斯将军
+Limón	利蒙
+Dresden	德累斯顿
+Fukuoka	福冈
+Miyazaki	宫崎
+Naha	那霸
+Kōchi	高知
+Nagoya	名古屋
+Nagano	长野
+Kushiro	钏路
+Hakodate	函馆
+Kyoto	京都
+Sendai	仙台
+Sakata	酒田
+Bordeaux	波尔多
+Marseille	马赛
+Le Havre	勒阿弗尔
+St.-Denis	圣但尼
+Thompson	汤普森
+Brandon	布兰登
+Fort Smith	史密斯堡
+Fort McMurray	麦克默里堡
+Peace River	皮斯里弗
+Fort St. John	圣约翰堡
+Iqaluit	伊魁特
+Cambridge Bay	剑桥湾
+Kugluktuk	库格鲁克图克
+Chesterfield Inlet	切斯特菲尔德入口
+Arviat	亚怀亚特
+Taloyoak	塔洛約克
+Igloolik	伊格卢利克
+Dawson City	道森
+Timmins	蒂明斯
+North Bay	北湾
+Kuujjuarapik	库居阿尔阿皮克
+Kuujjuaq	库朱瓦克
+Sydney	悉尼
+Labrador City	拉布拉多
+Helena	赫勒拿
+Bismarck	俾斯麦
+Boise	博伊西
+San Jose	圣何塞
+Sacramento	沙加缅度
+Las Vegas	拉斯维加斯
+Santa Fe	圣菲
+Portland	波特兰
+Salt Lake City	盐湖城
+Cheyenne	夏延
+Des Moines	德梅因
+Omaha	奥马哈
+Oklahoma City	奧克拉荷馬
+Pierre	皮尔
+San Antonio	圣安东尼奥
+Jackson	杰克逊
+Raleigh	罗利
+Cleveland	克里夫兰
+Cincinnati	辛辛那提
+Nashville	纳什维尔
+Memphis	孟菲斯
+Norfolk	諾福克
+Milwaukee	密尔沃基
+Buffalo	水牛城
+Pittsburgh	匹兹堡
+Kodiak	科迪亚克
+Cold Bay	冷湾
+Bethel	伯特利
+Point Hope	波因特霍普
+Utqiaġvik	巴罗
+Nome	诺姆
+Valdez	瓦尔迪兹
+Juneau	朱諾
+Fairbanks	费尔班克斯
+Prudhoe Bay	普拉德霍湾
+Glasgow	格拉斯哥
+Cusco	库斯科
+Tacna	塔克纳
+Trujillo	特鲁希略
+Ica	伊卡
+Cebu	宿雾
+Iloilo	伊洛伊洛
+Davao	达沃
+Vilnius	维尔纽斯
+Riga	里加
+Lyon	里昂
+San José	圣荷西
+Tallinn	塔林
+Nagasaki	长崎
+Cayenne	卡宴
+Winnipeg	温尼伯
+Churchill	邱吉尔
+Regina	里贾纳
+Saskatoon	萨斯卡通
+Calgary	卡尔加里
+Prince Rupert	鲁珀特王子港
+Victoria	维多利亚
+Arctic Bay	北極灣
+Resolute	雷索卢特
+Naujaat	努雅特
+Yellowknife	黄刀镇
+Fort Good Hope	德望堡
+Whitehorse	白马
+Ottawa	渥太华
+Fort Severn	塞文堡
+Thunder Bay	桑德贝
+Halifax	哈利法克斯
+St. John's	圣约翰斯
+Nain	奈恩
+Charlottetown	夏洛特顿
+Shenzhen	深圳
+Zibo	淄博
+Minneapolis	明尼阿波利斯
+Honolulu	檀香山
+Seattle	西雅图
+Phoenix	菲尼克斯
+San Diego	圣迭戈
+St. Louis	圣路易斯
+New Orleans	新奥尔良
+Dallas	达拉斯
+Maracaibo	马拉开波
+Boston	波士顿
+Tampa	坦帕
+Philadelphia	费城
+Detroit	底特律
+Anchorage	安克雷奇
+Hanoi	河内
+Ho Chi Minh City	胡志明
+Ankara	安卡拉
+Budapest	布达佩斯
+Sanaa	萨那
+Barcelona	巴塞罗那
+Bucharest	布加勒斯特
+Aleppo	阿勒颇
+Damascus	大马士革
+Zürich	苏黎世
+Lisbon	里斯本
+Khartoum	喀土穆
+Jeddah	吉达
+Makkah	麦加
+Oslo	奥斯陆
+Lahore	拉合尔
+Karachi	卡拉奇
+Durban	德班
+St.  Petersburg	圣彼得堡
+Guadalajara	瓜达拉哈拉
+Puebla	普埃布拉
+Kano	卡诺
+Warsaw	华沙
+Pyongyang	平壤
+Dar es Salaam	三蘭港
+Medan	棉兰
+Dublin	都柏林
+Monrovia	蒙罗维亚
+Naples	那不勒斯
+Milan	米兰
+Kuala Lumpur	吉隆坡
+Lanzhou	兰州
+Nanning	南宁
+Guiyang	贵阳
+Chongqing	重庆
+Fuzhou	福州
+Guangzhou	广州
+Dongguan	东莞
+Bandung	万隆
+Surabaya	泗水
+Guayaquil	瓜亚基尔
+Medellín	麦德林
+Cali	卡利
+Havana	哈瓦那
+Alexandria	亚历山大港
+Frankfurt	美因河畔法兰克福
+Hamburg	汉堡
+Munich	慕尼黑
+Prague	布拉格
+Kuwait City	科威特城
+Xian	西安
+Taiyuan	太原
+Wuhan	武汉
+Changsha	长沙
+Kunming	昆明
+Zhengzhou	郑州
+Shenyeng	沈阳
+Jinan	济南
+Tianjin	天津
+Nanchang	南昌
+Nanjing	南京
+Hangzhou	杭州
+Hiroshima	广岛
+Changchun	长春
+Baotou	包头
+Harbin	哈尔滨
+Sapporo	札幌
+Santo Domingo	圣多明哥
+Accra	阿克拉
+Delhi	德里
+Hyderabad	海德拉巴
+Pune	浦那
+Nagpur	纳格普尔
+Tripoli	的黎波里
+Tel Aviv	特拉维夫
+Helsinki	赫尔辛基
+Mashhad	马什哈德
+Jaipur	斋浦尔
+Kanpur	坎普尔
+Patna	巴特那
+Chennai	金奈
+Ahmedabad	阿麼达巴德
+Surat	苏拉特
+København	哥本哈根
+Abidjan	阿比让
+Belém	贝伦
+Brasília	巴西利亚
+Porto Alegre	阿雷格里港
+Curitiba	库里奇巴
+Fortaleza	福塔雷萨
+Salvador	萨尔瓦多
+Edmonton	埃德蒙顿
+Montréal	蒙特利尔
+Goiânia	戈亚尼亚
+Recife	累西腓
+Brussels	布鲁塞尔
+Dhaka	达卡
+Luanda	罗安达
+Algiers	阿尔及尔
+Chattogram	吉大港
+Perth	珀斯
+Yangon	仰光
+San Francisco	旧金山
+Denver	丹佛
+Houston	休斯敦
+Miami	迈阿密
+Atlanta	亚特兰大
+Chicago	芝加哥
+Caracas	加拉加斯
+Kyiv	基辅
+Dubai	迪拜
+Tashkent	塔什干
+Madrid	马德里
+Geneva	日内瓦
+Stockholm	斯德哥尔摩
+Bangkok	曼谷
+Lima	利马
+Dakar	达喀尔
+Johannesburg	约翰内斯堡
+Amsterdam	阿姆斯特丹
+Casablanca	卡萨布兰卡
+Seoul	首尔
+Manila	马尼拉
+Monterrey	蒙特雷
+Berlin	柏林
+Ürümqi	乌鲁木齐
+Chengdu	成都
+Ōsaka	大阪
+Kinshasa	金沙萨
+New Delhi	新德里
+Bengaluru	班加罗尔
+Athens	雅典
+Baghdad	巴格达
+Addis Ababa	亚的斯亚贝巴
+Tehran	德黑兰
+Toronto	多伦多
+Buenos Aires	布宜诺斯艾利斯
+Kabul	喀布尔
+Vienna	维也纳
+Melbourne	墨尔本
+Taipei	台北
+Auckland	奥克兰都会区
+Los Angeles	洛杉矶
+Washington,  D.C.	华盛顿哥伦比亚特区
+London	伦敦
+Istanbul	伊斯坦布尔
+Riyadh	利雅德
+Cape Town	开普敦
+Moscow	莫斯科
+Mexico City	墨西哥城
+Lagos	拉各斯
+Rome	罗马
+Beijing	北京
+Nairobi	内罗毕
+Jakarta	雅加达
+Bogota	波哥大
+Cairo	开罗
+Shanghai	上海
+Tokyo	东京
+Mumbai	孟买
+Paris	巴黎
+Santiago	圣地亚哥
+Kolkata	加尔各答
+Rio de Janeiro	里约热内卢
+São Paulo	圣保罗

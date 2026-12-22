@@ -2600,3 +2600,708 @@ Then pick the potatoes that grow there.	Затем выбери картошку
 A new best!	Новый рекорд!
 That's all five	Это все пять
 {0} of 50,000 points	{0} из 50 000 очков
+Co-op	Вместе
+One potato, together	Одна картошка на всех
+One potato, and everyone peels it. See how many you can finish together in {0}	Одна картошка, и чистят её все. Сколько успеете вместе за {0}?
+Peel one potato together, everyone at once.	Чистите одну картошку вместе, все сразу.
+Find a teammate	Найти напарника
+Finding a teammate	Ищем напарника
+New teammate	Другой напарник
+Go again	Ещё раз
+They want to go again!	Напарник хочет ещё раз!
+You and {0}	Ты и {0}
+Nice work, you two	Отличная работа
+Peeling now	Чистим
+together	вместе
+potato, peeled together	картошка, очищенная вместе
+potatoes, peeled together	картошек, очищенных вместе
+potatoes, peeled together#few	картошки, очищенные вместе
+Your best team yet!	Лучший результат команды!
+The best game of TaterGuessr, out of 50,000 points.	Лучшая игра в TaterGuessr из 50 000 очков.
+Zimbabwe	Зимбабве
+Zambia	Замбия
+Yemen	Йемен
+Vietnam	Вьетнам
+Venezuela	Венесуэла
+Vatican	Ватикан
+Vanuatu	Вануату
+Uzbekistan	Узбекистан
+Uruguay	Уругвай
+Micronesia	Микронезия
+Guam	Гуам
+American Samoa	Американское Самоа
+Puerto Rico	Пуэрто-Рико
+United States	США
+Saint Helena	Остров Святой Елены
+Anguilla	Ангилья
+Bermuda	Бермудские Острова
+Montserrat	Монтсеррат
+Jersey	Джерси
+Guernsey	Гернси
+Isle of Man	остров Мэн
+United Kingdom	Великобритания
+United Arab Emirates	Объединённые Арабские Эмираты
+Ukraine	Украина
+Uganda	Уганда
+Turkmenistan	Туркмения
+Turkey	Турция
+Tunisia	Тунис
+Trinidad and Tobago	Тринидад и Тобаго
+Tonga	Тонга
+Togo	Того
+Timor-Leste	Восточный Тимор
+Thailand	Таиланд
+Tanzania	Танзания
+Tajikistan	Таджикистан
+Taiwan	Тайвань
+Syria	Сирия
+Switzerland	Швейцария
+Sweden	Швеция
+Eswatini	Эсватини
+Suriname	Суринам
+South Sudan	Южный Судан
+Sudan	Судан
+Sri Lanka	Шри-Ланка
+Spain	Испания
+South Korea	Республика Корея
+South Africa	ЮАР
+Somalia	Сомали
+Somaliland	Сомалиленд
+Solomon Islands	Соломоновы Острова
+Slovakia	Словакия
+Slovenia	Словения
+Singapore	Сингапур
+Sierra Leone	Сьерра-Леоне
+Seychelles	Сейшельские Острова
+Serbia	Сербия
+Senegal	Сенегал
+Saudi Arabia	Саудовская Аравия
+São Tomé and Principe	Сан-Томе и Принсипи
+San Marino	Сан-Марино
+Samoa	Самоа
+Saint Lucia	Сент-Люсия
+Rwanda	Руанда
+Russia	Россия
+Romania	Румыния
+Qatar	Катар
+Portugal	Португалия
+Poland	Польша
+Philippines	Филиппины
+Peru	Перу
+Paraguay	Парагвай
+Papua New Guinea	Папуа — Новая Гвинея
+Panama	Панама
+Palau	Палау
+Pakistan	Пакистан
+Oman	Оман
+Norway	Норвегия
+North Korea	КНДР
+Nigeria	Нигерия
+Niger	Нигер
+Nicaragua	Никарагуа
+New Zealand	Новая Зеландия
+Niue	Ниуэ
+Netherlands	Нидерланды
+Aruba	Аруба
+Curaçao	Кюрасао
+Nepal	Непал
+Nauru	Науру
+Namibia	Намибия
+Mozambique	Мозамбик
+Morocco	Марокко
+Western Sahara	Западная Сахара
+Montenegro	Черногория
+Mongolia	Монголия
+Moldova	Молдавия
+Monaco	Монако
+Mexico	Мексика
+Mauritius	Маврикий
+Mauritania	Мавритания
+Malta	Мальта
+Mali	Мали
+Maldives	Мальдивы
+Malaysia	Малайзия
+Malawi	Малави
+Madagascar	Мадагаскар
+North Macedonia	Северная Македония
+Luxembourg	Люксембург
+Lithuania	Литва
+Liechtenstein	Лихтенштейн
+Libya	Ливия
+Liberia	Либерия
+Lesotho	Лесото
+Lebanon	Ливан
+Latvia	Латвия
+Laos	Лаос
+Kyrgyzstan	Киргизия
+Kuwait	Кувейт
+Kosovo	Республика Косово
+Kiribati	Кирибати
+Kenya	Кения
+Kazakhstan	Казахстан
+Jordan	Иордания
+Japan	Япония
+Jamaica	Ямайка
+Italy	Италия
+Israel	Израиль
+Palestine	Палестина
+Ireland	Ирландия
+Iraq	Ирак
+Iran	Иран
+Indonesia	Индонезия
+India	Индия
+Iceland	Исландия
+Hungary	Венгрия
+Honduras	Гондурас
+Haiti	Республика Гаити
+Guyana	Гайана
+Guinea-Bissau	Гвинея-Бисау
+Guinea	Гвинея
+Guatemala	Гватемала
+Grenada	Гренада
+Greece	Греция
+Ghana	Гана
+Germany	Германия
+Georgia	Грузия
+Gambia	Гамбия
+Gabon	Габон
+France	Франция
+St-Martin	Сен-Мартен
+St-Barthélemy	Сен-Бартелеми
+New Caledonia	Новая Каледония
+Åland	Аландские острова
+Finland	Финляндия
+Fiji	Фиджи
+Ethiopia	Эфиопия
+Estonia	Эстония
+Eritrea	Эритрея
+Equatorial Guinea	Экваториальная Гвинея
+El Salvador	Сальвадор
+Egypt	Египет
+Ecuador	Эквадор
+Dominican Republic	Доминиканская Республика
+Dominica	Доминика
+Djibouti	Джибути
+Greenland	Гренландия
+Denmark	Дания
+Czechia	Чехия
+Cyprus	Кипр
+Cuba	Куба
+Croatia	Хорватия
+Côte d'Ivoire	Кот-д’Ивуар
+Costa Rica	Коста-Рика
+DR Congo	Демократическая Республика Конго
+Congo	Республика Конго
+Comoros	Коморы
+Colombia	Колумбия
+China	Китай
+Macao	Макао
+Hong Kong	Гонконг
+Chile	Чили
+Chad	Чад
+Central African Republic	Центральноафриканская Республика
+Cabo Verde	Кабо-Верде
+Canada	Канада
+Cameroon	Камерун
+Cambodia	Камбоджа
+Myanmar	Мьянма
+Burundi	Бурунди
+Burkina Faso	Буркина-Фасо
+Bulgaria	Болгария
+Brunei	Бруней
+Brazil	Бразилия
+Botswana	Ботсвана
+Bosnia and Herzegovina	Босния и Герцеговина
+Bolivia	Боливия
+Bhutan	Бутан
+Benin	Бенин
+Belize	Белиз
+Belgium	Бельгия
+Belarus	Белоруссия
+Barbados	Барбадос
+Bangladesh	Бангладеш
+Bahrain	Бахрейн
+Bahamas	Багамские Острова
+Azerbaijan	Азербайджан
+Austria	Австрия
+Australia	Австралия
+Norfolk Island	Норфолк
+Armenia	Армения
+Argentina	Аргентина
+Angola	Ангола
+Andorra	Андорра
+Algeria	Алжир
+Albania	Албания
+Afghanistan	Афганистан
+Siachen Glacier	Сиачен
+Sint Maarten	Синт-Мартен
+Tuvalu	Тувалу
+Alberta	Альберта
+British Columbia	Британская Колумбия
+Manitoba	Манитоба
+New Brunswick	Нью-Брансуик
+Newfoundland and Labrador	Ньюфаундленд и Лабрадор
+Nova Scotia	Новая Шотландия
+Northwest Territories	Северо-Западные территории
+Nunavut	Нунавут
+Ontario	Онтарио
+Prince Edward Island	Остров Принца Эдуарда
+Québec	Квебек
+Saskatchewan	Саскачеван
+Yukon	Юкон
+Alaska	Аляска
+Alabama	Алабама
+Arkansas	Арканзас
+Arizona	Аризона
+California	Калифорния
+Colorado	Колорадо
+Connecticut	Коннектикут
+Delaware	Делавэр
+Florida	Флорида
+Hawaii	Гавайи
+Iowa	Айова
+Idaho	Айдахо
+Illinois	Иллинойс
+Indiana	Индиана
+Kansas	Канзас
+Kentucky	Кентукки
+Louisiana	Луизиана
+Massachusetts	Массачусетс
+Maryland	Мэриленд
+Maine	Мэн
+Michigan	Мичиган
+Minnesota	Миннесота
+Missouri	Миссури
+Mississippi	Миссисипи
+Montana	Монтана
+North Carolina	Северная Каролина
+North Dakota	Северная Дакота
+Nebraska	Небраска
+New Hampshire	Нью-Гэмпшир
+New Jersey	Нью-Джерси
+New Mexico	Нью-Мексико
+Nevada	Невада
+New York	Нью-Йорк
+Ohio	Огайо
+Oklahoma	Оклахома
+Oregon	Орегон
+Pennsylvania	Пенсильвания
+Rhode Island	Род-Айленд
+South Carolina	Южная Каролина
+South Dakota	Южная Дакота
+Tennessee	Теннесси
+Texas	Техас
+Utah	Юта
+Virginia	Виргиния
+Vermont	Вермонт
+Washington	Вашингтон
+Wisconsin	Висконсин
+West Virginia	Западная Виргиния
+Wyoming	Вайоминг
+Arctic Ocean	Северный Ледовитый океан
+North Atlantic Ocean	Атлантический океан
+North Pacific Ocean	Тихий океан
+South Pacific Ocean	Тихий океан
+Indian Ocean	Индийский океан
+South Atlantic Ocean	Атлантический океан
+Black Sea	Чёрное море
+Philippine Sea	Филиппинское море
+Tasman Sea	Тасманово море
+Bay of Bengal	Бенгальский залив
+South China Sea	Южно-Китайское море
+Arabian Sea	Аравийское море
+Beaufort Sea	Море Бофорта
+Caribbean Sea	Карибское море
+Gulf of Mexico	Мексиканский залив
+Labrador Sea	Море Лабрадор
+Hudson Bay	Гудзонов залив
+Caspian Sea	Каспийское море
+Baffin Bay	Море Баффина
+Gulf of Alaska	Аляскинский залив
+Red Sea	Красное море
+Sea of Okhotsk	Охотское море
+Persian Gulf	Персидский залив
+Mediterranean Sea	Средиземное море
+Coral Sea	Коралловое море
+Sea of Japan	Японское море
+Celebes Sea	Сулавеси
+Sulu Sea	Море Сулу
+Norwegian Sea	Норвежское море
+Greenland Sea	Гренландское море
+Banda Sea	Море Банда
+Bay of Biscay	Бискайский залив
+Mozambique Channel	Мозамбикский пролив
+Gulf of Guinea	Гвинейский залив
+Baltic Sea	Балтийское море
+Barents Sea	Баренцево море
+North Sea	Северное море
+Irish Sea	Ирландское море
+Java Sea	Яванское море
+Andaman Sea	Андаманское море
+Yellow Sea	Жёлтое море
+East China Sea	Восточно-Китайское море
+Chukchi Sea	Чукотское море
+Arafura Sea	Арафурское море
+Timor Sea	Тиморское море
+Gulf of Thailand	Сиамский залив
+Laccadive Sea	Лаккадивское море
+Davis Strait	Пролив Дейвиса
+Kara Sea	Карское море
+Laptev Sea	Море Лаптевых
+Bering Sea	Берингово море
+San Bernardino	Сан-Бернардино
+Bridgeport	Бриджпорт
+Rochester	Рочестер
+Manchester	Манчестер
+International Falls	Интернешнл-Фоллс
+St.  Paul	Сент-Пол
+Billings	Биллингс
+Great Falls	Грейт-Фолс
+Missoula	Мизула
+Minot	Майнот
+Fargo	Фарго
+Hilo	Хило
+Olympia	Олимпия
+Spokane	Спокан
+Vancouver	Ванкувер
+Flagstaff	Флагстафф
+Tucson	Тусон
+Santa Barbara	Санта-Барбара
+Fresno	Фресно
+Eureka	Юрика
+Colorado Springs	Колорадо-Спрингс
+Reno	Рино
+Elko	Элко
+Albuquerque	Альбукерке
+Salem	Сейлем
+Casper	Каспер
+Topeka	Топика
+Kansas City	Канзас-Сити
+Tulsa	Талса
+Sioux Falls	Су-Фолс
+Shreveport	Шривпорт
+Baton Rouge	Батон-Руж
+Ft.  Worth	Форт-Уэрт
+Corpus Christi	Корпус-Кристи
+Austin	Остин
+Amarillo	Амарилло
+El Paso	Эль-Пасо
+Laredo	Ларедо
+Burlington	Бёрлингтон
+Montgomery	Монтгомери
+Tallahassee	Таллахасси
+Orlando	Орландо
+Jacksonville	Джэксонвилл
+Savannah	Саванна
+Columbia	Колумбия
+Indianapolis	Индианаполис
+Wilmington	Уилмингтон
+Knoxville	Ноксвилл
+Richmond	Ричмонд
+Charleston	Чарлстон
+Baltimore	Балтимор
+Syracuse	Сиракьюс
+Augusta	Огаста
+Sault Ste. Marie	Су-Сент-Мари
+Sitka	Ситка
+Birmingham	Бирмингем
+Belfast	Белфаст
+Piura	Пьюра
+Arequipa	Арекипа
+Chimbote	Чимботе
+Pucallpa	Пукальпа
+Iquitos	Икитос
+Huancayo	Уанкайо
+The Hague	Гаага
+Zamboanga	Замбоанга
+Laoag	Лаоаг
+Baguio	Багио
+General Santos	Генерал-Сантос
+Limón	Лимон
+Dresden	Дрезден
+Fukuoka	Фукуока
+Miyazaki	Миядзаки
+Naha	Наха
+Kōchi	Коти
+Nagoya	Нагоя
+Nagano	Нагано
+Kushiro	Кусиро
+Hakodate	Хакодате
+Kyoto	Киото
+Sendai	Сендай
+Sakata	Саката
+Bordeaux	Бордо
+Marseille	Марсель
+Le Havre	Гавр
+St.-Denis	Сен-Дени
+Thompson	Томпсон
+Brandon	Брандон
+Fort Smith	Форт-Смит
+Fort McMurray	Форт-Мак-Мюррей
+Peace River	Пис-Ривер
+Fort St. John	Форт-Сент-Джон
+Iqaluit	Икалуит
+Cambridge Bay	Кеймбридж-Бей
+Kugluktuk	Куглуктук
+Chesterfield Inlet	Честерфилд-Инлет
+Arviat	Арвиат
+Taloyoak	Талойоак
+Igloolik	Иглулик
+Dawson City	Доусон
+Timmins	Тимминс
+North Bay	Норт-Бей
+Kuujjuarapik	Кууджуарапик
+Kuujjuaq	Кууджуак
+Sydney	Сидней
+Labrador City	Лабрадор-Сити
+Helena	Хелена
+Bismarck	Бисмарк
+Boise	Бойсе
+San Jose	Сан-Хосе
+Sacramento	Сакраменто
+Las Vegas	Лас-Вегас
+Santa Fe	Санта-Фе
+Portland	Портленд
+Salt Lake City	Солт-Лейк-Сити
+Cheyenne	Шайенн
+Des Moines	Де-Мойн
+Omaha	Омаха
+Oklahoma City	Оклахома-Сити
+Pierre	Пирр
+San Antonio	Сан-Антонио
+Jackson	Джэксон
+Raleigh	Роли
+Cleveland	Кливленд
+Cincinnati	Цинциннати
+Nashville	Нашвилл
+Memphis	Мемфис
+Norfolk	Норфолк
+Milwaukee	Милуоки
+Buffalo	Буффало
+Pittsburgh	Питтсбург
+Kodiak	Кадьяк
+Cold Bay	Колд-Бей
+Bethel	Бетел
+Point Hope	Пойнт-Хоуп
+Utqiaġvik	Барроу
+Nome	Ном
+Valdez	Валдиз
+Juneau	Джуно
+Fairbanks	Фэрбанкс
+Prudhoe Bay	Прадхо-Бей
+Glasgow	Глазго
+Cusco	Куско
+Tacna	Такна
+Trujillo	Трухильо
+Ica	Ика
+Cebu	Себу
+Iloilo	Илоило
+Davao	Давао
+Vilnius	Вильнюс
+Riga	Рига
+Lyon	Лион
+San José	Сан-Хосе
+Tallinn	Таллин
+Nagasaki	Нагасаки
+Cayenne	Кайенна
+Winnipeg	Виннипег
+Churchill	Черчилл
+Regina	Реджайна
+Saskatoon	Саскатун
+Calgary	Калгари
+Prince Rupert	Принс-Руперт
+Victoria	Виктория
+Arctic Bay	Арктик-Бей
+Resolute	Резольют
+Naujaat	Репалс-Бей
+Yellowknife	Йеллоунайф
+Fort Good Hope	Форт-Гуд-Хоп
+Whitehorse	Уайтхорс
+Ottawa	Оттава
+Fort Severn	Форт-Северн
+Thunder Bay	Тандер-Бей
+Halifax	Галифакс
+St. John's	Сент-Джонс
+Nain	Нейн
+Charlottetown	Шарлоттаун
+Shenzhen	Шэньчжэнь
+Zibo	Цзыбо
+Minneapolis	Миннеаполис
+Honolulu	Гонолулу
+Seattle	Сиэтл
+Phoenix	Финикс
+San Diego	Сан-Диего
+St. Louis	Сент-Луис
+New Orleans	Новый Орлеан
+Dallas	Даллас
+Maracaibo	Маракайбо
+Boston	Бостон
+Tampa	Тампа
+Philadelphia	Филадельфия
+Detroit	Детройт
+Anchorage	Анкоридж
+Hanoi	Ханой
+Ho Chi Minh City	Хошимин
+Ankara	Анкара
+Budapest	Будапешт
+Sanaa	Сана
+Barcelona	Барселона
+Bucharest	Бухарест
+Aleppo	Алеппо
+Damascus	Дамаск
+Zürich	Цюрих
+Lisbon	Лиссабон
+Khartoum	Хартум
+Jeddah	Джидда
+Makkah	Мекка
+Oslo	Осло
+Lahore	Лахор
+Karachi	Карачи
+Durban	Дурбан
+St.  Petersburg	Санкт-Петербург
+Guadalajara	Гвадалахара
+Puebla	Пуэбла-де-Сарагоса
+Kano	Кано
+Warsaw	Варшава
+Pyongyang	Пхеньян
+Dar es Salaam	Дар-эс-Салам
+Medan	Медан
+Dublin	Дублин
+Monrovia	Монровия
+Naples	Неаполь
+Milan	Милан
+Kuala Lumpur	Куала-Лумпур
+Lanzhou	Ланьчжоу
+Nanning	Наньнин
+Guiyang	Гуйян
+Chongqing	Чунцин
+Fuzhou	Фучжоу
+Guangzhou	Гуанчжоу
+Dongguan	Дунгуань
+Bandung	Бандунг
+Surabaya	Сурабая
+Guayaquil	Гуаякиль
+Medellín	Медельин
+Cali	Кали
+Havana	Гавана
+Alexandria	Александрия
+Frankfurt	Франкфурт-на-Майне
+Hamburg	Гамбург
+Munich	Мюнхен
+Prague	Прага
+Kuwait City	Эль-Кувейт
+Xian	Сиань
+Taiyuan	Тайюань
+Wuhan	Ухань
+Changsha	Чанша
+Kunming	Куньмин
+Zhengzhou	Чжэнчжоу
+Shenyeng	Шэньян
+Jinan	Цзинань
+Tianjin	Тяньцзинь
+Nanchang	Наньчан
+Nanjing	Нанкин
+Hangzhou	Ханчжоу
+Hiroshima	Хиросима
+Changchun	Чанчунь
+Baotou	Баотоу
+Harbin	Харбин
+Sapporo	Саппоро
+Santo Domingo	Санто-Доминго
+Accra	Аккра
+Delhi	Дели
+Hyderabad	Хайдарабад
+Pune	Пуна
+Nagpur	Нагпур
+Tripoli	Триполи
+Tel Aviv	Тель-Авив
+Helsinki	Хельсинки
+Mashhad	Мешхед
+Jaipur	Джайпур
+Kanpur	Канпур
+Patna	Патна
+Chennai	Ченнаи
+Ahmedabad	Ахмадабад
+Surat	Сурат
+København	Копенгаген
+Abidjan	Абиджан
+Belém	Белен
+Brasília	Бразилиа
+Porto Alegre	Порту-Алегри
+Curitiba	Куритиба
+Fortaleza	Форталеза
+Salvador	Салвадор
+Edmonton	Эдмонтон
+Montréal	Монреаль
+Goiânia	Гояния
+Recife	Ресифи
+Brussels	Брюссель
+Dhaka	Дакка
+Luanda	Луанда
+Algiers	Алжир
+Chattogram	Читтагонг
+Perth	Перт
+Yangon	Янгон
+San Francisco	Сан-Франциско
+Denver	Денвер
+Houston	Хьюстон
+Miami	Майами
+Atlanta	Атланта
+Chicago	Чикаго
+Caracas	Каракас
+Kyiv	Киев
+Dubai	Дубай
+Tashkent	Ташкент
+Madrid	Мадрид
+Geneva	Женева
+Stockholm	Стокгольм
+Bangkok	Бангкок
+Lima	Лима
+Dakar	Дакар
+Johannesburg	Йоханнесбург
+Amsterdam	Амстердам
+Casablanca	Касабланка
+Seoul	Сеул
+Manila	Манила
+Monterrey	Монтеррей
+Berlin	Берлин
+Ürümqi	Урумчи
+Chengdu	Чэнду
+Ōsaka	Осака
+Kinshasa	Киншаса
+New Delhi	Нью-Дели
+Bengaluru	Бангалор
+Athens	Афины
+Baghdad	Багдад
+Addis Ababa	Аддис-Абеба
+Tehran	Тегеран
+Toronto	Торонто
+Buenos Aires	Буэнос-Айрес
+Kabul	Кабул
+Vienna	Вена
+Melbourne	Мельбурн
+Taipei	Тайбэй
+Auckland	Окленд
+Los Angeles	Лос-Анджелес
+Washington,  D.C.	Вашингтон
+London	Лондон
+Istanbul	Стамбул
+Riyadh	Эр-Рияд
+Cape Town	Кейптаун
+Moscow	Москва
+Mexico City	Мехико
+Lagos	Лагос
+Rome	Рим
+Beijing	Пекин
+Nairobi	Найроби
+Jakarta	Джакарта
+Bogota	Богота
+Cairo	Каир
+Shanghai	Шанхай
+Tokyo	Токио
+Mumbai	Мумбаи
+Paris	Париж
+Santiago	Сантьяго
+Kolkata	Калькутта
+Rio de Janeiro	Рио-де-Жанейро
+São Paulo	Сан-Паулу

@@ -2571,3 +2571,329 @@ Then pick the potatoes that grow there.	Sonra orada yetişen patatesleri seç.
 A new best!	Yeni rekor!
 That's all five	Beşi de bu kadar
 {0} of 50,000 points	50.000 puandan {0}
+Co-op	Birlikte
+One potato, together	Tek patates, hep birlikte
+One potato, and everyone peels it. See how many you can finish together in {0}	Tek patates, herkes soyuyor. {0} içinde birlikte kaç tane bitirebilirsiniz?
+Peel one potato together, everyone at once.	Tek bir patatesi hep birlikte aynı anda soyun.
+Find a teammate	Takım arkadaşı bul
+Finding a teammate	Takım arkadaşı aranıyor
+New teammate	Yeni arkadaş
+Go again	Tekrar
+They want to go again!	Arkadaşın tekrar oynamak istiyor!
+You and {0}	Sen ve {0}
+Nice work, you two	İkinize de aferin
+Peeling now	Şimdi soyuluyor
+together	birlikte
+potato, peeled together	patates birlikte soyuldu
+potatoes, peeled together	patates birlikte soyuldu
+potatoes, peeled together#few	patates birlikte soyuldu
+Your best team yet!	Şimdiye kadarki en iyi takımın!
+The best game of TaterGuessr, out of 50,000 points.	En iyi TaterGuessr oyunu, 50.000 puan üzerinden.
+Zimbabwe	Zimbabve
+Zambia	Zambiya
+Vatican	Vatikan
+Uzbekistan	Özbekistan
+Micronesia	Mikronezya
+American Samoa	Amerikan Samoası
+Puerto Rico	Porto Riko
+United States	Amerika Birleşik Devletleri
+Isle of Man	Man Adası
+United Kingdom	Birleşik Krallık
+United Arab Emirates	Birleşik Arap Emirlikleri
+Ukraine	Ukrayna
+Turkmenistan	Türkmenistan
+Turkey	Türkiye
+Tunisia	Tunus
+Trinidad and Tobago	Trinidad ve Tobago
+Timor-Leste	Doğu Timor
+Thailand	Tayland
+Tanzania	Tanzanya
+Tajikistan	Tacikistan
+Taiwan	Tayvan
+Syria	Suriye
+Switzerland	İsviçre
+Sweden	İsveç
+Eswatini	Esvatini
+Suriname	Surinam
+South Sudan	Güney Sudan
+Spain	İspanya
+South Korea	Güney Kore
+South Africa	Güney Afrika Cumhuriyeti
+Somalia	Somali
+Solomon Islands	Solomon Adaları
+Slovakia	Slovakya
+Slovenia	Slovenya
+Singapore	Singapur
+Seychelles	Seyşeller
+Serbia	Sırbistan
+Saudi Arabia	Suudi Arabistan
+São Tomé and Principe	São Tomé ve Príncipe
+Rwanda	Ruanda
+Russia	Rusya
+Romania	Romanya
+Qatar	Katar
+Portugal	Portekiz
+Poland	Polonya
+Philippines	Filipinler
+Papua New Guinea	Papua Yeni Gine
+Oman	Umman
+Norway	Norveç
+North Korea	Kuzey Kore
+Nigeria	Nijerya
+Niger	Nijer
+Nicaragua	Nikaragua
+New Zealand	Yeni Zelanda
+Netherlands	Hollanda
+Namibia	Namibya
+Mozambique	Mozambik
+Morocco	Fas
+Western Sahara	Batı Sahra
+Montenegro	Karadağ
+Mongolia	Moğolistan
+Monaco	Monako
+Mexico	Meksika
+Mauritania	Moritanya
+Maldives	Maldivler
+Malaysia	Malezya
+Malawi	Malavi
+Madagascar	Madagaskar
+North Macedonia	Kuzey Makedonya
+Luxembourg	Lüksemburg
+Lithuania	Litvanya
+Liechtenstein	Lihtenştayn
+Liberia	Liberya
+Lebanon	Lübnan
+Latvia	Letonya
+Kyrgyzstan	Kırgızistan
+Kuwait	Kuveyt
+Kosovo	Kosova
+Kazakhstan	Kazakistan
+Jordan	Ürdün
+Japan	Japonya
+Jamaica	Jamaika
+Italy	İtalya
+Israel	İsrail
+Palestine	Filistin
+Ireland	İrlanda
+Iraq	Irak
+Iran	İran
+Indonesia	Endonezya
+India	Hindistan
+Iceland	İzlanda
+Hungary	Macaristan
+Guinea-Bissau	Gine-Bissau
+Guinea	Gine
+Greece	Yunanistan
+Ghana	Gana
+Germany	Almanya
+Georgia	Gürcistan
+Gambia	Gambiya
+France	Fransa
+St-Martin	Saint Martin
+St-Barthélemy	Saint Barthélemy
+New Caledonia	Yeni Kaledonya
+Finland	Finlandiya
+Ethiopia	Etiyopya
+Estonia	Estonya
+Eritrea	Eritre
+Equatorial Guinea	Ekvator Ginesi
+Egypt	Mısır
+Ecuador	Ekvador
+Dominican Republic	Dominik Cumhuriyeti
+Dominica	Dominika
+Djibouti	Cibuti
+Greenland	Grönland
+Denmark	Danimarka
+Czechia	Çek Cumhuriyeti
+Cyprus	Kıbrıs Cumhuriyeti
+Cuba	Küba
+Croatia	Hırvatistan
+Côte d'Ivoire	Fildişi Sahili
+Costa Rica	Kosta Rika
+DR Congo	Demokratik Kongo Cumhuriyeti
+Congo	Kongo Cumhuriyeti
+Comoros	Komorlar
+Colombia	Kolombiya
+China	Çin
+Macao	Makao
+Chile	Şili
+Chad	Çad
+Central African Republic	Orta Afrika Cumhuriyeti
+Cabo Verde	Yeşil Burun Adaları
+Canada	Kanada
+Cameroon	Kamerun
+Cambodia	Kamboçya
+Bulgaria	Bulgaristan
+Brazil	Brezilya
+Botswana	Botsvana
+Bosnia and Herzegovina	Bosna-Hersek
+Bolivia	Bolivya
+Belgium	Belçika
+Belarus	Beyaz Rusya
+Bangladesh	Bangladeş
+Bahrain	Bahreyn
+Bahamas	Bahamalar
+Azerbaijan	Azerbaycan
+Austria	Avusturya
+Australia	Avustralya
+Norfolk Island	Norfolk Adası
+Armenia	Ermenistan
+Argentina	Arjantin
+Algeria	Cezayir
+Albania	Arnavutluk
+Afghanistan	Afganistan
+Siachen Glacier	Siachen Buzulu
+British Columbia	Britanya Kolumbiyası
+Newfoundland and Labrador	Newfoundland ve Labrador
+Nova Scotia	Yeni İskoçya
+Northwest Territories	Kuzeybatı Toprakları
+Prince Edward Island	Prens Edward Adası
+California	Kaliforniya
+North Carolina	Kuzey Karolina
+North Dakota	Kuzey Dakota
+Pennsylvania	Pensilvanya
+South Carolina	Güney Karolina
+South Dakota	Güney Dakota
+Texas	Teksas
+Virginia	Virjinya
+Washington	Vaşington
+West Virginia	Batı Virginia
+Arctic Ocean	Arktik Okyanusu
+North Atlantic Ocean	Atlas Okyanusu
+North Pacific Ocean	Büyük Okyanus
+South Pacific Ocean	Büyük Okyanus
+Indian Ocean	Hint Okyanusu
+South Atlantic Ocean	Atlas Okyanusu
+Black Sea	Karadeniz
+Philippine Sea	Filipin Denizi
+Tasman Sea	Tasman Denizi
+Bay of Bengal	Bengal Körfezi
+South China Sea	Güney Çin Denizi
+Arabian Sea	Umman Denizi
+Beaufort Sea	Beaufort Denizi
+Caribbean Sea	Karayip Denizi
+Gulf of Mexico	Meksika Körfezi
+Labrador Sea	Labrador Denizi
+Hudson Bay	Hudson Körfezi
+Caspian Sea	Hazar Denizi
+Baffin Bay	Baffin Körfezi
+Gulf of Alaska	Alaska Körfezi
+Red Sea	Kızıldeniz
+Sea of Okhotsk	Ohotsk Denizi
+Persian Gulf	Basra Körfezi
+Mediterranean Sea	Akdeniz
+Coral Sea	Mercan Denizi
+Sea of Japan	Japon Denizi
+Celebes Sea	Celebes Denizi
+Sulu Sea	Sulu Denizi
+Norwegian Sea	Norveç Denizi
+Greenland Sea	Grönland Denizi
+Banda Sea	Banda Denizi
+Bay of Biscay	Biskay Körfezi
+Mozambique Channel	Mozambik Kanalı
+Gulf of Guinea	Gine Körfezi
+Baltic Sea	Baltık Denizi
+Barents Sea	Barents Denizi
+North Sea	Kuzey Denizi
+Irish Sea	İrlanda Denizi
+Java Sea	Cava Denizi
+Andaman Sea	Andaman Denizi
+Yellow Sea	Sarıdeniz
+East China Sea	Doğu Çin Denizi
+Chukchi Sea	Çukçi Denizi
+Arafura Sea	Arafura Denizi
+Timor Sea	Timor Denizi
+Gulf of Thailand	Tayland Körfezi
+Laccadive Sea	Laccadive Denizi
+Davis Strait	Davis Boğazı
+Kara Sea	Kara Denizi
+Laptev Sea	Laptev Denizi
+Bering Sea	Bering Denizi
+St.  Paul	St. Paul
+Ft.  Worth	Fort Worth
+The Hague	Lahey
+Zamboanga	Zamboanga City
+Limón	Limon
+Marseille	Marsilya
+St.-Denis	Saint-Denis
+Igloolik	İglulik
+Utqiaġvik	Barrow
+Cebu	Cebu City
+Iloilo	Iloilo City
+Davao	Davao City
+Nagasaki	Nagazaki
+Ho Chi Minh City	Ho Chi Minh Kenti
+Budapest	Budapeşte
+Sanaa	San'a
+Barcelona	Barselona
+Bucharest	Bükreș
+Aleppo	Halep
+Damascus	Şam
+Zürich	Zürih
+Lisbon	Lizbon
+Khartoum	Hartum
+Jeddah	Cidde
+Makkah	Mekke
+Lahore	Lahor
+Karachi	Karaçi
+St.  Petersburg	Sankt Petersburg
+Warsaw	Varşova
+Dar es Salaam	Darüsselam
+Naples	Napoli
+Milan	Milano
+Chongqing	Çongçing
+Medellín	Medellin
+Cali	Santiago de Cali
+Alexandria	İskenderiye
+Munich	Münih
+Prague	Prag
+Kuwait City	Kuveyt
+Xian	Xi'an
+Wuhan	Vuhan
+Zhengzhou	Çengçou
+Shenyeng	Shenyang
+Tianjin	Tientsin
+Nanjing	Nankin
+Hiroshima	Hiroşima
+Changchun	Çangçun
+Accra	Akra
+Hyderabad	Haydarabad
+Tripoli	Trablus
+Mashhad	Meşhed
+København	Kopenhag
+Montréal	Montreal
+Brussels	Brüksel
+Dhaka	Dakka
+Algiers	Cezayir
+Chattogram	Chittagong
+Chicago	Şikago
+Kyiv	Kiev
+Tashkent	Taşkent
+Geneva	Cenevre
+Casablanca	Kazablanka
+Seoul	Seul
+Ürümqi	Urumçi
+Chengdu	Çengdu
+Ōsaka	Osaka
+Kinshasa	Kinşasa
+New Delhi	Yeni Delhi
+Bengaluru	Bangalore
+Athens	Atina
+Baghdad	Bağdat
+Tehran	Tahran
+Kabul	Kâbil
+Vienna	Viyana
+Washington,  D.C.	Washington
+London	Londra
+Istanbul	İstanbul
+Riyadh	Riyad
+Cape Town	Kap Şehri
+Moscow	Moskova
+Mexico City	Meksiko
+Rome	Roma
+Beijing	Pekin
+Jakarta	Cakarta
+Bogota	Bogotá
+Cairo	Kahire
+Shanghai	Şanghay
+Kolkata	Kalküta

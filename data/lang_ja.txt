@@ -2571,3 +2571,708 @@ Then pick the potatoes that grow there.	そこで育つじゃがいもを選ぼ�
 A new best!	新記録！
 That's all five	5か所おしまい
 {0} of 50,000 points	50,000点中{0}点
+Co-op	協力
+One potato, together	1つをみんなで
+One potato, and everyone peels it. See how many you can finish together in {0}	1つのじゃがいもを全員でむこう。{0}で何個むけるかな
+Peel one potato together, everyone at once.	1つのじゃがいもをみんなで同時にむこう。
+Find a teammate	仲間をさがす
+Finding a teammate	仲間をさがしています
+New teammate	別の仲間
+Go again	もう一回
+They want to go again!	相手はもう一回やりたいようです！
+You and {0}	あなたと{0}
+Nice work, you two	ナイスチームワーク
+Peeling now	いま皮むき中
+together	個（みんなで）
+potato, peeled together	個をみんなでむきました
+potatoes, peeled together	個をみんなでむきました
+potatoes, peeled together#few	個をみんなでむきました
+Your best team yet!	チーム新記録！
+The best game of TaterGuessr, out of 50,000 points.	TaterGuessrのベストスコア（50,000点満点）。
+Zimbabwe	ジンバブエ
+Zambia	ザンビア
+Yemen	イエメン
+Vietnam	ベトナム
+Venezuela	ベネズエラ
+Vatican	バチカン
+Vanuatu	バヌアツ
+Uzbekistan	ウズベキスタン
+Uruguay	ウルグアイ
+Micronesia	ミクロネシア連邦
+Guam	グアム
+American Samoa	アメリカ領サモア
+Puerto Rico	プエルトリコ
+United States	アメリカ
+Saint Helena	セントヘレナ
+Anguilla	アンギラ
+Bermuda	バミューダ諸島
+Montserrat	モントセラト
+Jersey	ジャージー
+Guernsey	ガーンジー
+Isle of Man	マン島
+United Kingdom	イギリス
+United Arab Emirates	アラブ首長国連邦
+Ukraine	ウクライナ
+Uganda	ウガンダ
+Turkmenistan	トルクメニスタン
+Turkey	トルコ
+Tunisia	チュニジア
+Trinidad and Tobago	トリニダード・トバゴ
+Tonga	トンガ
+Togo	トーゴ
+Timor-Leste	東ティモール
+Thailand	タイ王国
+Tanzania	タンザニア
+Tajikistan	タジキスタン
+Taiwan	台湾
+Syria	シリア
+Switzerland	スイス
+Sweden	スウェーデン
+Eswatini	エスワティニ
+Suriname	スリナム
+South Sudan	南スーダン
+Sudan	スーダン
+Sri Lanka	スリランカ
+Spain	スペイン
+South Korea	韓国
+South Africa	南アフリカ共和国
+Somalia	ソマリア
+Somaliland	ソマリランド
+Solomon Islands	ソロモン諸島
+Slovakia	スロバキア
+Slovenia	スロベニア
+Singapore	シンガポール
+Sierra Leone	シエラレオネ
+Seychelles	セーシェル
+Serbia	セルビア
+Senegal	セネガル
+Saudi Arabia	サウジアラビア
+São Tomé and Principe	サントメ・プリンシペ
+San Marino	サンマリノ
+Samoa	サモア
+Saint Lucia	セントルシア
+Rwanda	ルワンダ
+Russia	ロシア
+Romania	ルーマニア
+Qatar	カタール
+Portugal	ポルトガル
+Poland	ポーランド
+Philippines	フィリピン
+Peru	ペルー
+Paraguay	パラグアイ
+Papua New Guinea	パプアニューギニア
+Panama	パナマ
+Palau	パラオ
+Pakistan	パキスタン
+Oman	オマーン
+Norway	ノルウェー
+North Korea	北朝鮮
+Nigeria	ナイジェリア
+Niger	ニジェール
+Nicaragua	ニカラグア
+New Zealand	ニュージーランド
+Niue	ニウエ
+Netherlands	オランダ
+Aruba	アルバ
+Curaçao	キュラソー
+Nepal	ネパール
+Nauru	ナウル
+Namibia	ナミビア
+Mozambique	モザンビーク
+Morocco	モロッコ
+Western Sahara	西サハラ
+Montenegro	モンテネグロ
+Mongolia	モンゴル
+Moldova	モルドバ
+Monaco	モナコ
+Mexico	メキシコ
+Mauritius	モーリシャス
+Mauritania	モーリタニア
+Malta	マルタ
+Mali	マリ共和国
+Maldives	モルディブ
+Malaysia	マレーシア
+Malawi	マラウイ
+Madagascar	マダガスカル
+North Macedonia	北マケドニア
+Luxembourg	ルクセンブルク
+Lithuania	リトアニア
+Liechtenstein	リヒテンシュタイン
+Libya	リビア
+Liberia	リベリア
+Lesotho	レソト
+Lebanon	レバノン
+Latvia	ラトビア
+Laos	ラオス
+Kyrgyzstan	キルギス
+Kuwait	クウェート
+Kosovo	コソボ共和国
+Kiribati	キリバス
+Kenya	ケニア
+Kazakhstan	カザフスタン
+Jordan	ヨルダン
+Japan	日本
+Jamaica	ジャマイカ
+Italy	イタリア
+Israel	イスラエル
+Palestine	パレスチナ
+Ireland	アイルランド
+Iraq	イラク
+Iran	イラン
+Indonesia	インドネシア
+India	インド
+Iceland	アイスランド
+Hungary	ハンガリー
+Honduras	ホンジュラス
+Haiti	ハイチ
+Guyana	ガイアナ
+Guinea-Bissau	ギニアビサウ
+Guinea	ギニア
+Guatemala	グアテマラ
+Grenada	グレナダ
+Greece	ギリシャ
+Ghana	ガーナ
+Germany	ドイツ
+Georgia	ジョージア
+Gambia	ガンビア
+Gabon	ガボン
+France	フランス
+St-Martin	サン・マルタン
+St-Barthélemy	サン・バルテルミー島
+New Caledonia	ニューカレドニア
+Åland	オーランド諸島
+Finland	フィンランド
+Fiji	フィジー
+Ethiopia	エチオピア
+Estonia	エストニア
+Eritrea	エリトリア
+Equatorial Guinea	赤道ギニア
+El Salvador	エルサルバドル
+Egypt	エジプト
+Ecuador	エクアドル
+Dominican Republic	ドミニカ共和国
+Dominica	ドミニカ国
+Djibouti	ジブチ
+Greenland	グリーンランド
+Denmark	デンマーク
+Czechia	チェコ
+Cyprus	キプロス
+Cuba	キューバ
+Croatia	クロアチア
+Côte d'Ivoire	コートジボワール
+Costa Rica	コスタリカ
+DR Congo	コンゴ民主共和国
+Congo	コンゴ共和国
+Comoros	コモロ
+Colombia	コロンビア
+China	中国
+Macao	マカオ
+Hong Kong	香港
+Chile	チリ
+Chad	チャド
+Central African Republic	中央アフリカ共和国
+Cabo Verde	カーボベルデ
+Canada	カナダ
+Cameroon	カメルーン
+Cambodia	カンボジア
+Myanmar	ミャンマー
+Burundi	ブルンジ
+Burkina Faso	ブルキナファソ
+Bulgaria	ブルガリア
+Brunei	ブルネイ
+Brazil	ブラジル
+Botswana	ボツワナ
+Bosnia and Herzegovina	ボスニア・ヘルツェゴビナ
+Bolivia	ボリビア
+Bhutan	ブータン
+Benin	ベナン
+Belize	ベリーズ
+Belgium	ベルギー
+Belarus	ベラルーシ
+Barbados	バルバドス
+Bangladesh	バングラデシュ
+Bahrain	バーレーン
+Bahamas	バハマ
+Azerbaijan	アゼルバイジャン
+Austria	オーストリア
+Australia	オーストラリア
+Norfolk Island	ノーフォーク島
+Armenia	アルメニア
+Argentina	アルゼンチン
+Angola	アンゴラ
+Andorra	アンドラ
+Algeria	アルジェリア
+Albania	アルバニア
+Afghanistan	アフガニスタン
+Siachen Glacier	シアチェン氷河
+Sint Maarten	シント・マールテン
+Tuvalu	ツバル
+Alberta	アルバータ州
+British Columbia	ブリティッシュコロンビア州
+Manitoba	マニトバ州
+New Brunswick	ニュー・ブランズウィック州
+Newfoundland and Labrador	ニューファンドランド・ラブラドール州
+Nova Scotia	ノバスコシア州
+Northwest Territories	ノースウエスト準州
+Nunavut	ヌナブト準州
+Ontario	オンタリオ州
+Prince Edward Island	プリンスエドワードアイランド州
+Québec	ケベック州
+Saskatchewan	サスカチュワン州
+Yukon	ユーコン準州
+Alaska	アラスカ州
+Alabama	アラバマ州
+Arkansas	アーカンソー州
+Arizona	アリゾナ州
+California	カリフォルニア州
+Colorado	コロラド州
+Connecticut	コネチカット州
+Delaware	デラウェア州
+Florida	フロリダ州
+Hawaii	ハワイ州
+Iowa	アイオワ州
+Idaho	アイダホ州
+Illinois	イリノイ州
+Indiana	インディアナ州
+Kansas	カンザス州
+Kentucky	ケンタッキー州
+Louisiana	ルイジアナ州
+Massachusetts	マサチューセッツ州
+Maryland	メリーランド州
+Maine	メイン州
+Michigan	ミシガン州
+Minnesota	ミネソタ州
+Missouri	ミズーリ州
+Mississippi	ミシシッピ州
+Montana	モンタナ州
+North Carolina	ノースカロライナ州
+North Dakota	ノースダコタ州
+Nebraska	ネブラスカ州
+New Hampshire	ニューハンプシャー州
+New Jersey	ニュージャージー州
+New Mexico	ニューメキシコ州
+Nevada	ネバダ州
+New York	ニューヨーク州
+Ohio	オハイオ州
+Oklahoma	オクラホマ州
+Oregon	オレゴン州
+Pennsylvania	ペンシルベニア州
+Rhode Island	ロードアイランド州
+South Carolina	サウスカロライナ州
+South Dakota	サウスダコタ州
+Tennessee	テネシー州
+Texas	テキサス州
+Utah	ユタ州
+Virginia	バージニア州
+Vermont	バーモント州
+Washington	ワシントン州
+Wisconsin	ウィスコンシン州
+West Virginia	ウェストバージニア州
+Wyoming	ワイオミング州
+Arctic Ocean	北極海
+North Atlantic Ocean	大西洋
+North Pacific Ocean	太平洋
+South Pacific Ocean	太平洋
+Indian Ocean	インド洋
+South Atlantic Ocean	大西洋
+Black Sea	黒海
+Philippine Sea	フィリピン海
+Tasman Sea	タスマン海
+Bay of Bengal	ベンガル湾
+South China Sea	南シナ海
+Arabian Sea	アラビア海
+Beaufort Sea	ボーフォート海
+Caribbean Sea	カリブ海
+Gulf of Mexico	メキシコ湾
+Labrador Sea	ラブラドル海
+Hudson Bay	ハドソン湾
+Caspian Sea	カスピ海
+Baffin Bay	バフィン湾
+Gulf of Alaska	アラスカ湾
+Red Sea	紅海
+Sea of Okhotsk	オホーツク海
+Persian Gulf	ペルシア湾
+Mediterranean Sea	地中海
+Coral Sea	珊瑚海
+Sea of Japan	日本海
+Celebes Sea	セレベス海
+Sulu Sea	スールー海
+Norwegian Sea	ノルウェー海
+Greenland Sea	グリーンランド海
+Banda Sea	バンダ海
+Bay of Biscay	ビスケー湾
+Mozambique Channel	モザンビーク海峡
+Gulf of Guinea	ギニア湾
+Baltic Sea	バルト海
+Barents Sea	バレンツ海
+North Sea	北海
+Irish Sea	アイリッシュ海
+Java Sea	ジャワ海
+Andaman Sea	アンダマン海
+Yellow Sea	黄海
+East China Sea	東シナ海
+Chukchi Sea	チュクチ海
+Arafura Sea	アラフラ海
+Timor Sea	ティモール海
+Gulf of Thailand	タイランド湾
+Laccadive Sea	ラッカディブ海
+Davis Strait	デービス海峡
+Kara Sea	カラ海
+Laptev Sea	ラプテフ海
+Bering Sea	ベーリング海
+San Bernardino	サン・バーナーディーノ
+Bridgeport	ブリッジポート
+Rochester	ロチェスター
+Manchester	マンチェスター
+International Falls	インターナショナルフォールズ
+St.  Paul	セイント・ポール
+Billings	ビリングス
+Great Falls	グレートフォールズ
+Missoula	ミズーラ
+Minot	マイノット
+Fargo	ファーゴ
+Hilo	ヒロ
+Olympia	オリンピア
+Spokane	スポケーン
+Vancouver	バンクーバー
+Flagstaff	フラッグスタッフ
+Tucson	トゥーソン
+Santa Barbara	サンタ・バーバラ
+Fresno	フレズノ
+Eureka	ユーレカ
+Colorado Springs	コロラドスプリングス
+Reno	リノ
+Elko	エルコ
+Albuquerque	アルバカーキ
+Salem	セイラム
+Casper	キャスパー
+Topeka	トピカ
+Kansas City	カンザスシティ
+Tulsa	タルサ
+Sioux Falls	スーフォールズ
+Shreveport	シュリーブポート
+Baton Rouge	バトンルージュ
+Ft.  Worth	フォートワース
+Corpus Christi	コーパスクリスティ
+Austin	オースティン
+Amarillo	アマリロ
+El Paso	エル・パソ
+Laredo	ラレド
+Burlington	バーリントン
+Montgomery	モンゴメリー
+Tallahassee	タラハシー
+Orlando	オーランド
+Jacksonville	ジャクソンビル
+Savannah	サヴァンナ
+Columbia	コロンビア
+Indianapolis	インディアナポリス
+Wilmington	ウィルミントン
+Knoxville	ノックスビル
+Richmond	リッチモンド
+Charleston	チャールストン
+Baltimore	ボルチモア
+Syracuse	シラキュース
+Augusta	オーガスタ
+Sault Ste. Marie	スーセントマリー
+Sitka	シトカ
+Birmingham	バーミンガム
+Belfast	ベルファスト
+Piura	ピウラ
+Arequipa	アレキパ
+Chimbote	チンボテ
+Pucallpa	プカルバ
+Iquitos	イキトス
+Huancayo	ワンカヨ
+The Hague	ハーグ
+Zamboanga	サンボアンガ
+Laoag	ラオアグ
+Baguio	バギオ
+General Santos	ジェネラル・サントス
+Limón	リモン
+Dresden	ドレスデン
+Fukuoka	福岡市
+Miyazaki	宮崎市
+Naha	那覇市
+Kōchi	高知市
+Nagoya	名古屋市
+Nagano	長野市
+Kushiro	釧路市
+Hakodate	函館市
+Kyoto	京都市
+Sendai	仙台市
+Sakata	酒田市
+Bordeaux	ボルドー
+Marseille	マルセイユ
+Le Havre	ル・アーヴル
+St.-Denis	サン＝ドニ
+Thompson	トンプソン
+Brandon	ブランドン
+Fort Smith	フォートスミス
+Fort McMurray	フォートマクマレー
+Peace River	ピース・リバー
+Fort St. John	フォート・セント・ジョン
+Iqaluit	イカルイト
+Cambridge Bay	ケンブリッジ・ベイ
+Kugluktuk	クグルクトゥク
+Chesterfield Inlet	チェスターフィールド・インレット
+Arviat	アルビアト
+Taloyoak	タロヨーク
+Igloolik	イグルーリク
+Dawson City	ドーソン・シティ
+Timmins	ティミンズ
+North Bay	ノースベイ
+Kuujjuarapik	クージュアラピク
+Kuujjuaq	クージュアク
+Sydney	シドニー
+Labrador City	ラブラドール・シティ
+Helena	ヘレナ
+Bismarck	ビスマーク
+Boise	ボイシ
+San Jose	サンノゼ
+Sacramento	サクラメント
+Las Vegas	ラスベガス
+Santa Fe	サンタフェ
+Portland	ポートランド
+Salt Lake City	ソルトレイクシティ
+Cheyenne	シャイアン
+Des Moines	デモイン
+Omaha	オマハ
+Oklahoma City	オクラホマシティ
+Pierre	ピア
+San Antonio	サン・アントニオ
+Jackson	ジャクソン
+Raleigh	ローリー
+Cleveland	クリーヴランド
+Cincinnati	シンシナティ
+Nashville	ナッシュビル
+Memphis	メンフィス
+Norfolk	ノーフォーク
+Milwaukee	ミルウォーキー
+Buffalo	バッファロー
+Pittsburgh	ピッツバーグ
+Kodiak	コディアック
+Cold Bay	コールドベイ
+Bethel	ベセル
+Point Hope	ポイントホープ
+Utqiaġvik	バロー
+Nome	ノーム
+Valdez	バルディーズ
+Juneau	ジュノー
+Fairbanks	フェアバンクス
+Prudhoe Bay	プルードー湾
+Glasgow	グラスゴー
+Cusco	クスコ
+Tacna	タクナ
+Trujillo	トルヒーリョ
+Ica	イカ
+Cebu	セブ市
+Iloilo	イロイロ
+Davao	ダバオ
+Vilnius	ヴィリニュス
+Riga	リガ
+Lyon	リヨン
+San José	サンホセ
+Tallinn	タリン
+Nagasaki	長崎市
+Cayenne	カイエンヌ
+Winnipeg	ウィニペグ
+Churchill	チャーチル
+Regina	レジャイナ
+Saskatoon	サスカトゥーン
+Calgary	カルガリー
+Prince Rupert	プリンスルパート
+Victoria	ビクトリア
+Arctic Bay	アークティックベイ
+Resolute	レゾリュート
+Naujaat	リパルス湾
+Yellowknife	イエローナイフ
+Fort Good Hope	フォートグッドホープ
+Whitehorse	ホワイトホース
+Ottawa	オタワ
+Fort Severn	フォートセバーン
+Thunder Bay	サンダーベイ
+Halifax	ハリファックス
+St. John's	セイント・ジョンズ
+Nain	ネーン
+Charlottetown	シャーロットタウン
+Shenzhen	深圳市
+Zibo	淄博市
+Minneapolis	ミネアポリス
+Honolulu	ホノルル
+Seattle	シアトル
+Phoenix	フェニックス
+San Diego	サンディエゴ
+St. Louis	セントルイス
+New Orleans	ニューオーリンズ
+Dallas	ダラス
+Maracaibo	マラカイボ
+Boston	ボストン
+Tampa	タンパ
+Philadelphia	フィラデルフィア
+Detroit	デトロイト
+Anchorage	アンカレッジ
+Hanoi	ハノイ
+Ho Chi Minh City	ホーチミン市
+Ankara	アンカラ
+Budapest	ブダペスト
+Sanaa	サヌア
+Barcelona	バルセロナ
+Bucharest	ブカレスト
+Aleppo	アレッポ
+Damascus	ダマスカス
+Zürich	チューリッヒ
+Lisbon	リスボン
+Khartoum	ハルツーム
+Jeddah	ジッダ
+Makkah	メッカ
+Oslo	オスロ
+Lahore	ラホール
+Karachi	カラチ
+Durban	ダーバン
+St.  Petersburg	サンクトペテルブルク
+Guadalajara	グアダラハラ
+Puebla	プエブラ
+Kano	カノ
+Warsaw	ワルシャワ
+Pyongyang	平壌
+Dar es Salaam	ダルエスサラーム
+Medan	メダン
+Dublin	ダブリン
+Monrovia	モンロビア
+Naples	ナポリ
+Milan	ミラノ
+Kuala Lumpur	クアラルンプール
+Lanzhou	蘭州市
+Nanning	南寧市
+Guiyang	貴陽市
+Chongqing	重慶市
+Fuzhou	福州市
+Guangzhou	広州市
+Dongguan	東莞市
+Bandung	バンドン
+Surabaya	スラバヤ
+Guayaquil	グアヤキル
+Medellín	メデジン
+Cali	サンティアゴ・デ・カリ
+Havana	ハバナ
+Alexandria	アレクサンドリア
+Frankfurt	フランクフルト・アム・マイン
+Hamburg	ハンブルク
+Munich	ミュンヘン
+Prague	プラハ
+Kuwait City	クウェート市
+Xian	西安市
+Taiyuan	太原市
+Wuhan	武漢市
+Changsha	長沙市
+Kunming	昆明市
+Zhengzhou	鄭州市
+Shenyeng	瀋陽市
+Jinan	済南市
+Tianjin	天津市
+Nanchang	南昌市
+Nanjing	南京市
+Hangzhou	杭州市
+Hiroshima	広島市
+Changchun	長春市
+Baotou	包頭市
+Harbin	ハルビン市
+Sapporo	札幌市
+Santo Domingo	サントドミンゴ
+Accra	アクラ
+Delhi	デリー
+Hyderabad	ハイデラバード
+Pune	プネー
+Nagpur	ナーグプル
+Tripoli	トリポリ
+Tel Aviv	テルアビブ
+Helsinki	ヘルシンキ
+Mashhad	マシュハド
+Jaipur	ジャイプル
+Kanpur	カーンプル
+Patna	パトナ
+Chennai	チェンナイ
+Ahmedabad	アフマダーバード
+Surat	スーラト
+København	コペンハーゲン
+Abidjan	アビジャン
+Belém	ベレン
+Brasília	ブラジリア
+Porto Alegre	ポルト・アレグレ
+Curitiba	クリチバ
+Fortaleza	フォルタレザ
+Salvador	サルヴァドール
+Edmonton	エドモントン
+Montréal	モントリオール
+Goiânia	ゴイアニア
+Recife	レシフェ
+Brussels	ブリュッセル＝ヴィル
+Dhaka	ダッカ
+Luanda	ルアンダ
+Algiers	アルジェ
+Chattogram	チッタゴン
+Perth	パース
+Yangon	ヤンゴン
+San Francisco	サンフランシスコ
+Denver	デンヴァー
+Houston	ヒューストン
+Miami	マイアミ
+Atlanta	アトランタ
+Chicago	シカゴ
+Caracas	カラカス
+Kyiv	キエフ
+Dubai	ドバイ
+Tashkent	タシュケント
+Madrid	マドリード
+Geneva	ジュネーヴ
+Stockholm	ストックホルム
+Bangkok	バンコク
+Lima	リマ
+Dakar	ダカール
+Johannesburg	ヨハネスブルグ
+Amsterdam	アムステルダム
+Casablanca	カサブランカ
+Seoul	ソウル特別市
+Manila	マニラ
+Monterrey	モンテレイ
+Berlin	ベルリン
+Ürümqi	ウルムチ市
+Chengdu	成都市
+Ōsaka	大阪市
+Kinshasa	キンシャサ
+New Delhi	ニューデリー
+Bengaluru	バンガロール
+Athens	アテネ
+Baghdad	バグダード
+Addis Ababa	アディスアベバ
+Tehran	テヘラン
+Toronto	トロント
+Buenos Aires	ブエノスアイレス
+Kabul	カーブル
+Vienna	ウィーン
+Melbourne	メルボルン
+Taipei	台北市
+Auckland	オークランド
+Los Angeles	ロサンゼルス
+Washington,  D.C.	ワシントンD.C.
+London	ロンドン
+Istanbul	イスタンブール
+Riyadh	リヤド
+Cape Town	ケープタウン
+Moscow	モスクワ
+Mexico City	メキシコシティ
+Lagos	ラゴス
+Rome	ローマ
+Beijing	北京市
+Nairobi	ナイロビ
+Jakarta	ジャカルタ
+Bogota	ボゴタ
+Cairo	カイロ
+Shanghai	上海市
+Tokyo	東京都
+Mumbai	ムンバイ
+Paris	パリ
+Santiago	サンティアゴ
+Kolkata	コルカタ
+Rio de Janeiro	リオデジャネイロ
+São Paulo	サンパウロ

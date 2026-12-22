@@ -2571,3 +2571,356 @@ Then pick the potatoes that grow there.	Depois escolha as batatas que crescem l�
 A new best!	Novo recorde!
 That's all five	Esses são os cinco
 {0} of 50,000 points	{0} de 50.000 pontos
+Co-op	Cooperativo
+One potato, together	Uma batata, juntos
+One potato, and everyone peels it. See how many you can finish together in {0}	Uma batata, e todos descascam. Vejam quantas terminam juntos em {0}
+Peel one potato together, everyone at once.	Descasquem uma batata juntos, todos ao mesmo tempo.
+Find a teammate	Achar um parceiro
+Finding a teammate	Procurando um parceiro
+New teammate	Outro parceiro
+Go again	De novo
+They want to go again!	Seu parceiro quer de novo!
+You and {0}	Você e {0}
+Nice work, you two	Bom trabalho, dupla
+Peeling now	Descascando agora
+together	juntos
+potato, peeled together	batata descascada em equipe
+potatoes, peeled together	batatas descascadas em equipe
+potatoes, peeled together#few	batatas descascadas em equipe
+Your best team yet!	Sua melhor equipe até agora!
+The best game of TaterGuessr, out of 50,000 points.	A melhor partida de TaterGuessr, de 50.000 pontos.
+Zimbabwe	Zimbábue
+Zambia	Zâmbia
+Yemen	Iémen
+Vietnam	Vietname
+Vatican	Vaticano
+Uzbekistan	Uzbequistão
+Uruguay	Uruguai
+Micronesia	Micronésia
+American Samoa	Samoa Americana
+Puerto Rico	Porto Rico
+United States	Estados Unidos
+Saint Helena	Santa Helena
+Bermuda	Bermudas
+Isle of Man	Ilha de Man
+United Kingdom	Reino Unido
+United Arab Emirates	Emirados Árabes Unidos
+Ukraine	Ucrânia
+Turkmenistan	Turquemenistão
+Turkey	Turquia
+Tunisia	Tunísia
+Trinidad and Tobago	Trinidad e Tobago
+Thailand	Tailândia
+Tanzania	Tanzânia
+Tajikistan	Tajiquistão
+Syria	Síria
+Switzerland	Suíça
+Sweden	Suécia
+Eswatini	Essuatíni
+South Sudan	Sudão do Sul
+Sudan	Sudão
+Spain	Espanha
+South Korea	Coreia do Sul
+South Africa	África do Sul
+Somalia	Somália
+Somaliland	Somalilândia
+Solomon Islands	Ilhas Salomão
+Slovakia	Eslováquia
+Slovenia	Eslovénia
+Singapore	Singapura
+Sierra Leone	Serra Leoa
+Serbia	Sérvia
+Saudi Arabia	Arábia Saudita
+São Tomé and Principe	São Tomé e Príncipe
+Saint Lucia	Santa Lúcia
+Rwanda	Ruanda
+Russia	Rússia
+Romania	Roménia
+Qatar	Catar
+Poland	Polónia
+Philippines	Filipinas
+Paraguay	Paraguai
+Papua New Guinea	Papua-Nova Guiné
+Panama	Panamá
+Pakistan	Paquistão
+Oman	Omã
+Norway	Noruega
+North Korea	Coreia do Norte
+Nigeria	Nigéria
+Niger	Níger
+Nicaragua	Nicarágua
+New Zealand	Nova Zelândia
+Netherlands	Países Baixos
+Namibia	Namíbia
+Mozambique	Moçambique
+Morocco	Marrocos
+Western Sahara	Sara Ocidental
+Mongolia	Mongólia
+Moldova	Moldávia
+Monaco	Mónaco
+Mexico	México
+Mauritius	Maurícia
+Mauritania	Mauritânia
+Maldives	Maldivas
+Malaysia	Malásia
+Madagascar	Madagáscar
+North Macedonia	Macedónia do Norte
+Luxembourg	Luxemburgo
+Lithuania	Lituânia
+Libya	Líbia
+Liberia	Libéria
+Lesotho	Lesoto
+Lebanon	Líbano
+Latvia	Letónia
+Kyrgyzstan	Quirguistão
+Kenya	Quénia
+Kazakhstan	Cazaquistão
+Jordan	Jordânia
+Japan	Japão
+Italy	Itália
+Palestine	Palestina
+Ireland	República da Irlanda
+Iraq	Iraque
+Iran	Irão
+Indonesia	Indonésia
+India	Índia
+Iceland	Islândia
+Hungary	Hungria
+Guyana	Guiana
+Guinea-Bissau	Guiné-Bissau
+Guinea	Guiné
+Grenada	Granada
+Greece	Grécia
+Ghana	Gana
+Germany	Alemanha
+Georgia	Geórgia
+Gambia	Gâmbia
+Gabon	Gabão
+France	França
+St-Martin	São Martinho
+St-Barthélemy	Coletividade de São Bartolomeu
+New Caledonia	Nova Caledónia
+Finland	Finlândia
+Ethiopia	Etiópia
+Estonia	Estónia
+Eritrea	Eritreia
+Equatorial Guinea	Guiné Equatorial
+Egypt	Egito
+Ecuador	Equador
+Dominican Republic	República Dominicana
+Greenland	Groenlândia
+Denmark	Dinamarca
+Czechia	Chéquia
+Cyprus	Chipre
+Croatia	Croácia
+Côte d'Ivoire	Costa do Marfim
+DR Congo	República Democrática do Congo
+Congo	República do Congo
+Comoros	Comores
+Colombia	Colômbia
+Macao	Macau
+Chad	Chade
+Central African Republic	República Centro-Africana
+Canada	Canadá
+Cameroon	Camarões
+Cambodia	Camboja
+Bulgaria	Bulgária
+Brazil	Brasil
+Botswana	Botsuana
+Bosnia and Herzegovina	Bósnia e Herzegovina
+Bolivia	Bolívia
+Bhutan	Butão
+Benin	Benim
+Belgium	Bélgica
+Belarus	Bielorrússia
+Bahrain	Bahrein
+Azerbaijan	Azerbaijão
+Austria	Áustria
+Australia	Austrália
+Norfolk Island	Ilha Norfolk
+Armenia	Arménia
+Algeria	Argélia
+Albania	Albânia
+Afghanistan	Afeganistão
+Siachen Glacier	Glaciar de Siachen
+Sint Maarten	São Martinho
+British Columbia	Colúmbia Britânica
+New Brunswick	Novo Brunswick
+Newfoundland and Labrador	Terra Nova e Labrador
+Nova Scotia	Nova Escócia
+Northwest Territories	Territórios do Noroeste
+Ontario	Ontário
+Prince Edward Island	Ilha do Príncipe Eduardo
+Québec	Quebeque
+Alaska	Alasca
+California	Califórnia
+Florida	Flórida
+Hawaii	Havaí
+Louisiana	Luisiana
+North Carolina	Carolina do Norte
+North Dakota	Dakota do Norte
+New Hampshire	Nova Hampshire
+New Jersey	Nova Jérsia
+New Mexico	Novo México
+New York	Nova Iorque
+Pennsylvania	Pensilvânia
+South Carolina	Carolina do Sul
+South Dakota	Dakota do Sul
+Virginia	Virgínia
+West Virginia	Virgínia Ocidental
+Arctic Ocean	Oceano Ártico
+North Atlantic Ocean	Oceano Atlântico
+North Pacific Ocean	Oceano Pacífico
+South Pacific Ocean	Oceano Pacífico
+Indian Ocean	Oceano Índico
+South Atlantic Ocean	Oceano Atlântico
+Black Sea	Mar Negro
+Philippine Sea	Mar das Filipinas
+Tasman Sea	Mar da Tasmânia
+Bay of Bengal	Golfo de Bengala
+South China Sea	Mar da China Meridional
+Arabian Sea	Mar Arábico
+Beaufort Sea	Mar de Beaufort
+Caribbean Sea	Mar das Caraíbas
+Gulf of Mexico	Golfo do México
+Labrador Sea	Mar do Labrador
+Hudson Bay	Baía de Hudson
+Caspian Sea	Mar Cáspio
+Baffin Bay	Baía de Baffin
+Gulf of Alaska	Golfo do Alasca
+Red Sea	Mar Vermelho
+Sea of Okhotsk	Mar de Okhotsk
+Persian Gulf	Golfo Pérsico
+Mediterranean Sea	Mar Mediterrâneo
+Coral Sea	Mar de Coral
+Sea of Japan	Mar do Japão
+Celebes Sea	Mar de Celebes
+Sulu Sea	Mar de Sulu
+Norwegian Sea	Mar da Noruega
+Greenland Sea	mar da Gronelândia
+Banda Sea	Mar de Banda
+Bay of Biscay	Golfo da Biscaia
+Mozambique Channel	Canal de Moçambique
+Gulf of Guinea	Golfo da Guiné
+Baltic Sea	Mar Báltico
+Barents Sea	Mar de Barents
+North Sea	Mar do Norte
+Irish Sea	Mar da Irlanda
+Java Sea	Mar de Java
+Andaman Sea	Mar de Andamão
+Yellow Sea	Mar Amarelo
+East China Sea	Mar da China Oriental
+Chukchi Sea	Mar de Chukchi
+Arafura Sea	Mar de Arafura
+Timor Sea	Mar de Timor
+Gulf of Thailand	Golfo da Tailândia
+Laccadive Sea	Mar das Laquedivas
+Davis Strait	Estreito de Davis
+Kara Sea	Mar de Kara
+Laptev Sea	Mar de Laptev
+Bering Sea	Mar de Bering
+St.  Paul	Saint Paul
+Santa Barbara	Santa Bárbara
+Ft.  Worth	Fort Worth
+Columbia	Colúmbia
+Indianapolis	Indianápolis
+The Hague	Haia
+Zamboanga	Cidade de Zamboanga
+Limón	Puerto Limón
+Kōchi	Kochi
+Nagoya	Nagoia
+Kyoto	Quioto
+Bordeaux	Bordéus
+Marseille	Marselha
+St.-Denis	Saint-Denis
+San Jose	São José
+Santa Fe	Santa Fé
+Utqiaġvik	Barrow
+Cebu	Cidade de Cebu
+Iloilo	Cidade de Iloilo
+Davao	Cidade Davao
+Cayenne	Caiena
+Victoria	Vitória
+Naujaat	Repulse Bay
+Fort Severn	Primeira Nação de Fort Severn
+New Orleans	Nova Orleães
+Philadelphia	Filadélfia
+Hanoi	Hanói
+Ho Chi Minh City	Cidade de Ho Chi Minh
+Ankara	Ancara
+Budapest	Budapeste
+Sanaa	Sana
+Bucharest	Bucareste
+Aleppo	Alepo
+Damascus	Damasco
+Zürich	Zurique
+Lisbon	Lisboa
+Khartoum	Cartum
+Jeddah	Jidá
+Makkah	Meca
+Karachi	Carachi
+St.  Petersburg	São Petersburgo
+Warsaw	Varsóvia
+Monrovia	Monróvia
+Naples	Nápoles
+Milan	Milão
+Fuzhou	Fucheu
+Guangzhou	Cantão
+Surabaya	Surabaia
+Guayaquil	Guaiaquil
+Cali	Cáli
+Hamburg	Hamburgo
+Munich	Munique
+Prague	Praga
+Kuwait City	Kuwait
+Shenyeng	Shenyang
+Nanjing	Nanquim
+Accra	Acra
+Delhi	Deli
+Tripoli	Trípoli
+Helsinki	Helsínquia
+Mashhad	Meshed
+Surat	Surate
+København	Copenhaga
+Montréal	Montreal
+Brussels	Bruxelas
+Dhaka	Daca
+Algiers	Argel
+Chattogram	Chittagong
+San Francisco	São Francisco
+Kyiv	Kiev
+Tashkent	Tasquente
+Geneva	Genebra
+Stockholm	Estocolmo
+Bangkok	Banguecoque
+Johannesburg	Joanesburgo
+Amsterdam	Amesterdão
+Seoul	Seul
+Monterrey	Monterrei
+Berlin	Berlim
+Ōsaka	Osaka
+New Delhi	Nova Deli
+Bengaluru	Bangalore
+Athens	Atenas
+Baghdad	Bagdade
+Addis Ababa	Adis Abeba
+Tehran	Teerão
+Kabul	Cabul
+Vienna	Viena
+Taipei	Taipé
+Washington,  D.C.	Washington
+London	Londres
+Istanbul	Istambul
+Riyadh	Riade
+Cape Town	Cidade do Cabo
+Moscow	Moscovo
+Mexico City	Cidade do México
+Rome	Roma
+Beijing	Pequim
+Nairobi	Nairóbi
+Jakarta	Jacarta
+Bogota	Bogotá
+Shanghai	Xangai
+Tokyo	Tóquio
+Mumbai	Bombaim
+Kolkata	Calcutá

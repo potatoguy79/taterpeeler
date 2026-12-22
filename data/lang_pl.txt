@@ -2600,3 +2600,333 @@ Then pick the potatoes that grow there.	Potem wybierz ziemniaki, które tam rosn
 A new best!	Nowy rekord!
 That's all five	To już wszystkie pięć
 {0} of 50,000 points	{0} z 50 000 punktów
+Co-op	Kooperacja
+One potato, together	Jeden ziemniak, razem
+One potato, and everyone peels it. See how many you can finish together in {0}	Jeden ziemniak i wszyscy go obierają. Ile skończycie razem w {0}?
+Peel one potato together, everyone at once.	Obierajcie razem jednego ziemniaka, wszyscy naraz.
+Find a teammate	Znajdź partnera
+Finding a teammate	Szukamy partnera
+New teammate	Nowy partner
+Go again	Jeszcze raz
+They want to go again!	Partner chce jeszcze raz!
+You and {0}	Ty i {0}
+Nice work, you two	Dobra robota, wy dwoje
+Peeling now	Trwa obieranie
+together	razem
+potato, peeled together	ziemniak obrany razem
+potatoes, peeled together	ziemniaków obranych razem
+potatoes, peeled together#few	ziemniaki obrane razem
+Your best team yet!	Twój najlepszy zespół!
+The best game of TaterGuessr, out of 50,000 points.	Najlepsza gra w TaterGuessr, na 50 000 punktów.
+Yemen	Jemen
+Vietnam	Wietnam
+Venezuela	Wenezuela
+Vatican	Watykan
+Uruguay	Urugwaj
+Micronesia	Mikronezja
+American Samoa	Samoa Amerykańskie
+Puerto Rico	Portoryko
+United States	Stany Zjednoczone
+Saint Helena	Wyspa Świętej Heleny
+Bermuda	Bermudy
+Isle of Man	Wyspa Man
+United Kingdom	Wielka Brytania
+United Arab Emirates	Zjednoczone Emiraty Arabskie
+Ukraine	Ukraina
+Turkey	Turcja
+Tunisia	Tunezja
+Trinidad and Tobago	Trynidad i Tobago
+Timor-Leste	Timor Wschodni
+Thailand	Tajlandia
+Tajikistan	Tadżykistan
+Taiwan	Tajwan
+Switzerland	Szwajcaria
+Sweden	Szwecja
+Suriname	Surinam
+South Sudan	Sudan Południowy
+Spain	Hiszpania
+South Korea	Korea Południowa
+South Africa	Południowa Afryka
+Solomon Islands	Wyspy Salomona
+Slovakia	Słowacja
+Slovenia	Słowenia
+Singapore	Singapur
+Seychelles	Seszele
+Saudi Arabia	Arabia Saudyjska
+São Tomé and Principe	Wyspy Świętego Tomasza i Książęca
+Russia	Rosja
+Romania	Rumunia
+Qatar	Katar
+Portugal	Portugalia
+Poland	Polska
+Philippines	Filipiny
+Paraguay	Paragwaj
+Papua New Guinea	Papua-Nowa Gwinea
+Norway	Norwegia
+North Korea	Korea Północna
+Nicaragua	Nikaragua
+New Zealand	Nowa Zelandia
+Netherlands	Holandia
+Mozambique	Mozambik
+Morocco	Maroko
+Western Sahara	Sahara Zachodnia
+Montenegro	Czarnogóra
+Moldova	Mołdawia
+Monaco	Monako
+Mexico	Meksyk
+Mauritania	Mauretania
+Maldives	Malediwy
+Malaysia	Malezja
+Madagascar	Madagaskar
+North Macedonia	Macedonia Północna
+Luxembourg	Luksemburg
+Lithuania	Litwa
+Libya	Libia
+Lebanon	Liban
+Latvia	Łotwa
+Kyrgyzstan	Kirgistan
+Kuwait	Kuwejt
+Kosovo	Kosowo
+Kenya	Kenia
+Kazakhstan	Kazachstan
+Jordan	Jordania
+Japan	Japonia
+Jamaica	Jamajka
+Italy	Włochy
+Israel	Izrael
+Palestine	Palestyna
+Ireland	Irlandia
+Iraq	Irak
+Indonesia	Indonezja
+India	Indie
+Iceland	Islandia
+Hungary	Węgry
+Guyana	Gujana
+Guinea-Bissau	Gwinea Bissau
+Guinea	Gwinea
+Guatemala	Gwatemala
+Greece	Grecja
+Germany	Niemcy
+Georgia	Gruzja
+France	Francja
+St-Martin	Saint-Martin
+St-Barthélemy	Saint-Barthélemy
+New Caledonia	Nowa Kaledonia
+Åland	Wyspy Alandzkie
+Finland	Finlandia
+Fiji	Fidżi
+Ethiopia	Etiopia
+Eritrea	Erytrea
+Equatorial Guinea	Gwinea Równikowa
+El Salvador	Salwador
+Egypt	Egipt
+Ecuador	Ekwador
+Dominican Republic	Dominikana
+Dominica	Dominika
+Djibouti	Dżibuti
+Greenland	Grenlandia
+Denmark	Dania
+Czechia	Czechy
+Cyprus	Cypr
+Cuba	Kuba
+Croatia	Chorwacja
+Côte d'Ivoire	Wybrzeże Kości Słoniowej
+Costa Rica	Kostaryka
+DR Congo	Demokratyczna Republika Konga
+Congo	Kongo
+Comoros	Komory
+Colombia	Kolumbia
+China	Chiny
+Macao	Makau
+Hong Kong	Hongkong
+Chad	Czad
+Central African Republic	Republika Środkowoafrykańska
+Cabo Verde	Republika Zielonego Przylądka
+Canada	Kanada
+Cameroon	Kamerun
+Cambodia	Kambodża
+Myanmar	Mjanma
+Bulgaria	Bułgaria
+Brazil	Brazylia
+Bosnia and Herzegovina	Bośnia i Hercegowina
+Bolivia	Boliwia
+Belgium	Belgia
+Belarus	Białoruś
+Bangladesh	Bangladesz
+Bahrain	Bahrajn
+Bahamas	Bahamy
+Azerbaijan	Azerbejdżan
+Norfolk Island	Norfolk
+Argentina	Argentyna
+Andorra	Andora
+Algeria	Algieria
+Afghanistan	Afganistan
+Siachen Glacier	Lodowiec Siachen
+British Columbia	Kolumbia Brytyjska
+New Brunswick	Nowy Brunszwik
+Newfoundland and Labrador	Nowa Fundlandia i Labrador
+Nova Scotia	Nowa Szkocja
+Northwest Territories	Terytoria Północno-Zachodnie
+Prince Edward Island	Wyspa Księcia Edwarda
+Québec	Quebec
+Yukon	Jukon
+California	Kalifornia
+Colorado	Kolorado
+Florida	Floryda
+Hawaii	Hawaje
+Louisiana	Luizjana
+Mississippi	Missisipi
+North Carolina	Karolina Północna
+North Dakota	Dakota Północna
+New Mexico	Nowy Meksyk
+New York	Nowy Jork
+Pennsylvania	Pensylwania
+South Carolina	Karolina Południowa
+South Dakota	Dakota Południowa
+Texas	Teksas
+Virginia	Wirginia
+Washington	Waszyngton
+West Virginia	Wirginia Zachodnia
+Arctic Ocean	Ocean Arktyczny
+North Atlantic Ocean	Ocean Atlantycki
+North Pacific Ocean	Ocean Spokojny
+South Pacific Ocean	Ocean Spokojny
+Indian Ocean	Ocean Indyjski
+South Atlantic Ocean	Ocean Atlantycki
+Black Sea	Morze Czarne
+Philippine Sea	Morze Filipińskie
+Tasman Sea	Morze Tasmana
+Bay of Bengal	Zatoka Bengalska
+South China Sea	Morze Południowochińskie
+Arabian Sea	Morze Arabskie
+Beaufort Sea	Morze Beauforta
+Caribbean Sea	Morze Karaibskie
+Gulf of Mexico	Zatoka Meksykańska
+Labrador Sea	Morze Labradorskie
+Hudson Bay	Zatoka Hudsona
+Caspian Sea	Morze Kaspijskie
+Baffin Bay	Morze Baffina
+Gulf of Alaska	Zatoka Alaska
+Red Sea	Morze Czerwone
+Sea of Okhotsk	Morze Ochockie
+Persian Gulf	Zatoka Perska
+Mediterranean Sea	Morze Śródziemne
+Coral Sea	Morze Koralowe
+Sea of Japan	Morze Japońskie
+Celebes Sea	Morze Celebes
+Sulu Sea	Morze Sulu
+Norwegian Sea	Morze Norweskie
+Greenland Sea	Morze Grenlandzkie
+Banda Sea	Morze Banda
+Bay of Biscay	Zatoka Biskajska
+Mozambique Channel	Kanał Mozambicki
+Gulf of Guinea	Zatoka Gwinejska
+Baltic Sea	Morze Bałtyckie
+Barents Sea	Morze Barentsa
+North Sea	Morze Północne
+Irish Sea	Morze Irlandzkie
+Java Sea	Morze Jawajskie
+Andaman Sea	Morze Andamańskie
+Yellow Sea	Morze Żółte
+East China Sea	Morze Wschodniochińskie
+Chukchi Sea	Morze Czukockie
+Arafura Sea	Morze Arafura
+Timor Sea	Morze Timor
+Gulf of Thailand	Zatoka Tajlandzka
+Laccadive Sea	Morze Lakkadiwskie
+Davis Strait	Cieśnina Davisa
+Kara Sea	Morze Karskie
+Laptev Sea	Morze Łaptiewów
+Bering Sea	Morze Beringa
+St.  Paul	Saint Paul
+Ft.  Worth	Fort Worth
+The Hague	Haga
+Dresden	Drezno
+Nagoya	Nagoja
+Kyoto	Kioto
+Marseille	Marsylia
+Le Havre	Hawr
+St.-Denis	Saint-Denis
+Utqiaġvik	Barrow
+Cusco	Cuzco
+Vilnius	Wilno
+Riga	Ryga
+Cayenne	Kajenna
+New Orleans	Nowy Orlean
+Philadelphia	Filadelfia
+Ho Chi Minh City	Ho Chi Minh
+Budapest	Budapeszt
+Sanaa	Sana
+Bucharest	Bukareszt
+Damascus	Damaszek
+Zürich	Zurych
+Lisbon	Lizbona
+Khartoum	Chartum
+Jeddah	Dżudda
+Makkah	Mekka
+Lahore	Lahaur
+Karachi	Karaczi
+St.  Petersburg	Petersburg
+Warsaw	Warszawa
+Pyongyang	Pjongjang
+Naples	Neapol
+Milan	Mediolan
+Guangzhou	Kanton
+Surabaya	Surabaja
+Havana	Hawana
+Alexandria	Aleksandria
+Munich	Monachium
+Prague	Praga
+Kuwait City	Kuwejt
+Xian	Xi'an
+Shenyeng	Shenyang
+Tianjin	Tiencin
+Nanjing	Nankin
+Hiroshima	Hiroszima
+Accra	Akra
+Hyderabad	Hajdarabad
+Tripoli	Trypolis
+Tel Aviv	Tel Awiw-Jafa
+Mashhad	Meszhed
+Chennai	Ćennaj
+Ahmedabad	Ahmadabad
+København	Kopenhaga
+Abidjan	Abidżan
+Curitiba	Kurytyba
+Montréal	Montreal
+Brussels	Bruksela
+Algiers	Algier
+Chattogram	Ćottogram
+Yangon	Rangun
+Kyiv	Kijów
+Dubai	Dubaj
+Tashkent	Taszkent
+Madrid	Madryt
+Geneva	Genewa
+Stockholm	Sztokholm
+Seoul	Seul
+Ürümqi	Urumczi
+Ōsaka	Osaka
+Kinshasa	Kinszasa
+New Delhi	Nowe Delhi
+Athens	Ateny
+Baghdad	Bagdad
+Addis Ababa	Addis Abeba
+Tehran	Teheran
+Vienna	Wiedeń
+Taipei	Tajpej
+Washington,  D.C.	Waszyngton
+London	Londyn
+Istanbul	Stambuł
+Riyadh	Rijad
+Cape Town	Kapsztad
+Moscow	Moskwa
+Mexico City	Meksyk
+Rome	Rzym
+Beijing	Pekin
+Jakarta	Dżakarta
+Cairo	Kair
+Shanghai	Szanghaj
+Tokyo	Tokio
+Mumbai	Mumbaj
+Paris	Paryż

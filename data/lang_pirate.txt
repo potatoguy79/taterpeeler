@@ -2571,3 +2571,21 @@ Then pick the potatoes that grow there.	Then pick the spuds that grow there.
 A new best!	A new best!
 That's all five	That be all five
 {0} of 50,000 points	{0} o' 50,000 points
+Co-op	Crew
+One potato, together	One spud, all hands
+One potato, and everyone peels it. See how many you can finish together in {0}	One spud, an' all hands peel it. See how many ye finish together in {0}
+Peel one potato together, everyone at once.	Peel one spud together, all hands at once.
+Find a teammate	Find a crewmate
+Finding a teammate	Findin a crewmate
+New teammate	New crewmate
+Go again	Go again
+They want to go again!	They want to go again!
+You and {0}	Ye and {0}
+Nice work, you two	Fine work, ye two
+Peeling now	Peelin now
+together	together
+potato, peeled together	spud, peeled together
+potatoes, peeled together	spuds, peeled together
+potatoes, peeled together#few	spuds, peeled together
+Your best team yet!	Yer best crew yet!
+The best game of TaterGuessr, out of 50,000 points.	The best game o' TaterGuessr, out o' 50,000 points.

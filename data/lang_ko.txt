@@ -2571,3 +2571,708 @@ Then pick the potatoes that grow there.	그다음 그곳에서 자라는 감자�
 A new best!	최고 기록!
 That's all five	다섯 곳 끝
 {0} of 50,000 points	50,000점 중 {0}점
+Co-op	협동
+One potato, together	감자 하나를 함께
+One potato, and everyone peels it. See how many you can finish together in {0}	감자 하나를 모두가 함께 깎아요. {0} 동안 몇 개나 끝낼 수 있을까요
+Peel one potato together, everyone at once.	감자 하나를 다 같이 동시에 깎아요.
+Find a teammate	팀원 찾기
+Finding a teammate	팀원을 찾는 중
+New teammate	새 팀원
+Go again	한 번 더
+They want to go again!	상대가 한 번 더 하고 싶어 해요!
+You and {0}	나와 {0}
+Nice work, you two	둘 다 잘했어요
+Peeling now	지금 깎는 중
+together	개 (함께)
+potato, peeled together	개를 함께 깎았어요
+potatoes, peeled together	개를 함께 깎았어요
+potatoes, peeled together#few	개를 함께 깎았어요
+Your best team yet!	팀 최고 기록!
+The best game of TaterGuessr, out of 50,000 points.	TaterGuessr 최고 기록 (50,000점 만점).
+Zimbabwe	짐바브웨
+Zambia	잠비아
+Yemen	예멘
+Vietnam	베트남
+Venezuela	베네수엘라
+Vatican	바티칸 시국
+Vanuatu	바누아투
+Uzbekistan	우즈베키스탄
+Uruguay	우루과이
+Micronesia	미크로네시아 연방
+Guam	괌
+American Samoa	아메리칸사모아
+Puerto Rico	푸에르토리코
+United States	미국
+Saint Helena	세인트헬레나
+Anguilla	앵귈라
+Bermuda	버뮤다
+Montserrat	몬트세랫
+Jersey	저지섬
+Guernsey	건지섬
+Isle of Man	맨섬
+United Kingdom	영국
+United Arab Emirates	아랍에미리트
+Ukraine	우크라이나
+Uganda	우간다
+Turkmenistan	투르크메니스탄
+Turkey	터키
+Tunisia	튀니지
+Trinidad and Tobago	트리니다드 토바고
+Tonga	통가
+Togo	토고
+Timor-Leste	동티모르
+Thailand	태국
+Tanzania	탄자니아
+Tajikistan	타지키스탄
+Taiwan	대만
+Syria	시리아
+Switzerland	스위스
+Sweden	스웨덴
+Eswatini	에스와티니
+Suriname	수리남
+South Sudan	남수단
+Sudan	수단
+Sri Lanka	스리랑카
+Spain	스페인
+South Korea	대한민국
+South Africa	남아프리카 공화국
+Somalia	소말리아
+Somaliland	소말릴란드
+Solomon Islands	솔로몬 제도
+Slovakia	슬로바키아
+Slovenia	슬로베니아
+Singapore	싱가포르
+Sierra Leone	시에라리온
+Seychelles	세이셸
+Serbia	세르비아
+Senegal	세네갈
+Saudi Arabia	사우디아라비아
+São Tomé and Principe	상투메 프린시페
+San Marino	산마리노
+Samoa	사모아
+Saint Lucia	세인트루시아
+Rwanda	르완다
+Russia	러시아
+Romania	루마니아
+Qatar	카타르
+Portugal	포르투갈
+Poland	폴란드
+Philippines	필리핀
+Peru	페루
+Paraguay	파라과이
+Papua New Guinea	파푸아뉴기니
+Panama	파나마
+Palau	팔라우
+Pakistan	파키스탄
+Oman	오만
+Norway	노르웨이
+North Korea	북한
+Nigeria	나이지리아
+Niger	니제르
+Nicaragua	니카라과
+New Zealand	뉴질랜드
+Niue	니우에
+Netherlands	네덜란드
+Aruba	아루바
+Curaçao	퀴라소
+Nepal	네팔
+Nauru	나우루
+Namibia	나미비아
+Mozambique	모잠비크
+Morocco	모로코
+Western Sahara	서사하라
+Montenegro	몬테네그로
+Mongolia	몽골
+Moldova	몰도바
+Monaco	모나코
+Mexico	멕시코
+Mauritius	모리셔스
+Mauritania	모리타니
+Malta	몰타
+Mali	말리
+Maldives	몰디브
+Malaysia	말레이시아
+Malawi	말라위
+Madagascar	마다가스카르
+North Macedonia	북마케도니아
+Luxembourg	룩셈부르크
+Lithuania	리투아니아
+Liechtenstein	리히텐슈타인
+Libya	리비아
+Liberia	라이베리아
+Lesotho	레소토
+Lebanon	레바논
+Latvia	라트비아
+Laos	라오스
+Kyrgyzstan	키르기스스탄
+Kuwait	쿠웨이트
+Kosovo	코소보
+Kiribati	키리바시
+Kenya	케냐
+Kazakhstan	카자흐스탄
+Jordan	요르단
+Japan	일본
+Jamaica	자메이카
+Italy	이탈리아
+Israel	이스라엘
+Palestine	팔레스타인
+Ireland	아일랜드
+Iraq	이라크
+Iran	이란
+Indonesia	인도네시아
+India	인도
+Iceland	아이슬란드
+Hungary	헝가리
+Honduras	온두라스
+Haiti	아이티
+Guyana	가이아나
+Guinea-Bissau	기니비사우
+Guinea	기니
+Guatemala	과테말라
+Grenada	그레나다
+Greece	그리스
+Ghana	가나
+Germany	독일
+Georgia	조지아
+Gambia	감비아
+Gabon	가봉
+France	프랑스
+St-Martin	생마르탱
+St-Barthélemy	생바르텔레미
+New Caledonia	누벨칼레도니
+Åland	올란드 제도
+Finland	핀란드
+Fiji	피지
+Ethiopia	에티오피아
+Estonia	에스토니아
+Eritrea	에리트레아
+Equatorial Guinea	적도 기니
+El Salvador	엘살바도르
+Egypt	이집트
+Ecuador	에콰도르
+Dominican Republic	도미니카 공화국
+Dominica	도미니카 연방
+Djibouti	지부티
+Greenland	그린란드
+Denmark	덴마크
+Czechia	체코
+Cyprus	키프로스
+Cuba	쿠바
+Croatia	크로아티아
+Côte d'Ivoire	코트디부아르
+Costa Rica	코스타리카
+DR Congo	콩고 민주 공화국
+Congo	콩고 공화국
+Comoros	코모로
+Colombia	콜롬비아
+China	중국
+Macao	마카오
+Hong Kong	홍콩
+Chile	칠레
+Chad	차드
+Central African Republic	중앙아프리카 공화국
+Cabo Verde	카보베르데
+Canada	캐나다
+Cameroon	카메룬
+Cambodia	캄보디아
+Myanmar	미얀마
+Burundi	부룬디
+Burkina Faso	부르키나파소
+Bulgaria	불가리아
+Brunei	브루나이
+Brazil	브라질
+Botswana	보츠와나
+Bosnia and Herzegovina	보스니아 헤르체고비나
+Bolivia	볼리비아
+Bhutan	부탄
+Benin	베냉
+Belize	벨리즈
+Belgium	벨기에
+Belarus	벨라루스
+Barbados	바베이도스
+Bangladesh	방글라데시
+Bahrain	바레인
+Bahamas	바하마
+Azerbaijan	아제르바이잔
+Austria	오스트리아
+Australia	오스트레일리아
+Norfolk Island	노퍽섬
+Armenia	아르메니아
+Argentina	아르헨티나
+Angola	앙골라
+Andorra	안도라
+Algeria	알제리
+Albania	알바니아
+Afghanistan	아프가니스탄
+Siachen Glacier	시아첸 빙하
+Sint Maarten	신트마르턴
+Tuvalu	투발루
+Alberta	앨버타
+British Columbia	브리티시컬럼비아
+Manitoba	매니토바
+New Brunswick	뉴브런즈윅
+Newfoundland and Labrador	뉴펀들랜드래브라도
+Nova Scotia	노바스코샤
+Northwest Territories	노스웨스트 준
+Nunavut	누나부트 준
+Ontario	온타리오
+Prince Edward Island	프린스에드워드아일랜드
+Québec	퀘벡
+Saskatchewan	서스캐처원
+Yukon	유콘 준
+Alaska	알래스카
+Alabama	앨라배마
+Arkansas	아칸소
+Arizona	애리조나
+California	캘리포니아
+Colorado	콜로라도
+Connecticut	코네티컷
+Delaware	델라웨어
+Florida	플로리다
+Hawaii	하와이
+Iowa	아이오와
+Idaho	아이다호
+Illinois	일리노이
+Indiana	인디애나
+Kansas	캔자스
+Kentucky	켄터키
+Louisiana	루이지애나
+Massachusetts	매사추세츠
+Maryland	메릴랜드
+Maine	메인
+Michigan	미시간
+Minnesota	미네소타
+Missouri	미주리
+Mississippi	미시시피
+Montana	몬태나
+North Carolina	노스캐롤라이나
+North Dakota	노스다코타
+Nebraska	네브래스카
+New Hampshire	뉴햄프셔
+New Jersey	뉴저지
+New Mexico	뉴멕시코
+Nevada	네바다
+New York	뉴욕
+Ohio	오하이오
+Oklahoma	오클라호마
+Oregon	오리건
+Pennsylvania	펜실베이니아
+Rhode Island	로드아일랜드
+South Carolina	사우스캐롤라이나
+South Dakota	사우스다코타
+Tennessee	테네시
+Texas	텍사스
+Utah	유타
+Virginia	버지니아
+Vermont	버몬트
+Washington	워싱턴
+Wisconsin	위스콘신
+West Virginia	웨스트버지니아
+Wyoming	와이오밍
+Arctic Ocean	북극해
+North Atlantic Ocean	대서양
+North Pacific Ocean	태평양
+South Pacific Ocean	태평양
+Indian Ocean	인도양
+South Atlantic Ocean	대서양
+Black Sea	흑해
+Philippine Sea	필리핀해
+Tasman Sea	태즈먼해
+Bay of Bengal	벵골만
+South China Sea	남중국해
+Arabian Sea	아라비아해
+Beaufort Sea	보퍼트해
+Caribbean Sea	카리브해
+Gulf of Mexico	멕시코만
+Labrador Sea	래브라도해
+Hudson Bay	허드슨만
+Caspian Sea	카스피해
+Baffin Bay	배핀만
+Gulf of Alaska	알래스카만
+Red Sea	홍해
+Sea of Okhotsk	오호츠크해
+Persian Gulf	페르시아만
+Mediterranean Sea	지중해
+Coral Sea	산호해
+Sea of Japan	동해
+Celebes Sea	술라웨시해
+Sulu Sea	술루해
+Norwegian Sea	노르웨이해
+Greenland Sea	그린란드해
+Banda Sea	반다해
+Bay of Biscay	비스케이만
+Mozambique Channel	모잠비크 해협
+Gulf of Guinea	기니만
+Baltic Sea	발트해
+Barents Sea	바렌츠해
+North Sea	북해
+Irish Sea	아일랜드해
+Java Sea	자와해
+Andaman Sea	안다만해
+Yellow Sea	황해
+East China Sea	동중국해
+Chukchi Sea	축치해
+Arafura Sea	아라푸라해
+Timor Sea	티모르해
+Gulf of Thailand	타이만
+Laccadive Sea	라카디브 해
+Davis Strait	데이비스 해협
+Kara Sea	카라해
+Laptev Sea	랍테프해
+Bering Sea	베링해
+San Bernardino	샌버너디노
+Bridgeport	브리지포트
+Rochester	로체스터
+Manchester	맨체스터
+International Falls	인터네셔널 폴스
+St.  Paul	세인트폴
+Billings	빌링스
+Great Falls	그레이트폴스
+Missoula	미줄라
+Minot	마이놋
+Fargo	파고
+Hilo	힐로
+Olympia	올림피아
+Spokane	스포캔
+Vancouver	밴쿠버
+Flagstaff	플래그스태프
+Tucson	투손
+Santa Barbara	샌타바버라
+Fresno	프레즈노
+Eureka	유리카
+Colorado Springs	콜로라도스프링스
+Reno	리노
+Elko	엘코
+Albuquerque	앨버커키
+Salem	세일럼
+Casper	캐스퍼
+Topeka	토피카
+Kansas City	캔자스시티
+Tulsa	털사
+Sioux Falls	수폴스
+Shreveport	슈리브포트
+Baton Rouge	배턴루지
+Ft.  Worth	포트워스
+Corpus Christi	코퍼스크리스티
+Austin	오스틴
+Amarillo	애머릴로
+El Paso	엘패소
+Laredo	러레이도
+Burlington	벌링턴
+Montgomery	몽고메리
+Tallahassee	탤러해시
+Orlando	올랜도
+Jacksonville	잭슨빌
+Savannah	서배너
+Columbia	컬럼비아
+Indianapolis	인디애나폴리스
+Wilmington	윌밍턴
+Knoxville	녹스빌
+Richmond	리치먼드
+Charleston	찰스턴
+Baltimore	볼티모어
+Syracuse	시러큐스
+Augusta	오거스타
+Sault Ste. Marie	수세인트마리
+Sitka	싯카
+Birmingham	버밍엄
+Belfast	벨파스트
+Piura	피우라
+Arequipa	아레키파
+Chimbote	침보테
+Pucallpa	푸카이파
+Iquitos	이키토스
+Huancayo	우앙카요
+The Hague	헤이그
+Zamboanga	삼보앙가
+Laoag	라오아그
+Baguio	바기오
+General Santos	제너럴산토스
+Limón	리몬
+Dresden	드레스덴
+Fukuoka	후쿠오카시
+Miyazaki	미야자키시
+Naha	나하시
+Kōchi	고치시
+Nagoya	나고야시
+Nagano	나가노시
+Kushiro	구시로시
+Hakodate	하코다테시
+Kyoto	교토시
+Sendai	센다이시
+Sakata	사카타시
+Bordeaux	보르도
+Marseille	마르세유
+Le Havre	르아브르
+St.-Denis	생드니
+Thompson	탐슨
+Brandon	브랜든
+Fort Smith	포트 스미스
+Fort McMurray	포트맥머리
+Peace River	피스 리버
+Fort St. John	포트 세인트 존
+Iqaluit	이칼루이트
+Cambridge Bay	캠브리지 베이
+Kugluktuk	쿠글룩투크
+Chesterfield Inlet	체스터필드 인렛
+Arviat	아리밧
+Taloyoak	탈로요크
+Igloolik	이글루릭
+Dawson City	도슨시티
+Timmins	티민스
+North Bay	노스 베이
+Kuujjuarapik	쿠주아라픽
+Kuujjuaq	쿠주아크
+Sydney	시드니
+Labrador City	래브라도 시티
+Helena	헬레나
+Bismarck	비즈마크
+Boise	보이시
+San Jose	산호세
+Sacramento	새크라멘토
+Las Vegas	라스베이거스
+Santa Fe	샌타페이
+Portland	포틀랜드
+Salt Lake City	솔트레이크시티
+Cheyenne	샤이엔
+Des Moines	디모인
+Omaha	오마하
+Oklahoma City	오클라호마시티
+Pierre	피어
+San Antonio	샌안토니오
+Jackson	잭슨
+Raleigh	롤리
+Cleveland	클리블랜드
+Cincinnati	신시내티
+Nashville	내슈빌
+Memphis	멤피스
+Norfolk	노퍽
+Milwaukee	밀워키
+Buffalo	버펄로
+Pittsburgh	피츠버그
+Kodiak	코디액
+Cold Bay	콜드베이
+Bethel	베설
+Point Hope	포인트 호프
+Utqiaġvik	배로
+Nome	놈
+Valdez	발데즈
+Juneau	주노
+Fairbanks	페어뱅크스
+Prudhoe Bay	프루도 베이
+Glasgow	글래스고
+Cusco	쿠스코
+Tacna	타크나
+Trujillo	트루히요
+Ica	이카
+Cebu	세부
+Iloilo	일로일로
+Davao	다바오
+Vilnius	빌뉴스
+Riga	리가
+Lyon	리옹
+San José	산호세
+Tallinn	탈린
+Nagasaki	나가사키시
+Cayenne	카옌
+Winnipeg	위니펙
+Churchill	처칠
+Regina	리자이나
+Saskatoon	새스커툰
+Calgary	캘거리
+Prince Rupert	프린스루퍼트
+Victoria	빅토리아
+Arctic Bay	악틱 베이
+Resolute	리솔루트
+Naujaat	나우자트
+Yellowknife	옐로나이프
+Fort Good Hope	포트 굿 호프
+Whitehorse	화이트호스
+Ottawa	오타와
+Fort Severn	포트 세번
+Thunder Bay	선더베이
+Halifax	핼리팩스
+St. John's	세인트존스
+Nain	나인
+Charlottetown	샬럿타운
+Shenzhen	선전시
+Zibo	쯔보시
+Minneapolis	미니애폴리스
+Honolulu	호놀룰루
+Seattle	시애틀
+Phoenix	피닉스
+San Diego	샌디에이고
+St. Louis	세인트루이스
+New Orleans	뉴올리언스
+Dallas	댈러스
+Maracaibo	마라카이보
+Boston	보스턴
+Tampa	탬파
+Philadelphia	필라델피아
+Detroit	디트로이트
+Anchorage	앵커리지
+Hanoi	하노이
+Ho Chi Minh City	호찌민시
+Ankara	앙카라
+Budapest	부다페스트
+Sanaa	사나
+Barcelona	바르셀로나
+Bucharest	부쿠레슈티
+Aleppo	알레포
+Damascus	다마스쿠스
+Zürich	취리히
+Lisbon	리스본
+Khartoum	하르툼
+Jeddah	지다
+Makkah	메카
+Oslo	오슬로
+Lahore	라호르
+Karachi	카라치
+Durban	더반
+St.  Petersburg	상트페테르부르크
+Guadalajara	과달라하라
+Puebla	푸에블라
+Kano	카노
+Warsaw	바르샤바
+Pyongyang	평양직할시
+Dar es Salaam	다르에스살람
+Medan	메단
+Dublin	더블린
+Monrovia	몬로비아
+Naples	나폴리
+Milan	밀라노
+Kuala Lumpur	쿠알라룸푸르
+Lanzhou	란저우시
+Nanning	난닝시
+Guiyang	구이양시
+Chongqing	충칭시
+Fuzhou	푸저우시
+Guangzhou	광저우시
+Dongguan	둥관시
+Bandung	반둥
+Surabaya	수라바야
+Guayaquil	과야킬
+Medellín	메데인
+Cali	칼리
+Havana	아바나
+Alexandria	알렉산드리아
+Frankfurt	프랑크푸르트
+Hamburg	함부르크
+Munich	뮌헨
+Prague	프라하
+Kuwait City	쿠웨이트 시
+Xian	시안시
+Taiyuan	타이위안시
+Wuhan	우한시
+Changsha	창사시
+Kunming	쿤밍시
+Zhengzhou	정저우시
+Shenyeng	선양시
+Jinan	지난시
+Tianjin	톈진시
+Nanchang	난창시
+Nanjing	난징시
+Hangzhou	항저우시
+Hiroshima	히로시마시
+Changchun	창춘시
+Baotou	바오터우시
+Harbin	하얼빈시
+Sapporo	삿포로시
+Santo Domingo	산토도밍고
+Accra	아크라
+Delhi	델리
+Hyderabad	하이데라바드
+Pune	푸네
+Nagpur	나그푸르
+Tripoli	트리폴리
+Tel Aviv	텔아비브
+Helsinki	헬싱키
+Mashhad	마슈하드
+Jaipur	자이푸르
+Kanpur	칸푸르
+Patna	파트나
+Chennai	첸나이
+Ahmedabad	아마다바드
+Surat	수라트
+København	코펜하겐
+Abidjan	아비장
+Belém	벨렝
+Brasília	브라질리아
+Porto Alegre	포르투알레그리
+Curitiba	쿠리치바
+Fortaleza	포르탈레자
+Salvador	사우바도르
+Edmonton	에드먼턴
+Montréal	몬트리올
+Goiânia	고이아니아
+Recife	헤시피
+Brussels	브뤼셀 시
+Dhaka	다카
+Luanda	루안다
+Algiers	알제
+Chattogram	치타공
+Perth	퍼스
+Yangon	양곤
+San Francisco	샌프란시스코
+Denver	덴버
+Houston	휴스턴
+Miami	마이애미
+Atlanta	애틀랜타
+Chicago	시카고
+Caracas	카라카스
+Kyiv	키예프
+Dubai	두바이
+Tashkent	타슈켄트
+Madrid	마드리드
+Geneva	제네바
+Stockholm	스톡홀름
+Bangkok	방콕
+Lima	리마
+Dakar	다카르
+Johannesburg	요하네스버그
+Amsterdam	암스테르담
+Casablanca	카사블랑카
+Seoul	서울특별시
+Manila	마닐라
+Monterrey	몬테레이
+Berlin	베를린
+Ürümqi	우루무치시
+Chengdu	청두시
+Ōsaka	오사카시
+Kinshasa	킨샤사
+New Delhi	뉴델리
+Bengaluru	벵갈루루
+Athens	아테네
+Baghdad	바그다드
+Addis Ababa	아디스아바바
+Tehran	테헤란
+Toronto	토론토
+Buenos Aires	부에노스아이레스
+Kabul	카불
+Vienna	빈
+Melbourne	멜버른
+Taipei	타이베이시
+Auckland	오클랜드
+Los Angeles	로스앤젤레스
+Washington,  D.C.	워싱턴 D.C.
+London	런던
+Istanbul	이스탄불
+Riyadh	리야드
+Cape Town	케이프타운
+Moscow	모스크바
+Mexico City	멕시코시티
+Lagos	라고스
+Rome	로마
+Beijing	베이징시
+Nairobi	나이로비
+Jakarta	자카르타
+Bogota	보고타
+Cairo	카이로
+Shanghai	상하이시
+Tokyo	도쿄도
+Mumbai	뭄바이
+Paris	파리
+Santiago	산티아고
+Kolkata	콜카타
+Rio de Janeiro	리우데자네이루
+São Paulo	상파울루
