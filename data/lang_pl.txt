@@ -2409,7 +2409,7 @@ Photo mode	Tryb foto
 Level {0}	Poziom {0}
 Level {0}!	Poziom {0}!
 {0} potato to level {1}	{0} ziemniak do poziomu {1}
-{0} potatoes to level {1}	Do poziomu {1}: jeszcze {0}
+{0} potatoes to level {1}	Ziemniaki do poziomu {1}: {0}
 All	Wszystkie
 To do	Do zrobienia
 Earned	Zdobyte
@@ -2999,3 +2999,33 @@ So bright!	Jak jasno!
 Hey, I was dancing!	Hej, tańczyłem!
 Nice kitchen!	Ładna kuchnia!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Każda czapka i dodatek ma swoje sztuczki. Robi je co jakiś czas, albo dotknij go u góry, by zobaczyć kolejną.
+You're level {0}	Masz poziom {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Poziom rośnie, gdy obierasz. Liczy się każdy ziemniak obrany przez ciebie.
+That's the top level!	To najwyższy poziom!
+The sticker changes colour every 10 levels.	Naklejka zmienia kolor co 10 poziomów.
+Night {0}	Noc {0}
+Night {0} is over	Koniec nocy {0}
+Next night	Następna noc
+The end	Koniec
+Free shift	Wolna zmiana
+Monday	Poniedziałek
+Tuesday	Wtorek
+Wednesday	Środa
+Thursday	Czwartek
+Friday	Piątek
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Mysz: rozglądanie, W A S D: chodzenie, E lub klik: użycie, C: kamery
+Slide on the left to walk, drag on the right to look, tap things to use them	Lewa strona: chodzenie, prawa: rozglądanie, dotknij, by użyć
+Check the parking lot camera	Sprawdź kamerę na parkingu
+Check the kitchen camera	Sprawdź kamerę w kuchni
+Check the drive-thru camera	Sprawdź kamerę przy okienku
+See who's at the back	Sprawdź, kto jest z tyłu
+Look at Owen's jacket	Obejrzyj kurtkę Owena
+Get the lights back on	Włącz z powrotem światło
+Signal Dale with the lights	Daj Dale’owi znak światłem
+Hide in the supply closet	Schowaj się w schowku
+Hold E to hold your breath	Przytrzymaj E, by wstrzymać oddech
+Hold to hold your breath	Przytrzymaj, by wstrzymać oddech
+Don't move	Nie ruszaj się
+He heard you.	Usłyszał cię.
+[E]  Put it back	[E]  Odłóż
+Tap to put it back	Dotknij, by odłożyć

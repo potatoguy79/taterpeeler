@@ -2901,3 +2901,33 @@ So bright!	So hell!
 Hey, I was dancing!	He, ich hab getanzt!
 Nice kitchen!	Schöne Küche!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Jeder Hut und jedes Extra hat eigene Tricks. Ab und zu macht es einen, oder tippe es oben an, um noch einen zu sehen.
+You're level {0}	Du bist Level {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Dein Level steigt beim Schälen. Jede Kartoffel, die du selbst schälst, zählt.
+That's the top level!	Das ist das höchste Level!
+The sticker changes colour every 10 levels.	Der Sticker wechselt alle 10 Level die Farbe.
+Night {0}	Nacht {0}
+Night {0} is over	Nacht {0} ist vorbei
+Next night	Nächste Nacht
+The end	Ende
+Free shift	Freie Schicht
+Monday	Montag
+Tuesday	Dienstag
+Wednesday	Mittwoch
+Thursday	Donnerstag
+Friday	Freitag
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Maus: umsehen, W A S D: gehen, E oder Klick: benutzen, C: Kameras
+Slide on the left to walk, drag on the right to look, tap things to use them	Links wischen: gehen, rechts ziehen: umsehen, antippen: benutzen
+Check the parking lot camera	Sieh auf die Parkplatzkamera
+Check the kitchen camera	Sieh auf die Küchenkamera
+Check the drive-thru camera	Sieh auf die Drive-in-Kamera
+See who's at the back	Sieh nach, wer hinten ist
+Look at Owen's jacket	Sieh dir Owens Jacke an
+Get the lights back on	Mach das Licht wieder an
+Signal Dale with the lights	Gib Dale mit dem Licht ein Zeichen
+Hide in the supply closet	Versteck dich im Abstellraum
+Hold E to hold your breath	Halte E, um die Luft anzuhalten
+Hold to hold your breath	Halten, um die Luft anzuhalten
+Don't move	Nicht bewegen
+He heard you.	Er hat dich gehört.
+[E]  Put it back	[E]  Zurücklegen
+Tap to put it back	Tippen, um es zurückzulegen

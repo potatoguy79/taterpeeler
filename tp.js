@@ -110,7 +110,7 @@
     .concat(['sfx_car_in.wav', 'sfx_car_out.wav', 'sfx_driveoff.wav', 'sfx_horn0.wav', 'sfx_horn1.wav', 'sfx_micro_run.wav',
              'sfx_micro_beep.wav', 'sfx_micro_door.wav', 'sfx_micro_open.wav', 'sfx_register.wav', 'sfx_squelch0.wav', 'sfx_squelch1.wav',
              'sfx_sink_plop0.wav', 'sfx_sink_plop1.wav', 'sfx_sink_on.wav', 'sfx_sink_off.wav', 'sfx_sink_run.wav', 'sfx_scrub.wav',
-             'sfx_ev_spill.wav', 'sfx_ev_door.wav', 'sfx_ev_hum.wav', 'sfx_ev_flicker.wav', 'sfx_ev_breaker.wav', 'sfx_ev_growl0.wav', 'sfx_ev_growl1.wav', 'sfx_ev_growl2.wav', 'sfx_ev_roar.wav', 'sfx_ev_heart.wav', 'sfx_ev_run.wav', 'sfx_ev_meow.wav', 'sfx_ev_mrrp.wav', 'sfx_ev_purr.wav', 'sfx_ev_sweep0.wav', 'sfx_ev_sweep1.wav', 'sfx_ev_sweep2.wav', 'sfx_tractor.wav', 'sfx_pop0.wav', 'sfx_pop1.wav', 'sfx_pop2.wav', 'sfx_rain.wav', 'sfx_thunder0.wav', 'sfx_thunder1.wav', 'sfx_engine.wav', 'sfx_peel.wav', 'sfx_crash.wav', 'sfx_hohoho.wav']);
+             'sfx_ev_spill.wav', 'sfx_ev_door.wav', 'sfx_ev_hum.wav', 'sfx_ev_flicker.wav', 'sfx_ev_breaker.wav', 'sfx_ev_growl0.wav', 'sfx_ev_growl1.wav', 'sfx_ev_growl2.wav', 'sfx_ev_roar.wav', 'sfx_ev_heart.wav', 'sfx_ev_run.wav', 'sfx_ev_meow.wav', 'sfx_ev_mrrp.wav', 'sfx_ev_purr.wav', 'sfx_ev_sweep0.wav', 'sfx_ev_sweep1.wav', 'sfx_ev_sweep2.wav', 'sfx_tractor.wav', 'sfx_pop0.wav', 'sfx_pop1.wav', 'sfx_pop2.wav', 'sfx_rain.wav', 'sfx_thunder0.wav', 'sfx_thunder1.wav', 'sfx_engine.wav', 'sfx_peel.wav', 'sfx_crash.wav', 'sfx_hohoho.wav', 'sfx_phone.wav', 'sfx_knock.wav', 'sfx_step0.wav', 'sfx_step1.wav', 'sfx_drone.wav', 'sfx_siren.wav']);
   const files = {}, images = {}, soundData = {};
   let total = FILES.length + IMAGES.length + 1, done = 0;   /* (the sounds load after the game has started) */
   let joking = false;
@@ -1159,6 +1159,9 @@
     plat_music: on => { musicWanted = !!on; if (on) { if (unlocked) music.play().then(() => { musicStarted = true; }).catch(() => {}); } else { music.pause(); musicStarted = false; } },
     plat_cursor: k => {
       if (k === cursorKind) return; cursorKind = k;
+      lockWant = k === 4;   /* 5.0: Tater Corner: the mouse looks around (once you've clicked) */
+      if (lockWant && document.pointerLockElement !== canvas && canvas.requestPointerLock) { try { const p = canvas.requestPointerLock(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+      if (!lockWant && document.pointerLockElement === canvas) { try { document.exitPointerLock(); } catch (e) {} }
       canvas.style.cursor = k === 1 ? 'pointer' : k === 2 ? 'grabbing' : k === 3 ? 'none' : 'default';
     },
   };
@@ -1208,6 +1211,12 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
     if (ex) ex.tp_resize(w, h, w / cw);
   }
 
+  let lockWant = false, lockAt = 0;
+  const locked = () => document.pointerLockElement === canvas;
+  document.addEventListener('pointerlockchange', () => {   /* (Esc lets go of the mouse: the shift pauses) */
+    if (!ex) return;
+    try { if (locked()) { lockAt = performance.now(); ex.tp_look(0, 0); } else if (lockWant) { ex.tp_key(27, 1); ex.tp_key(27, 0); } } catch (e) {}
+  });
   function hookInput() {
     /* map the touch into the game's own coordinates, whatever size the browser actually shows the canvas at */
     const pos = e => {
@@ -1224,6 +1233,10 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
     };
     canvas.addEventListener('pointerdown', e => {
       e.preventDefault();
+      if (lockWant && e.pointerType === 'mouse' && canvas.requestPointerLock) {
+        if (locked()) { ex.tp_key(101, 1); return; }
+        try { const p = canvas.requestPointerLock(); if (p && p.catch) p.catch(() => {}); } catch (_) {}
+      }
       try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
       const [x, y] = pos(e);
       if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) {
@@ -1233,6 +1246,11 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       ex.tp_pointer(0, e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0);
     });
     canvas.addEventListener('pointermove', e => {
+      if (locked()) {   /* (the first moment, and any wild jump, are the browser's, not your hand's) */
+        const mx = e.movementX || 0, my = e.movementY || 0;
+        if ((mx || my) && performance.now() - lockAt > 120 && Math.abs(mx) < 400 && Math.abs(my) < 400) ex.tp_look(mx, my);
+        return;
+      }
       const [x, y] = pos(e);
       const touch = e.pointerType === 'touch' ? 1 : 0;
       if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) {
@@ -1251,6 +1269,7 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       }
     });
     const up = t => e => { const [x, y] = pos(e); if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) { safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0); return; } ex.tp_pointer(t, e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0); };
+    canvas.addEventListener('pointerup', e => { if (locked()) { ex.tp_key(101, 0); return; } });
     canvas.addEventListener('pointerup', up(2));
     canvas.addEventListener('pointercancel', up(3));
     canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !e.buttons) { const [x, y] = pos(e); safeCancel(e.pointerId, x, y, 0, 0); } });

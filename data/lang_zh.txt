@@ -2380,7 +2380,7 @@ Photo mode	拍照模式
 Level {0}	{0}级
 Level {0}!	升到{0}级！
 {0} potato to level {1}	再削{0}个到{1}级
-{0} potatoes to level {1}	再削{0}个到{1}级
+{0} potatoes to level {1}	再削 {0} 个土豆升到 {1} 级
 All	全部
 To do	未完成
 Earned	已获得
@@ -3345,3 +3345,33 @@ So bright!	好亮！
 Hey, I was dancing!	喂，我还在跳舞呢！
 Nice kitchen!	厨房真好看！
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	每顶帽子和配饰都有好几种绝活。它会不时表演，也可以在上面点它看另一个。
+You're level {0}	你现在是 {0} 级
+Your level goes up as you peel. Every potato you peel on your own counts.	削皮就会升级。你亲手削的每个土豆都算。
+That's the top level!	已经是最高等级！
+The sticker changes colour every 10 levels.	贴纸每 10 级换一种颜色。
+Night {0}	第 {0} 夜
+Night {0} is over	第 {0} 夜结束了
+Next night	下一夜
+The end	剧终
+Free shift	自由值班
+Monday	星期一
+Tuesday	星期二
+Wednesday	星期三
+Thursday	星期四
+Friday	星期五
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	鼠标环顾，W A S D 行走，E 或点击使用，C 看监控
+Slide on the left to walk, drag on the right to look, tap things to use them	左侧滑动行走，右侧拖动环顾，点按使用
+Check the parking lot camera	查看停车场监控
+Check the kitchen camera	查看厨房监控
+Check the drive-thru camera	查看得来速监控
+See who's at the back	看看后面是谁
+Look at Owen's jacket	看看欧文的外套
+Get the lights back on	把灯重新打开
+Signal Dale with the lights	用灯光给戴尔发信号
+Hide in the supply closet	躲进储物间
+Hold E to hold your breath	按住 E 屏住呼吸
+Hold to hold your breath	按住屏住呼吸
+Don't move	别动
+He heard you.	他听见你了。
+[E]  Put it back	[E]  放回去
+Tap to put it back	点按放回去

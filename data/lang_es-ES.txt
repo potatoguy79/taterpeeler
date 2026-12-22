@@ -2380,7 +2380,7 @@ Photo mode	Modo foto
 Level {0}	Nivel {0}
 Level {0}!	¡Nivel {0}!
 {0} potato to level {1}	{0} patata para el nivel {1}
-{0} potatoes to level {1}	{0} patatas para el nivel {1}
+{0} potatoes to level {1}	Faltan {0} patatas para el nivel {1}
 All	Todos
 To do	Por hacer
 Earned	Logrados
@@ -2982,3 +2982,33 @@ So bright!	¡Cuánta luz!
 Hey, I was dancing!	¡Oye, estaba bailando!
 Nice kitchen!	¡Qué cocina más chula!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Cada sombrero y extra tiene sus trucos. Hace uno de vez en cuando, o tócala arriba para ver otro.
+You're level {0}	Eres nivel {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Tu nivel sube al pelar. Cuenta cada patata que pelas tú mismo.
+That's the top level!	¡Es el nivel máximo!
+The sticker changes colour every 10 levels.	La etiqueta cambia de color cada 10 niveles.
+Night {0}	Noche {0}
+Night {0} is over	Terminó la noche {0}
+Next night	Siguiente noche
+The end	Fin
+Free shift	Turno libre
+Monday	Lunes
+Tuesday	Martes
+Wednesday	Miércoles
+Thursday	Jueves
+Friday	Viernes
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Ratón para mirar, W A S D para andar, E o clic para usar, C para las cámaras
+Slide on the left to walk, drag on the right to look, tap things to use them	Desliza a la izquierda para caminar, a la derecha para mirar, toca para usar
+Check the parking lot camera	Mira la cámara del aparcamiento
+Check the kitchen camera	Mira la cámara de la cocina
+Check the drive-thru camera	Mira la cámara del autoservicio
+See who's at the back	Mira quién está atrás
+Look at Owen's jacket	Mira la chaqueta de Owen
+Get the lights back on	Vuelve a encender las luces
+Signal Dale with the lights	Haz señales a Dale con las luces
+Hide in the supply closet	Escóndete en el armario
+Hold E to hold your breath	Mantén E para aguantar la respiración
+Hold to hold your breath	Mantén pulsado para aguantar la respiración
+Don't move	No te muevas
+He heard you.	Te ha oído.
+[E]  Put it back	[E]  Dejarlo
+Tap to put it back	Toca para dejarlo

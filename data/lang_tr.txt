@@ -2380,7 +2380,7 @@ Photo mode	Fotoğraf modu
 Level {0}	Seviye {0}
 Level {0}!	Seviye {0}!
 {0} potato to level {1}	Seviye {1} için {0} patates
-{0} potatoes to level {1}	Seviye {1} için {0} patates
+{0} potatoes to level {1}	Seviye {1} için {0} patates kaldı
 All	Tümü
 To do	Yapılacak
 Earned	Kazanılan
@@ -2966,3 +2966,33 @@ So bright!	Çok parlak!
 Hey, I was dancing!	Hey, dans ediyordum!
 Nice kitchen!	Güzel mutfak!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Her şapkanın ve ekstranın kendi numaraları var. Ara sıra yapar ya da başka birini görmek için yukarıda ona dokun.
+You're level {0}	Seviyen: {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Soydukça seviyen artar. Kendi soyduğun her patates sayılır.
+That's the top level!	En yüksek seviye!
+The sticker changes colour every 10 levels.	Çıkartma her 10 seviyede renk değiştirir.
+Night {0}	Gece {0}
+Night {0} is over	Gece {0} bitti
+Next night	Sonraki gece
+The end	Son
+Free shift	Serbest vardiya
+Monday	Pazartesi
+Tuesday	Salı
+Wednesday	Çarşamba
+Thursday	Perşembe
+Friday	Cuma
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Fareyle bak, W A S D ile yürü, E veya tıkla kullan, C kameralar
+Slide on the left to walk, drag on the right to look, tap things to use them	Solda kaydır yürü, sağda sürükle bak, kullanmak için dokun
+Check the parking lot camera	Otopark kamerasına bak
+Check the kitchen camera	Mutfak kamerasına bak
+Check the drive-thru camera	Arabaya servis kamerasına bak
+See who's at the back	Arkada kim var, bak
+Look at Owen's jacket	Owen'ın ceketine bak
+Get the lights back on	Işıkları geri aç
+Signal Dale with the lights	Işıklarla Dale'e işaret ver
+Hide in the supply closet	Depo dolabına saklan
+Hold E to hold your breath	Nefesini tutmak için E’ye basılı tut
+Hold to hold your breath	Nefesini tutmak için basılı tut
+Don't move	Kıpırdama
+He heard you.	Seni duydu.
+[E]  Put it back	[E]  Geri koy
+Tap to put it back	Geri koymak için dokun

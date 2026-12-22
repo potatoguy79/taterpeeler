@@ -2945,3 +2945,33 @@ So bright!	C'est lumineux !
 Hey, I was dancing!	Hé, je dansais !
 Nice kitchen!	Jolie cuisine !
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Chaque chapeau et accessoire a ses tours. Elle en fait un de temps en temps, ou touche-la là-haut pour en voir un autre.
+You're level {0}	Tu es niveau {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Ton niveau monte quand tu épluches. Chaque patate épluchée par toi compte.
+That's the top level!	C'est le niveau maximum !
+The sticker changes colour every 10 levels.	L'autocollant change de couleur tous les 10 niveaux.
+Night {0}	Nuit {0}
+Night {0} is over	La nuit {0} est finie
+Next night	Nuit suivante
+The end	Fin
+Free shift	Service libre
+Monday	Lundi
+Tuesday	Mardi
+Wednesday	Mercredi
+Thursday	Jeudi
+Friday	Vendredi
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Souris pour regarder, W A S D pour marcher, E ou clic pour utiliser, C pour les caméras
+Slide on the left to walk, drag on the right to look, tap things to use them	Glisse à gauche pour marcher, à droite pour regarder, touche pour utiliser
+Check the parking lot camera	Regarde la caméra du parking
+Check the kitchen camera	Regarde la caméra de la cuisine
+Check the drive-thru camera	Regarde la caméra du drive
+See who's at the back	Va voir qui est derrière
+Look at Owen's jacket	Regarde la veste d'Owen
+Get the lights back on	Rallume les lumières
+Signal Dale with the lights	Fais signe à Dale avec les lumières
+Hide in the supply closet	Cache-toi dans le placard
+Hold E to hold your breath	Maintiens E pour retenir ton souffle
+Hold to hold your breath	Maintiens pour retenir ton souffle
+Don't move	Ne bouge pas
+He heard you.	Il t'a entendu.
+[E]  Put it back	[E]  Le reposer
+Tap to put it back	Touche pour le reposer

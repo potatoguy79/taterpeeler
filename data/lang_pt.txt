@@ -2380,7 +2380,7 @@ Photo mode	Modo foto
 Level {0}	Nível {0}
 Level {0}!	Nível {0}!
 {0} potato to level {1}	{0} batata para o nível {1}
-{0} potatoes to level {1}	{0} batatas para o nível {1}
+{0} potatoes to level {1}	Faltam {0} batatas para o nível {1}
 All	Todas
 To do	A fazer
 Earned	Conquistadas
@@ -2993,3 +2993,33 @@ So bright!	Que claridade!
 Hey, I was dancing!	Ei, eu estava dançando!
 Nice kitchen!	Que cozinha linda!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Cada chapéu e extra tem seus truques. Ele faz um de vez em quando, ou toque nele ali em cima para ver outro.
+You're level {0}	Você está no nível {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Seu nível sobe quando você descasca. Cada batata que você mesmo descasca conta.
+That's the top level!	É o nível máximo!
+The sticker changes colour every 10 levels.	O adesivo muda de cor a cada 10 níveis.
+Night {0}	Noite {0}
+Night {0} is over	A noite {0} acabou
+Next night	Próxima noite
+The end	Fim
+Free shift	Turno livre
+Monday	Segunda
+Tuesday	Terça
+Wednesday	Quarta
+Thursday	Quinta
+Friday	Sexta
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Mouse para olhar, W A S D para andar, E ou clique para usar, C para as câmeras
+Slide on the left to walk, drag on the right to look, tap things to use them	Deslize à esquerda para andar, arraste à direita para olhar, toque para usar
+Check the parking lot camera	Veja a câmera do estacionamento
+Check the kitchen camera	Veja a câmera da cozinha
+Check the drive-thru camera	Veja a câmera do drive-thru
+See who's at the back	Veja quem está nos fundos
+Look at Owen's jacket	Veja a jaqueta do Owen
+Get the lights back on	Acenda as luzes de novo
+Signal Dale with the lights	Sinalize para o Dale com as luzes
+Hide in the supply closet	Esconda-se no depósito
+Hold E to hold your breath	Segure E para prender a respiração
+Hold to hold your breath	Segure para prender a respiração
+Don't move	Não se mexa
+He heard you.	Ele ouviu você.
+[E]  Put it back	[E]  Guardar
+Tap to put it back	Toque para guardar

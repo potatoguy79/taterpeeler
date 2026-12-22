@@ -1,6 +1,20 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 85 | Dec 22, 2026
+- Tap your level (the sticker on the menu, or in Collection) and it says what it is and how many potatoes are left to the next one.
+- TaterCorner 2.0 (beta testers): a story, five nights long, Monday to Friday. Talk to the people at the window, pick what you say, read your texts, watch the cameras.
+- TaterCorner looks different: like an old film, with real light on the drivers' faces, and they turn to look at you.
+- TaterCorner's cameras look like an old security tape.
+- TaterCorner has a new title screen, and much less on the screen while you work: what they say, what to do next, and the order on its slip.
+- On a computer, the mouse looks around by itself at TaterCorner (click once to start, Esc to let go), and a click uses what's in the middle.
+- When the power goes out at TaterCorner, your phone is your flashlight.
+- Online TaterCorner matches are in 3D now, the same as on your own, and everyone gets the same cars with the same orders.
+- Nothing pops up in the middle of a TaterCorner shift any more. Pop-ups and messages wait until you leave.
+- The potato pet stays home when you work at TaterCorner.
+- TaterCorner's clocks run from 11 PM to 7 AM, as the sign says. They stopped at 2 AM.
+- At TaterCorner, drivers in low cars could be hidden under the window. You can see everyone now.
+
 == 84 | Dec 21, 2026
 - The potato pet doesn't talk any more. It still reacts to everything, with its face, its hops and little pictures.
 

@@ -2380,7 +2380,7 @@ Photo mode	Portrait mode
 Level {0}	Rank {0}
 Level {0}!	Rank {0}, arr!
 {0} potato to level {1}	{0} spud to rank {1}
-{0} potatoes to level {1}	{0} spuds to rank {1}
+{0} potatoes to level {1}	{0} spuds to level {1}
 All	All
 To do	Still to plunder
 Earned	Plundered
@@ -2658,3 +2658,33 @@ So bright!	So bright!
 Hey, I was dancing!	Oi, I was dancin'!
 Nice kitchen!	Fine galley!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Every hat an' extra has its own tricks. It does one now an' then, or tap it up there to see another.
+You're level {0}	Ye be level {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Yer level climbs as ye peel. Every spud ye peel yerself counts.
+That's the top level!	That be the top level!
+The sticker changes colour every 10 levels.	The sticker changes colour every 10 levels.
+Night {0}	Night {0}
+Night {0} is over	Night {0} be over
+Next night	Next night
+The end	The end
+Free shift	Free watch
+Monday	Monday
+Tuesday	Tuesday
+Wednesday	Wednesday
+Thursday	Thursday
+Friday	Friday
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Mouse to look, W A S D to walk, E or click to use, C for the spyglasses
+Slide on the left to walk, drag on the right to look, tap things to use them	Slide on the port side to walk, drag starboard to look, tap to use
+Check the parking lot camera	Check the lot spyglass
+Check the kitchen camera	Check the galley spyglass
+Check the drive-thru camera	Check the drive-thru spyglass
+See who's at the back	See who be at the back
+Look at Owen's jacket	Look at Owen's coat
+Get the lights back on	Get the lanterns lit again
+Signal Dale with the lights	Signal Dale with the lanterns
+Hide in the supply closet	Hide in the supply locker
+Hold E to hold your breath	Hold E to hold yer breath
+Hold to hold your breath	Hold to hold yer breath
+Don't move	Don't move
+He heard you.	He heard ye.
+[E]  Put it back	[E]  Put it back
+Tap to put it back	Tap to put it back

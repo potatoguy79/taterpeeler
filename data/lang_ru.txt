@@ -2409,7 +2409,7 @@ Photo mode	Фоторежим
 Level {0}	Уровень {0}
 Level {0}!	Уровень {0}!
 {0} potato to level {1}	До уровня {1}: ещё {0}
-{0} potatoes to level {1}	До уровня {1}: ещё {0}
+{0} potatoes to level {1}	До уровня {1} картофелин: {0}
 All	Все
 To do	Впереди
 Earned	Получено
@@ -3374,3 +3374,33 @@ So bright!	Как светло!
 Hey, I was dancing!	Эй, я же танцевал!
 Nice kitchen!	Классная кухня!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	У каждой шляпы и вещи свои трюки. Питомец показывает их время от времени, или нажми на него вверху, чтобы увидеть ещё.
+You're level {0}	Твой уровень: {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	Уровень растёт, когда ты чистишь. Считается каждая картошка, очищенная тобой.
+That's the top level!	Это максимальный уровень!
+The sticker changes colour every 10 levels.	Наклейка меняет цвет каждые 10 уровней.
+Night {0}	Ночь {0}
+Night {0} is over	Ночь {0} позади
+Next night	Следующая ночь
+The end	Конец
+Free shift	Свободная смена
+Monday	Понедельник
+Tuesday	Вторник
+Wednesday	Среда
+Thursday	Четверг
+Friday	Пятница
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	Мышь: осмотр, W A S D: ходьба, E или клик: использовать, C: камеры
+Slide on the left to walk, drag on the right to look, tap things to use them	Слева веди, чтобы идти, справа, чтобы смотреть, коснись, чтобы использовать
+Check the parking lot camera	Посмотри камеру на парковке
+Check the kitchen camera	Посмотри камеру на кухне
+Check the drive-thru camera	Посмотри камеру у окна выдачи
+See who's at the back	Посмотри, кто сзади
+Look at Owen's jacket	Осмотри куртку Оуэна
+Get the lights back on	Включи свет обратно
+Signal Dale with the lights	Подай Дейлу сигнал светом
+Hide in the supply closet	Спрячься в кладовке
+Hold E to hold your breath	Удерживай E, чтобы не дышать
+Hold to hold your breath	Удерживай, чтобы не дышать
+Don't move	Не двигайся
+He heard you.	Он тебя услышал.
+[E]  Put it back	[E]  Положить обратно
+Tap to put it back	Коснись, чтобы вернуть

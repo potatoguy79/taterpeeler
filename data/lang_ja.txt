@@ -3345,3 +3345,33 @@ So bright!	まぶしい！
 Hey, I was dancing!	おどってたのに！
 Nice kitchen!	すてきなキッチン！
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	帽子とアクセサリーごとにいろいろな特技があります。ときどき見せてくれます。上でタップすると別の特技が見られます。
+You're level {0}	レベル{0}です
+Your level goes up as you peel. Every potato you peel on your own counts.	皮をむくとレベルが上がります。自分でむいたポテトはすべて数えられます。
+That's the top level!	最高レベルです！
+The sticker changes colour every 10 levels.	シールの色は10レベルごとに変わります。
+Night {0}	{0}日目の夜
+Night {0} is over	{0}日目の夜が終わった
+Next night	次の夜
+The end	おわり
+Free shift	フリーシフト
+Monday	月曜日
+Tuesday	火曜日
+Wednesday	水曜日
+Thursday	木曜日
+Friday	金曜日
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	マウスで見回す、W A S Dで歩く、Eかクリックで使う、Cでカメラ
+Slide on the left to walk, drag on the right to look, tap things to use them	左をスライドで歩く、右をドラッグで見回す、タップで使う
+Check the parking lot camera	駐車場のカメラを見る
+Check the kitchen camera	キッチンのカメラを見る
+Check the drive-thru camera	ドライブスルーのカメラを見る
+See who's at the back	裏に誰がいるか見る
+Look at Owen's jacket	オーウェンの上着を見る
+Get the lights back on	明かりをつけ直す
+Signal Dale with the lights	明かりでデイルに合図する
+Hide in the supply closet	物置に隠れる
+Hold E to hold your breath	Eを押し続けて息を止める
+Hold to hold your breath	押し続けて息を止める
+Don't move	動くな
+He heard you.	聞かれた。
+[E]  Put it back	[E]  戻す
+Tap to put it back	タップして戻す

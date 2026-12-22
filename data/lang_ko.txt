@@ -3345,3 +3345,33 @@ So bright!	눈부셔!
 Hey, I was dancing!	춤추고 있었는데!
 Nice kitchen!	주방 멋지다!
 Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	모자와 액세서리마다 여러 재주가 있어요. 가끔 보여주고, 위에서 탭하면 다른 재주를 볼 수 있어요.
+You're level {0}	현재 레벨 {0}
+Your level goes up as you peel. Every potato you peel on your own counts.	감자를 깎으면 레벨이 올라요. 직접 깎은 감자는 모두 포함돼요.
+That's the top level!	최고 레벨이에요!
+The sticker changes colour every 10 levels.	스티커 색은 10레벨마다 바뀌어요.
+Night {0}	{0}번째 밤
+Night {0} is over	{0}번째 밤이 끝났다
+Next night	다음 밤
+The end	끝
+Free shift	자유 근무
+Monday	월요일
+Tuesday	화요일
+Wednesday	수요일
+Thursday	목요일
+Friday	금요일
+Mouse to look, W A S D to walk, E or click to use things, C for the cameras	마우스로 둘러보기, W A S D로 걷기, E 또는 클릭으로 사용, C로 카메라
+Slide on the left to walk, drag on the right to look, tap things to use them	왼쪽을 밀어 걷고, 오른쪽을 끌어 둘러보고, 탭해서 사용
+Check the parking lot camera	주차장 카메라 확인
+Check the kitchen camera	주방 카메라 확인
+Check the drive-thru camera	드라이브스루 카메라 확인
+See who's at the back	뒤쪽에 누가 있는지 확인
+Look at Owen's jacket	오언의 재킷 살펴보기
+Get the lights back on	불을 다시 켜기
+Signal Dale with the lights	불빛으로 데일에게 신호 보내기
+Hide in the supply closet	창고에 숨기
+Hold E to hold your breath	E를 누르고 숨 참기
+Hold to hold your breath	누르고 있으면 숨을 참아요
+Don't move	움직이지 마
+He heard you.	들켰다.
+[E]  Put it back	[E]  도로 넣기
+Tap to put it back	탭해서 도로 넣기
