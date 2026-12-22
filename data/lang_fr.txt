@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	Touche quelqu'un dans le
 The fry stand has upgrades that earn you more TaterCoins.	Le stand de frites a des améliorations qui rapportent plus de TaterCoins.
 Point at your potato pet, or tap it, and see what it does.	Pointe ta patate de compagnie, ou touche-la, et regarde ce qu’elle fait.
 Save to the cloud first, and your portfolio is made for you	Sauvegarde d'abord dans le cloud et ton portfolio sera créé
+TaterGuessr	TaterGuessr
+Weekly tournament	Tournoi de la semaine
+A different game each week, with prizes.	Un jeu différent chaque semaine, avec des prix.
+What's on, and what's coming up.	Ce qui se passe et ce qui arrive.
+Your best 60-second Rush this week counts.	Ton meilleur Rush de 60 secondes de la semaine compte.
+Your best game of TaterSlice this week counts.	Ta meilleure partie de TaterSlice de la semaine compte.
+Your best game of TaterGuessr this week counts.	Ta meilleure partie de TaterGuessr de la semaine compte.
+Couldn't reach the tournament. Try again in a moment	Tournoi injoignable. Réessaie dans un instant
+You came #{0} last week!	Tu as fini #{0} la semaine dernière !
+Here's your prize: {0} TaterCoins.	Voici ton prix : {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Ton prix du tournoi est prêt. Il est dans Explorer
+{0} d {1} h left	Encore {0} j {1} h
+{0} h {1} min left	Encore {0} h {1} min
+Your best: {0}. You're #{1}	Ton record : {0}. Tu es #{1}
+to take part	pour participer
+Standings	Classement
+Prizes, every Monday	Les prix, chaque lundi
+Everyone who plays	Tous ceux qui jouent
+Last week: {0}	La semaine dernière : {0}
+Next week: {0}	La semaine prochaine : {0}
+Snow, Santa, and TaterCoins to find.	De la neige, le Père Noël et des TaterCoins à trouver.
+A present behind a door, every day.	Un cadeau derrière une porte, chaque jour.
+Snowball season	Saison des boules de neige
+Snowball fights are open.	Les batailles de neige sont ouvertes.
+New Year's Eve	Réveillon du Nouvel An
+A countdown and fireworks at midnight.	Compte à rebours et feux d'artifice à minuit.
+The Turkey Potato is back.	La patate dinde est de retour.
+Your best 60-second Rush of the day counts.	Ton meilleur Rush de 60 secondes du jour compte.
+Open the present someone wrapped for you.	Ouvre le cadeau que quelqu'un t'a emballé.
+Tournament: Rush	Tournoi : Rush
+Tournament: TaterSlice	Tournoi : TaterSlice
+Tournament: TaterGuessr	Tournoi : TaterGuessr
+January	Janvier
+February	Février
+March	Mars
+April	Avril
+June	Juin
+July	Juillet
+August	Août
+September	Septembre
+October	Octobre
+November	Novembre
+December	Décembre
+Thu	Jeu
+Fri	Ven
+On now and coming up	En ce moment et bientôt
+Nothing on that day	Rien ce jour-là
+Tomorrow	Demain
+in {0} days	dans {0} jours
+Calendar	Calendrier
+Real street photos. Guess where, and what grows there.	De vraies photos de rue. Devine où c'est et ce qui y pousse.
+Where is it?	C'est où ?
+The same five places for everyone, {0} for all of them. The most points wins	Les mêmes cinq lieux pour tous, {0} en tout. Le plus de points gagne
+{0} km away	À {0} km
+On our way there...	On y va...
+Place {0} of {1}	Lieu {0} sur {1}
+{0} points	{0} points
+Photo: {0}, Mapillary, CC BY-SA	Photo : {0}, Mapillary, CC BY-SA
+Guess here	C'est ici
+Tap the map to open it	Touche la carte pour l'ouvrir
+Put a pin on the map	Place une épingle sur la carte
+Drag to look around	Glisse pour regarder autour
+Which potatoes grow here?	Quelles patates poussent ici ?
+Pick {0}	Choisis-en {0}
+Pick {0} of them	Choisis-en {0}
+Pick {0} of them#few	Choisis-en {0}
+That's my answer	C'est ma réponse
+Tap the ones that grow here	Touche celles qui poussent ici
+No pin on the map	Pas d’épingle sur la carte
+The place	Le lieu
+The potatoes	Les patates
+Next place	Lieu suivant
+See how you did	Voir ton résultat
+All five done!	Les cinq sont faits !
+Waiting for everyone else	En attente des autres
+Look around a real street, somewhere potatoes grow.	Regarde une vraie rue, là où poussent des patates.
+Put a pin on the map where you think it is.	Place une épingle là où tu penses que c'est.
+Then pick the potatoes that grow there.	Puis choisis les patates qui y poussent.
+A new best!	Nouveau record !
+That's all five	C'étaient les cinq
+{0} of 50,000 points	{0} points sur 50 000

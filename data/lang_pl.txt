@@ -2519,3 +2519,84 @@ Tap someone on the leaderboard to add them as a friend.	Dotknij kogoś w ranking
 The fry stand has upgrades that earn you more TaterCoins.	Stoisko z frytkami ma ulepszenia, które dają więcej TaterCoins.
 Point at your potato pet, or tap it, and see what it does.	Wskaż ziemniaczanego pupila albo go dotknij i zobacz, co zrobi.
 Save to the cloud first, and your portfolio is made for you	Najpierw zapisz w chmurze, a portfolio powstanie samo
+TaterGuessr	TaterGuessr
+Weekly tournament	Turniej tygodnia
+A different game each week, with prizes.	Co tydzień inna gra i nagrody.
+What's on, and what's coming up.	Co się dzieje i co nadchodzi.
+Your best 60-second Rush this week counts.	Liczy się twój najlepszy 60-sekundowy Rush w tygodniu.
+Your best game of TaterSlice this week counts.	Liczy się twoja najlepsza gra w TaterSlice w tygodniu.
+Your best game of TaterGuessr this week counts.	Liczy się twoja najlepsza gra w TaterGuessr w tygodniu.
+Couldn't reach the tournament. Try again in a moment	Brak połączenia z turniejem. Spróbuj za chwilę
+You came #{0} last week!	W zeszłym tygodniu: miejsce {0}!
+Here's your prize: {0} TaterCoins.	Oto twoja nagroda: {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Nagroda z turnieju czeka. Znajdziesz ją w Odkrywaj
+{0} d {1} h left	Zostało {0} d {1} h
+{0} h {1} min left	Zostało {0} h {1} min
+Your best: {0}. You're #{1}	Twój rekord: {0}. Miejsce {1}
+to take part	aby wziąć udział
+Standings	Klasyfikacja
+Prizes, every Monday	Nagrody w każdy poniedziałek
+Everyone who plays	Każdy, kto zagra
+Last week: {0}	Zeszły tydzień: {0}
+Next week: {0}	Za tydzień: {0}
+Snow, Santa, and TaterCoins to find.	Śnieg, Mikołaj i TaterCoins do znalezienia.
+A present behind a door, every day.	Codziennie prezent za drzwiczkami.
+Snowball season	Sezon na śnieżki
+Snowball fights are open.	Można grać w śnieżki.
+New Year's Eve	Sylwester
+A countdown and fireworks at midnight.	Odliczanie i fajerwerki o północy.
+The Turkey Potato is back.	Ziemniak-indyk wraca.
+Your best 60-second Rush of the day counts.	Liczy się najlepszy 60-sekundowy Rush dnia.
+Open the present someone wrapped for you.	Otwórz prezent, który ktoś dla ciebie zapakował.
+Tournament: Rush	Turniej: Rush
+Tournament: TaterSlice	Turniej: TaterSlice
+Tournament: TaterGuessr	Turniej: TaterGuessr
+January	Styczeń
+February	Luty
+March	Marzec
+April	Kwiecień
+June	Czerwiec
+July	Lipiec
+August	Sierpień
+September	Wrzesień
+October	Październik
+November	Listopad
+December	Grudzień
+Thu	Czw
+Fri	Pt
+On now and coming up	Teraz i wkrótce
+Nothing on that day	Tego dnia nic się nie dzieje
+Tomorrow	Jutro
+in {0} days	za {0} dni
+Calendar	Kalendarz
+Real street photos. Guess where, and what grows there.	Prawdziwe zdjęcia ulic. Zgadnij, gdzie to i co tam rośnie.
+Where is it?	Gdzie to jest?
+The same five places for everyone, {0} for all of them. The most points wins	Te same pięć miejsc dla wszystkich, {0} na całość. Wygrywa najwięcej punktów
+{0} km away	{0} km stąd
+On our way there...	Już tam jedziemy...
+Place {0} of {1}	Miejsce {0} z {1}
+{0} points	{0} pkt
+Photo: {0}, Mapillary, CC BY-SA	Zdjęcie: {0}, Mapillary, CC BY-SA
+Guess here	Zgaduję tutaj
+Tap the map to open it	Dotknij mapy, aby ją otworzyć
+Put a pin on the map	Wbij pinezkę na mapie
+Drag to look around	Przeciągnij, by się rozejrzeć
+Which potatoes grow here?	Jakie ziemniaki tu rosną?
+Pick {0}	Wybierz {0}
+Pick {0} of them	Wybierz {0}
+Pick {0} of them#few	Wybierz {0}
+That's my answer	To moja odpowiedź
+Tap the ones that grow here	Dotknij tych, które tu rosną
+No pin on the map	Brak pinezki na mapie
+The place	Miejsce
+The potatoes	Ziemniaki
+Next place	Następne miejsce
+See how you did	Zobacz wynik
+All five done!	Wszystkie pięć gotowe!
+Waiting for everyone else	Czekamy na pozostałych
+Look around a real street, somewhere potatoes grow.	Rozejrzyj się po prawdziwej ulicy tam, gdzie rosną ziemniaki.
+Put a pin on the map where you think it is.	Wbij pinezkę tam, gdzie to według ciebie jest.
+Then pick the potatoes that grow there.	Potem wybierz ziemniaki, które tam rosną.
+A new best!	Nowy rekord!
+That's all five	To już wszystkie pięć
+{0} of 50,000 points	{0} z 50 000 punktów

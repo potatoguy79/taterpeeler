@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	Toca a alguien en la cla
 The fry stand has upgrades that earn you more TaterCoins.	El puesto de patatas fritas tiene mejoras que te dan más TaterCoins.
 Point at your potato pet, or tap it, and see what it does.	Señala a tu mascota patata, o tócala, y mira qué hace.
 Save to the cloud first, and your portfolio is made for you	Guarda primero en la nube y tendrás tu portafolio
+TaterGuessr	TaterGuessr
+Weekly tournament	Torneo semanal
+A different game each week, with prizes.	Un juego distinto cada semana, con premios.
+What's on, and what's coming up.	Lo que hay y lo que viene.
+Your best 60-second Rush this week counts.	Cuenta tu mejor Rush de 60 segundos de la semana.
+Your best game of TaterSlice this week counts.	Cuenta tu mejor partida de TaterSlice de la semana.
+Your best game of TaterGuessr this week counts.	Cuenta tu mejor partida de TaterGuessr de la semana.
+Couldn't reach the tournament. Try again in a moment	No se pudo conectar con el torneo. Intenta de nuevo en un momento
+You came #{0} last week!	¡Quedaste #{0} la semana pasada!
+Here's your prize: {0} TaterCoins.	Aquí está tu premio: {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Tu premio del torneo está listo. Está en Explorar
+{0} d {1} h left	Quedan {0} d {1} h
+{0} h {1} min left	Quedan {0} h {1} min
+Your best: {0}. You're #{1}	Tu mejor: {0}. Vas #{1}
+to take part	para participar
+Standings	Clasificación
+Prizes, every Monday	Premios, todos los lunes
+Everyone who plays	Todos los que juegan
+Last week: {0}	La semana pasada: {0}
+Next week: {0}	La próxima semana: {0}
+Snow, Santa, and TaterCoins to find.	Nieve, Papá Noel y TaterCoins por encontrar.
+A present behind a door, every day.	Un regalo tras una puerta, cada día.
+Snowball season	Temporada de bolas de nieve
+Snowball fights are open.	Las guerras de nieve están abiertas.
+New Year's Eve	Nochevieja
+A countdown and fireworks at midnight.	Cuenta atrás y fuegos artificiales a medianoche.
+The Turkey Potato is back.	Vuelve la patata pavo.
+Your best 60-second Rush of the day counts.	Cuenta tu mejor Rush de 60 segundos del día.
+Open the present someone wrapped for you.	Abre el regalo que alguien envolvió para ti.
+Tournament: Rush	Torneo: Rush
+Tournament: TaterSlice	Torneo: TaterSlice
+Tournament: TaterGuessr	Torneo: TaterGuessr
+January	Enero
+February	Febrero
+March	Marzo
+April	Abril
+June	Junio
+July	Julio
+August	Agosto
+September	Septiembre
+October	Octubre
+November	Noviembre
+December	Diciembre
+Thu	Jue
+Fri	Vie
+On now and coming up	Ahora y próximamente
+Nothing on that day	Nada ese día
+Tomorrow	Mañana
+in {0} days	en {0} días
+Calendar	Calendario
+Real street photos. Guess where, and what grows there.	Fotos reales de calles. Adivina dónde es y qué crece ahí.
+Where is it?	¿Dónde es?
+The same five places for everyone, {0} for all of them. The most points wins	Los mismos cinco lugares para todos, {0} en total. Gana quien tenga más puntos
+{0} km away	A {0} km
+On our way there...	Vamos para allá...
+Place {0} of {1}	Lugar {0} de {1}
+{0} points	{0} puntos
+Photo: {0}, Mapillary, CC BY-SA	Foto: {0}, Mapillary, CC BY-SA
+Guess here	Adivinar aquí
+Tap the map to open it	Toca el mapa para abrirlo
+Put a pin on the map	Pon un pin en el mapa
+Drag to look around	Arrastra para mirar alrededor
+Which potatoes grow here?	¿Qué patatas crecen aquí?
+Pick {0}	Elige {0}
+Pick {0} of them	Elige {0}
+Pick {0} of them#few	Elige {0}
+That's my answer	Esa es mi respuesta
+Tap the ones that grow here	Toca las que crecen aquí
+No pin on the map	Sin pin en el mapa
+The place	El lugar
+The potatoes	Las patatas
+Next place	Siguiente lugar
+See how you did	Ver cómo te fue
+All five done!	¡Listos los cinco!
+Waiting for everyone else	Esperando a los demás
+Look around a real street, somewhere potatoes grow.	Mira una calle real, en algún lugar donde crecen patatas.
+Put a pin on the map where you think it is.	Pon un pin en el mapa donde creas que es.
+Then pick the potatoes that grow there.	Luego elige las patatas que crecen ahí.
+A new best!	¡Nuevo récord!
+That's all five	Esos son los cinco
+{0} of 50,000 points	{0} de 50,000 puntos

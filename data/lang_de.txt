@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	Tippe jemanden in der Be
 The fry stand has upgrades that earn you more TaterCoins.	Der Pommesstand hat Verbesserungen, die dir mehr TaterCoins bringen.
 Point at your potato pet, or tap it, and see what it does.	Zeig auf dein Kartoffeltier oder tippe es an und schau, was passiert.
 Save to the cloud first, and your portfolio is made for you	Speichere zuerst in der Cloud, dann bekommst du dein Portfolio
+TaterGuessr	TaterGuessr
+Weekly tournament	Wochenturnier
+A different game each week, with prizes.	Jede Woche ein anderes Spiel, mit Preisen.
+What's on, and what's coming up.	Was läuft und was bald kommt.
+Your best 60-second Rush this week counts.	Dein bester 60-Sekunden-Rush der Woche zählt.
+Your best game of TaterSlice this week counts.	Dein bestes TaterSlice der Woche zählt.
+Your best game of TaterGuessr this week counts.	Dein bestes TaterGuessr der Woche zählt.
+Couldn't reach the tournament. Try again in a moment	Turnier nicht erreichbar. Versuch es gleich noch mal
+You came #{0} last week!	Du warst letzte Woche #{0}!
+Here's your prize: {0} TaterCoins.	Dein Preis: {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Dein Turnierpreis ist da. Du findest ihn unter Entdecken
+{0} d {1} h left	Noch {0} T. {1} Std.
+{0} h {1} min left	Noch {0} Std. {1} Min.
+Your best: {0}. You're #{1}	Dein Rekord: {0}. Du bist #{1}
+to take part	um mitzumachen
+Standings	Rangliste
+Prizes, every Monday	Preise, jeden Montag
+Everyone who plays	Alle, die mitspielen
+Last week: {0}	Letzte Woche: {0}
+Next week: {0}	Nächste Woche: {0}
+Snow, Santa, and TaterCoins to find.	Schnee, Santa und TaterCoins zum Finden.
+A present behind a door, every day.	Jeden Tag ein Geschenk hinter einem Türchen.
+Snowball season	Schneeballsaison
+Snowball fights are open.	Schneeballschlachten sind offen.
+New Year's Eve	Silvester
+A countdown and fireworks at midnight.	Countdown und Feuerwerk um Mitternacht.
+The Turkey Potato is back.	Die Truthahn-Kartoffel ist zurück.
+Your best 60-second Rush of the day counts.	Dein bester 60-Sekunden-Rush des Tages zählt.
+Open the present someone wrapped for you.	Öffne das Geschenk, das jemand für dich verpackt hat.
+Tournament: Rush	Turnier: Rush
+Tournament: TaterSlice	Turnier: TaterSlice
+Tournament: TaterGuessr	Turnier: TaterGuessr
+January	Januar
+February	Februar
+March	März
+April	April
+June	Juni
+July	Juli
+August	August
+September	September
+October	Oktober
+November	November
+December	Dezember
+Thu	Do
+Fri	Fr
+On now and coming up	Jetzt und demnächst
+Nothing on that day	An dem Tag ist nichts los
+Tomorrow	Morgen
+in {0} days	in {0} Tagen
+Calendar	Kalender
+Real street photos. Guess where, and what grows there.	Echte Straßenfotos. Rate, wo es ist und was dort wächst.
+Where is it?	Wo ist das?
+The same five places for everyone, {0} for all of them. The most points wins	Dieselben fünf Orte für alle, {0} für alle zusammen. Die meisten Punkte gewinnen
+{0} km away	{0} km entfernt
+On our way there...	Wir sind unterwegs ...
+Place {0} of {1}	Ort {0} von {1}
+{0} points	{0} Punkte
+Photo: {0}, Mapillary, CC BY-SA	Foto: {0}, Mapillary, CC BY-SA
+Guess here	Hier tippen
+Tap the map to open it	Tippe auf die Karte, um sie zu öffnen
+Put a pin on the map	Setz eine Nadel auf die Karte
+Drag to look around	Ziehen, um dich umzusehen
+Which potatoes grow here?	Welche Kartoffeln wachsen hier?
+Pick {0}	Wähle {0}
+Pick {0} of them	Wähle {0} davon
+Pick {0} of them#few	Wähle {0} davon
+That's my answer	Das ist meine Antwort
+Tap the ones that grow here	Tippe die an, die hier wachsen
+No pin on the map	Keine Nadel auf der Karte
+The place	Der Ort
+The potatoes	Die Kartoffeln
+Next place	Nächster Ort
+See how you did	Zum Ergebnis
+All five done!	Alle fünf geschafft!
+Waiting for everyone else	Warten auf die anderen
+Look around a real street, somewhere potatoes grow.	Sieh dich auf einer echten Straße um, wo Kartoffeln wachsen.
+Put a pin on the map where you think it is.	Setz eine Nadel dorthin, wo du es vermutest.
+Then pick the potatoes that grow there.	Wähle dann die Kartoffeln, die dort wachsen.
+A new best!	Neuer Rekord!
+That's all five	Das waren alle fünf
+{0} of 50,000 points	{0} von 50.000 Punkten

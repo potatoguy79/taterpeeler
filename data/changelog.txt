@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 76 | Dec 21, 2026
+- New: weekly tournaments. A different game every week, Monday to Sunday. Your best score counts, and on Monday the prizes go out: 3,000 TaterCoins for first, and something for everyone who played.
+- New: a calendar with everything that's on and coming up. Tap a day to see what's happening, or an event that's on to go to it.
+- Both are in Explore, under "On now". Explore's dot comes back when a tournament prize is waiting for you.
+
 == 75 | Dec 21, 2026
 - Your potato pet notices a lot more. It gasps when an epic or legendary potato comes in, or when you beat your longest peel.
 - It's proud of you: a star over its head for a new achievement, a level up, a Rush record or a TaterMaster win.

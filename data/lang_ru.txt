@@ -2519,3 +2519,84 @@ Tap someone on the leaderboard to add them as a friend.	Нажми на игро
 The fry stand has upgrades that earn you more TaterCoins.	В ларьке с картошкой фри есть улучшения, которые приносят больше TaterCoins.
 Point at your potato pet, or tap it, and see what it does.	Наведи на картофельного питомца или нажми на него и посмотри, что будет.
 Save to the cloud first, and your portfolio is made for you	Сначала сохранись в облаке, и портфолио появится
+TaterGuessr	TaterGuessr
+Weekly tournament	Турнир недели
+A different game each week, with prizes.	Каждую неделю новая игра и призы.
+What's on, and what's coming up.	Что идёт сейчас и что скоро.
+Your best 60-second Rush this week counts.	Засчитывается лучший 60-секундный Rush за неделю.
+Your best game of TaterSlice this week counts.	Засчитывается лучшая игра в TaterSlice за неделю.
+Your best game of TaterGuessr this week counts.	Засчитывается лучшая игра в TaterGuessr за неделю.
+Couldn't reach the tournament. Try again in a moment	Не удалось связаться с турниром. Попробуй чуть позже
+You came #{0} last week!	На прошлой неделе ты занял место №{0}!
+Here's your prize: {0} TaterCoins.	Твой приз: {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Приз за турнир готов. Он в разделе «Обзор»
+{0} d {1} h left	Осталось {0} д {1} ч
+{0} h {1} min left	Осталось {0} ч {1} мин
+Your best: {0}. You're #{1}	Твой рекорд: {0}. Место №{1}
+to take part	чтобы участвовать
+Standings	Таблица
+Prizes, every Monday	Призы каждый понедельник
+Everyone who plays	Все участники
+Last week: {0}	Прошлая неделя: {0}
+Next week: {0}	Следующая неделя: {0}
+Snow, Santa, and TaterCoins to find.	Снег, Санта и спрятанные TaterCoins.
+A present behind a door, every day.	Каждый день подарок за дверцей.
+Snowball season	Сезон снежков
+Snowball fights are open.	Можно играть в снежки.
+New Year's Eve	Новогодняя ночь
+A countdown and fireworks at midnight.	Отсчёт и салют в полночь.
+The Turkey Potato is back.	Картошка-индейка вернулась.
+Your best 60-second Rush of the day counts.	Засчитывается лучший 60-секундный Rush за день.
+Open the present someone wrapped for you.	Открой подарок, который для тебя завернули.
+Tournament: Rush	Турнир: Rush
+Tournament: TaterSlice	Турнир: TaterSlice
+Tournament: TaterGuessr	Турнир: TaterGuessr
+January	Январь
+February	Февраль
+March	Март
+April	Апрель
+June	Июнь
+July	Июль
+August	Август
+September	Сентябрь
+October	Октябрь
+November	Ноябрь
+December	Декабрь
+Thu	Чт
+Fri	Пт
+On now and coming up	Сейчас и скоро
+Nothing on that day	В этот день ничего нет
+Tomorrow	Завтра
+in {0} days	через {0} дн.
+Calendar	Календарь
+Real street photos. Guess where, and what grows there.	Настоящие фото улиц. Угадай, где это и что там растёт.
+Where is it?	Где это?
+The same five places for everyone, {0} for all of them. The most points wins	Одни и те же пять мест для всех, {0} на всё. Побеждает набравший больше очков
+{0} km away	В {0} км от места
+On our way there...	Уже в пути...
+Place {0} of {1}	Место {0} из {1}
+{0} points	{0} очк.
+Photo: {0}, Mapillary, CC BY-SA	Фото: {0}, Mapillary, CC BY-SA
+Guess here	Это здесь
+Tap the map to open it	Нажми на карту, чтобы открыть
+Put a pin on the map	Поставь метку на карте
+Drag to look around	Веди пальцем, чтобы осмотреться
+Which potatoes grow here?	Какая картошка здесь растёт?
+Pick {0}	Выбери {0}
+Pick {0} of them	Выбери {0}
+Pick {0} of them#few	Выбери {0}
+That's my answer	Это мой ответ
+Tap the ones that grow here	Нажми на те, что здесь растут
+No pin on the map	На карте нет метки
+The place	Место
+The potatoes	Картошка
+Next place	Следующее место
+See how you did	Посмотреть итог
+All five done!	Все пять готовы!
+Waiting for everyone else	Ждём остальных
+Look around a real street, somewhere potatoes grow.	Осмотрись на настоящей улице там, где растёт картошка.
+Put a pin on the map where you think it is.	Поставь метку там, где это, по-твоему.
+Then pick the potatoes that grow there.	Затем выбери картошку, которая там растёт.
+A new best!	Новый рекорд!
+That's all five	Это все пять
+{0} of 50,000 points	{0} из 50 000 очков

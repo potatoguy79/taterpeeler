@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	点排行榜上的人可
 The fry stand has upgrades that earn you more TaterCoins.	薯条摊可以升级，让你赚更多TaterCoins。
 Point at your potato pet, or tap it, and see what it does.	指向或点一下你的土豆宠物，看看它的反应。
 Save to the cloud first, and your portfolio is made for you	先保存到云端，主页就会自动创建
+TaterGuessr	TaterGuessr
+Weekly tournament	每周锦标赛
+A different game each week, with prizes.	每周一个不同的游戏，还有奖品。
+What's on, and what's coming up.	正在进行和即将到来的活动。
+Your best 60-second Rush this week counts.	本周最佳的60秒Rush成绩有效。
+Your best game of TaterSlice this week counts.	本周最佳的TaterSlice成绩有效。
+Your best game of TaterGuessr this week counts.	本周最佳的TaterGuessr成绩有效。
+Couldn't reach the tournament. Try again in a moment	无法连接锦标赛，请稍后再试
+You came #{0} last week!	你上周排名第{0}！
+Here's your prize: {0} TaterCoins.	你的奖品：{0} TaterCoins。
+Your tournament prize is ready. It's in Explore	你的锦标赛奖品已准备好，在“探索”里
+{0} d {1} h left	还剩{0}天{1}小时
+{0} h {1} min left	还剩{0}小时{1}分钟
+Your best: {0}. You're #{1}	你的最佳：{0}，排名第{1}
+to take part	即可参加
+Standings	排名
+Prizes, every Monday	奖品，每周一发放
+Everyone who plays	所有参加者
+Last week: {0}	上周：{0}
+Next week: {0}	下周：{0}
+Snow, Santa, and TaterCoins to find.	雪花、圣诞老人，还有TaterCoins可找。
+A present behind a door, every day.	每天打开一扇门，收一份礼物。
+Snowball season	雪仗季
+Snowball fights are open.	可以打雪仗了。
+New Year's Eve	跨年夜
+A countdown and fireworks at midnight.	午夜倒计时和烟花。
+The Turkey Potato is back.	火鸡土豆回来了。
+Your best 60-second Rush of the day counts.	当天最佳的60秒Rush成绩有效。
+Open the present someone wrapped for you.	打开别人为你包好的礼物。
+Tournament: Rush	锦标赛：Rush
+Tournament: TaterSlice	锦标赛：TaterSlice
+Tournament: TaterGuessr	锦标赛：TaterGuessr
+January	1月
+February	2月
+March	3月
+April	4月
+June	6月
+July	7月
+August	8月
+September	9月
+October	10月
+November	11月
+December	12月
+Thu	四
+Fri	五
+On now and coming up	正在进行和即将到来
+Nothing on that day	当天没有活动
+Tomorrow	明天
+in {0} days	{0}天后
+Calendar	日历
+Real street photos. Guess where, and what grows there.	真实街景照片，猜猜在哪里、那里种什么土豆。
+Where is it?	这是哪里？
+The same five places for everyone, {0} for all of them. The most points wins	所有人相同的五个地点，总共{0}，得分最高者获胜
+{0} km away	相差{0}公里
+On our way there...	正在前往……
+Place {0} of {1}	第{0}处，共{1}处
+{0} points	{0}分
+Photo: {0}, Mapillary, CC BY-SA	照片：{0}，Mapillary，CC BY-SA
+Guess here	就猜这里
+Tap the map to open it	点按地图打开
+Put a pin on the map	在地图上放图钉
+Drag to look around	拖动环顾四周
+Which potatoes grow here?	这里种哪些土豆？
+Pick {0}	选{0}个
+Pick {0} of them	选{0}个
+Pick {0} of them#few	选{0}个
+That's my answer	就选这些
+Tap the ones that grow here	点选这里种植的土豆
+No pin on the map	地图上没有图钉
+The place	地点
+The potatoes	土豆
+Next place	下一处
+See how you did	查看成绩
+All five done!	五处全部完成！
+Waiting for everyone else	等待其他玩家
+Look around a real street, somewhere potatoes grow.	环顾一条真实的街道，附近种着土豆。
+Put a pin on the map where you think it is.	在你认为的位置放上图钉。
+Then pick the potatoes that grow there.	然后选出那里种的土豆。
+A new best!	新纪录！
+That's all five	五处都完成了
+{0} of 50,000 points	{0}/50,000分

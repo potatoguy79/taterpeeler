@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	Tap a soul on the leader
 The fry stand has upgrades that earn you more TaterCoins.	The fry stand has upgrades that earn ye more TaterCoins.
 Point at your potato pet, or tap it, and see what it does.	Point at yer spud pet, or tap it, and see what it does.
 Save to the cloud first, and your portfolio is made for you	Save to the cloud first, and yer portfolio be made for ye
+TaterGuessr	TaterGuessr
+Weekly tournament	Weekly tourney
+A different game each week, with prizes.	A new game each week, with booty.
+What's on, and what's coming up.	What be on, and what be comin'.
+Your best 60-second Rush this week counts.	Yer best 60-second Rush this week counts.
+Your best game of TaterSlice this week counts.	Yer best TaterSlice this week counts.
+Your best game of TaterGuessr this week counts.	Yer best TaterGuessr this week counts.
+Couldn't reach the tournament. Try again in a moment	Couldn't hail the tourney. Try again soon
+You came #{0} last week!	Ye came #{0} last week!
+Here's your prize: {0} TaterCoins.	Here be yer booty: {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Yer tourney booty awaits. 'Tis in Chart
+{0} d {1} h left	{0} d {1} h left
+{0} h {1} min left	{0} h {1} min left
+Your best: {0}. You're #{1}	Yer best: {0}. Ye be #{1}
+to take part	to join in
+Standings	Standings
+Prizes, every Monday	Booty, every Monday
+Everyone who plays	All hands who play
+Last week: {0}	Last week: {0}
+Next week: {0}	Next week: {0}
+Snow, Santa, and TaterCoins to find.	Snow, Santa, an' TaterCoins to plunder.
+A present behind a door, every day.	A gift behind a hatch, each day.
+Snowball season	Snowball season
+Snowball fights are open.	Snowball battles be open.
+New Year's Eve	New Year's Eve
+A countdown and fireworks at midnight.	A countdown and cannon fire at midnight.
+The Turkey Potato is back.	The Turkey Spud be back.
+Your best 60-second Rush of the day counts.	Yer best 60-second Rush o the day counts.
+Open the present someone wrapped for you.	Open the gift some soul wrapped for ye.
+Tournament: Rush	Tourney: Rush
+Tournament: TaterSlice	Tourney: TaterSlice
+Tournament: TaterGuessr	Tourney: TaterGuessr
+January	January
+February	February
+March	March
+April	April
+June	June
+July	July
+August	August
+September	September
+October	October
+November	November
+December	December
+Thu	Thu
+Fri	Fri
+On now and coming up	On now an' comin' up
+Nothing on that day	Naught on that day
+Tomorrow	On the morrow
+in {0} days	in {0} days
+Calendar	Almanac
+Real street photos. Guess where, and what grows there.	Real street portraits. Guess where, and what grows there.
+Where is it?	Where be it?
+The same five places for everyone, {0} for all of them. The most points wins	The same five places for all hands, {0} for the lot. Most points wins
+{0} km away	{0} km off
+On our way there...	Settin sail...
+Place {0} of {1}	Place {0} o' {1}
+{0} points	{0} points
+Photo: {0}, Mapillary, CC BY-SA	Photo: {0}, Mapillary, CC BY-SA
+Guess here	Drop anchor here
+Tap the map to open it	Tap the chart to unroll it
+Put a pin on the map	Stick a pin in the chart
+Drag to look around	Drag to spy about
+Which potatoes grow here?	Which spuds grow here?
+Pick {0}	Pick {0}
+Pick {0} of them	Pick {0} o' them
+Pick {0} of them#few	Pick {0} o' them
+That's my answer	That be me answer
+Tap the ones that grow here	Tap them that grow here
+No pin on the map	No pin in the chart
+The place	The place
+The potatoes	The spuds
+Next place	Next port
+See how you did	See how ye fared
+All five done!	All five done!
+Waiting for everyone else	Waitin for the rest o the crew
+Look around a real street, somewhere potatoes grow.	Spy about a real street, somewhere spuds grow.
+Put a pin on the map where you think it is.	Stick a pin where ye reckon it be.
+Then pick the potatoes that grow there.	Then pick the spuds that grow there.
+A new best!	A new best!
+That's all five	That be all five
+{0} of 50,000 points	{0} o' 50,000 points

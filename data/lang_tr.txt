@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	Arkadaş eklemek için s
 The fry stand has upgrades that earn you more TaterCoins.	Kızartma tezgâhının daha çok TaterCoins kazandıran yükseltmeleri var.
 Point at your potato pet, or tap it, and see what it does.	Patates evcilini göster ya da ona dokun, bak ne yapıyor.
 Save to the cloud first, and your portfolio is made for you	Önce buluta kaydet, portfolyon hazır olsun
+TaterGuessr	TaterGuessr
+Weekly tournament	Haftalık turnuva
+A different game each week, with prizes.	Her hafta farklı bir oyun ve ödüller.
+What's on, and what's coming up.	Şu an olanlar ve yaklaşanlar.
+Your best 60-second Rush this week counts.	Bu haftaki en iyi 60 saniyelik Rush skorun sayılır.
+Your best game of TaterSlice this week counts.	Bu haftaki en iyi TaterSlice skorun sayılır.
+Your best game of TaterGuessr this week counts.	Bu haftaki en iyi TaterGuessr skorun sayılır.
+Couldn't reach the tournament. Try again in a moment	Turnuvaya ulaşılamadı. Birazdan tekrar dene
+You came #{0} last week!	Geçen hafta {0}. oldun!
+Here's your prize: {0} TaterCoins.	Ödülün: {0} TaterCoins.
+Your tournament prize is ready. It's in Explore	Turnuva ödülün hazır. Keşfet sayfasında
+{0} d {1} h left	{0} g {1} sa kaldı
+{0} h {1} min left	{0} sa {1} dk kaldı
+Your best: {0}. You're #{1}	En iyin: {0}. Sıran: {1}
+to take part	katılmak için
+Standings	Sıralama
+Prizes, every Monday	Ödüller, her pazartesi
+Everyone who plays	Oynayan herkes
+Last week: {0}	Geçen hafta: {0}
+Next week: {0}	Gelecek hafta: {0}
+Snow, Santa, and TaterCoins to find.	Kar, Noel Baba ve bulunacak TaterCoins.
+A present behind a door, every day.	Her gün bir kapının ardında hediye.
+Snowball season	Kar topu mevsimi
+Snowball fights are open.	Kar topu savaşları açık.
+New Year's Eve	Yılbaşı gecesi
+A countdown and fireworks at midnight.	Gece yarısı geri sayım ve havai fişekler.
+The Turkey Potato is back.	Hindi patates geri döndü.
+Your best 60-second Rush of the day counts.	Günün en iyi 60 saniyelik Rush skorun sayılır.
+Open the present someone wrapped for you.	Birinin senin için paketlediği hediyeyi aç.
+Tournament: Rush	Turnuva: Rush
+Tournament: TaterSlice	Turnuva: TaterSlice
+Tournament: TaterGuessr	Turnuva: TaterGuessr
+January	Ocak
+February	Şubat
+March	Mart
+April	Nisan
+June	Haziran
+July	Temmuz
+August	Ağustos
+September	Eylül
+October	Ekim
+November	Kasım
+December	Aralık
+Thu	Per
+Fri	Cum
+On now and coming up	Şu an ve yakında
+Nothing on that day	O gün bir şey yok
+Tomorrow	Yarın
+in {0} days	{0} gün sonra
+Calendar	Takvim
+Real street photos. Guess where, and what grows there.	Gerçek sokak fotoğrafları. Nerede ve ne yetiştiğini tahmin et.
+Where is it?	Burası neresi?
+The same five places for everyone, {0} for all of them. The most points wins	Herkes için aynı beş yer, toplam {0}. En çok puan kazanır
+{0} km away	{0} km uzakta
+On our way there...	Yoldayız...
+Place {0} of {1}	Yer {0}/{1}
+{0} points	{0} puan
+Photo: {0}, Mapillary, CC BY-SA	Fotoğraf: {0}, Mapillary, CC BY-SA
+Guess here	Burası
+Tap the map to open it	Açmak için haritaya dokun
+Put a pin on the map	Haritaya iğne koy
+Drag to look around	Etrafa bakmak için sürükle
+Which potatoes grow here?	Burada hangi patatesler yetişir?
+Pick {0}	{0} tane seç
+Pick {0} of them	{0} tane seç
+Pick {0} of them#few	{0} tane seç
+That's my answer	Cevabım bu
+Tap the ones that grow here	Burada yetişenlere dokun
+No pin on the map	Haritada iğne yok
+The place	Yer
+The potatoes	Patatesler
+Next place	Sonraki yer
+See how you did	Sonucu gör
+All five done!	Beşi de tamam!
+Waiting for everyone else	Diğerleri bekleniyor
+Look around a real street, somewhere potatoes grow.	Patates yetişen bir yerdeki gerçek bir sokağa bak.
+Put a pin on the map where you think it is.	Neresi olduğunu düşünüyorsan oraya iğne koy.
+Then pick the potatoes that grow there.	Sonra orada yetişen patatesleri seç.
+A new best!	Yeni rekor!
+That's all five	Beşi de bu kadar
+{0} of 50,000 points	50.000 puandan {0}

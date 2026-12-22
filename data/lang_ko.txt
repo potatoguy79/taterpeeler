@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	순위표에서 누군�
 The fry stand has upgrades that earn you more TaterCoins.	감자튀김 가판대를 업그레이드하면 TaterCoins를 더 벌어요.
 Point at your potato pet, or tap it, and see what it does.	감자 펫을 가리키거나 탭해서 어떻게 하는지 보세요.
 Save to the cloud first, and your portfolio is made for you	먼저 클라우드에 저장하면 포트폴리오가 만들어져요
+TaterGuessr	TaterGuessr
+Weekly tournament	주간 대회
+A different game each week, with prizes.	매주 다른 게임, 상품도 있어요.
+What's on, and what's coming up.	지금 열리는 것과 다가올 것.
+Your best 60-second Rush this week counts.	이번 주 60초 Rush 최고 기록이 반영돼요.
+Your best game of TaterSlice this week counts.	이번 주 TaterSlice 최고 기록이 반영돼요.
+Your best game of TaterGuessr this week counts.	이번 주 TaterGuessr 최고 기록이 반영돼요.
+Couldn't reach the tournament. Try again in a moment	대회에 연결할 수 없어요. 잠시 후 다시 시도하세요
+You came #{0} last week!	지난주 {0}위를 했어요!
+Here's your prize: {0} TaterCoins.	상품은 TaterCoins {0}개예요.
+Your tournament prize is ready. It's in Explore	대회 상품이 준비됐어요. 둘러보기에 있어요
+{0} d {1} h left	{0}일 {1}시간 남음
+{0} h {1} min left	{0}시간 {1}분 남음
+Your best: {0}. You're #{1}	최고 기록: {0}. 현재 {1}위
+to take part	참가하려면
+Standings	순위
+Prizes, every Monday	상품, 매주 월요일
+Everyone who plays	참가자 모두
+Last week: {0}	지난주: {0}
+Next week: {0}	다음 주: {0}
+Snow, Santa, and TaterCoins to find.	눈과 산타, 숨은 TaterCoins.
+A present behind a door, every day.	매일 문 뒤의 선물 하나.
+Snowball season	눈싸움 시즌
+Snowball fights are open.	눈싸움을 할 수 있어요.
+New Year's Eve	새해 전날
+A countdown and fireworks at midnight.	자정에 카운트다운과 불꽃놀이.
+The Turkey Potato is back.	칠면조 감자가 돌아와요.
+Your best 60-second Rush of the day counts.	그날의 60초 Rush 최고 기록이 반영돼요.
+Open the present someone wrapped for you.	누군가 포장해 준 선물을 열어보세요.
+Tournament: Rush	대회: Rush
+Tournament: TaterSlice	대회: TaterSlice
+Tournament: TaterGuessr	대회: TaterGuessr
+January	1월
+February	2월
+March	3월
+April	4월
+June	6월
+July	7월
+August	8월
+September	9월
+October	10월
+November	11월
+December	12월
+Thu	목
+Fri	금
+On now and coming up	진행 중 및 예정
+Nothing on that day	이날은 일정이 없어요
+Tomorrow	내일
+in {0} days	{0}일 후
+Calendar	달력
+Real street photos. Guess where, and what grows there.	실제 거리 사진. 어디인지, 무엇이 자라는지 맞혀보세요.
+Where is it?	여기는 어디?
+The same five places for everyone, {0} for all of them. The most points wins	모두 같은 다섯 곳, 총 {0}. 점수가 가장 높은 사람이 승리
+{0} km away	{0} km 떨어져 있어요
+On our way there...	가는 중...
+Place {0} of {1}	{1}곳 중 {0}번째
+{0} points	{0}점
+Photo: {0}, Mapillary, CC BY-SA	사진: {0}, Mapillary, CC BY-SA
+Guess here	여기로 정하기
+Tap the map to open it	지도를 탭해서 여세요
+Put a pin on the map	지도에 핀을 꽂으세요
+Drag to look around	드래그해서 둘러보세요
+Which potatoes grow here?	여기서 자라는 감자는?
+Pick {0}	{0}개 고르세요
+Pick {0} of them	{0}개 고르세요
+Pick {0} of them#few	{0}개 고르세요
+That's my answer	이걸로 할게요
+Tap the ones that grow here	여기서 자라는 것을 탭하세요
+No pin on the map	지도에 핀이 없어요
+The place	장소
+The potatoes	감자
+Next place	다음 장소
+See how you did	결과 보기
+All five done!	다섯 곳 모두 완료!
+Waiting for everyone else	다른 사람을 기다리는 중
+Look around a real street, somewhere potatoes grow.	감자가 자라는 곳의 실제 거리를 둘러보세요.
+Put a pin on the map where you think it is.	어디인지 생각되는 곳에 핀을 꽂으세요.
+Then pick the potatoes that grow there.	그다음 그곳에서 자라는 감자를 고르세요.
+A new best!	최고 기록!
+That's all five	다섯 곳 끝
+{0} of 50,000 points	50,000점 중 {0}점

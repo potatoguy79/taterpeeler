@@ -2490,3 +2490,84 @@ Tap someone on the leaderboard to add them as a friend.	ランキングの人を
 The fry stand has upgrades that earn you more TaterCoins.	ポテトの屋台をアップグレードすると、TaterCoinsがもっと稼げます。
 Point at your potato pet, or tap it, and see what it does.	ポテトペットにカーソルを合わせるかタップして、反応を見てみよう。
 Save to the cloud first, and your portfolio is made for you	先にクラウドに保存すると、ポートフォリオができます
+TaterGuessr	TaterGuessr
+Weekly tournament	今週の大会
+A different game each week, with prizes.	毎週ちがうゲームで、賞品つき。
+What's on, and what's coming up.	開催中とこれからの予定。
+Your best 60-second Rush this week counts.	今週の60秒Rushのベストで勝負。
+Your best game of TaterSlice this week counts.	今週のTaterSliceのベストで勝負。
+Your best game of TaterGuessr this week counts.	今週のTaterGuessrのベストで勝負。
+Couldn't reach the tournament. Try again in a moment	大会につながりません。少ししてからもう一度
+You came #{0} last week!	先週は{0}位でした！
+Here's your prize: {0} TaterCoins.	賞品は{0} TaterCoinsです。
+Your tournament prize is ready. It's in Explore	大会の賞品が届きました。「見つける」にあります
+{0} d {1} h left	あと{0}日{1}時間
+{0} h {1} min left	あと{0}時間{1}分
+Your best: {0}. You're #{1}	ベスト: {0}。現在{1}位
+to take part	すると参加できます
+Standings	順位
+Prizes, every Monday	賞品（毎週月曜日）
+Everyone who plays	参加した全員
+Last week: {0}	先週: {0}
+Next week: {0}	来週: {0}
+Snow, Santa, and TaterCoins to find.	雪とサンタ、TaterCoins探し。
+A present behind a door, every day.	毎日、扉の向こうにプレゼント。
+Snowball season	雪合戦の季節
+Snowball fights are open.	雪合戦で遊べます。
+New Year's Eve	大みそか
+A countdown and fireworks at midnight.	真夜中にカウントダウンと花火。
+The Turkey Potato is back.	七面鳥ポテトが帰ってくる。
+Your best 60-second Rush of the day counts.	その日の60秒Rushのベストで勝負。
+Open the present someone wrapped for you.	だれかが包んでくれたプレゼントを開けよう。
+Tournament: Rush	大会: Rush
+Tournament: TaterSlice	大会: TaterSlice
+Tournament: TaterGuessr	大会: TaterGuessr
+January	1月
+February	2月
+March	3月
+April	4月
+June	6月
+July	7月
+August	8月
+September	9月
+October	10月
+November	11月
+December	12月
+Thu	木
+Fri	金
+On now and coming up	開催中とこれから
+Nothing on that day	この日は予定なし
+Tomorrow	明日
+in {0} days	{0}日後
+Calendar	カレンダー
+Real street photos. Guess where, and what grows there.	本物の街の写真。場所と育つじゃがいもを当てよう。
+Where is it?	ここはどこ？
+The same five places for everyone, {0} for all of them. The most points wins	全員同じ5か所、制限時間は合計{0}。得点が多い人の勝ち
+{0} km away	{0} km離れていました
+On our way there...	移動中...
+Place {0} of {1}	{1}か所中{0}か所目
+{0} points	{0}点
+Photo: {0}, Mapillary, CC BY-SA	写真: {0}, Mapillary, CC BY-SA
+Guess here	ここに決める
+Tap the map to open it	地図をタップして開く
+Put a pin on the map	地図にピンを立てよう
+Drag to look around	ドラッグで見回す
+Which potatoes grow here?	ここで育つじゃがいもは？
+Pick {0}	{0}つ選ぼう
+Pick {0} of them	{0}つ選ぼう
+Pick {0} of them#few	{0}つ選ぼう
+That's my answer	これで決まり
+Tap the ones that grow here	ここで育つものをタップ
+No pin on the map	地図にピンなし
+The place	場所
+The potatoes	じゃがいも
+Next place	次の場所へ
+See how you did	結果を見る
+All five done!	5か所クリア！
+Waiting for everyone else	ほかの人を待っています
+Look around a real street, somewhere potatoes grow.	じゃがいもが育つ、どこかの本物の道を見回そう。
+Put a pin on the map where you think it is.	ここだと思う場所にピンを立てよう。
+Then pick the potatoes that grow there.	そこで育つじゃがいもを選ぼう。
+A new best!	新記録！
+That's all five	5か所おしまい
+{0} of 50,000 points	50,000点中{0}点
