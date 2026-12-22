@@ -2470,3 +2470,52 @@ Black marble with veins of gold.	Czarny marmur ze złotymi żyłkami.
 {0} reported message waiting	{0} zgłoszona wiadomość czeka
 {0} reported messages waiting	{0} zgłoszonych wiadomości czeka
 {0} reported messages waiting#few	{0} zgłoszone wiadomości czekają
+Explore	Odkrywaj
+Try this next	Wypróbuj teraz
+You've tried {0} of {1}	Wypróbowano {0} z {1}
+Good to know	Warto wiedzieć
+On now	Teraz
+Games	Gry
+With other people	Z innymi
+Collect	Zbieraj
+More with fries	Więcej z frytkami
+No timer. Just you and a potato.	Bez zegara. Tylko ty i ziemniak.
+Peel as many as you can in 60 seconds.	Obierz ile zdołasz w 60 sekund.
+Cut, fry and season them.	Pokrój, usmaż i dopraw.
+Slice potatoes out of the air.	Tnij ziemniaki w powietrzu.
+Hot potato. Pass it on before it blows.	Gorący ziemniak. Podaj, zanim wybuchnie.
+A snowball fight, with bots or friends.	Bitwa na śnieżki z botami lub znajomymi.
+Run the drive-thru.	Prowadź okienko drive-thru.
+Race other players, or make a room for friends.	Ścigaj się z innymi albo załóż pokój dla znajomych.
+Tap anyone on it to see their portfolio.	Dotknij kogoś, by zobaczyć jego portfolio.
+Talk to the TaterPeeler team and friends.	Rozmawiaj z zespołem TaterPeeler i znajomymi.
+Your own page, for everyone to see.	Twoja własna strona, widoczna dla wszystkich.
+Every kind there is, and the ones you've found.	Wszystkie odmiany i te, które masz.
+Where each kind of potato comes from.	Skąd pochodzi każda odmiana ziemniaka.
+Unlock them, and pick the one you use.	Odblokuj je i wybierz swoją.
+Earn one and wear it under your name.	Zdobądź tytuł i noś go pod nazwą.
+What you've done, and what's left to do.	Co już za tobą, a co przed tobą.
+Spend the TaterCoins you earn from fries.	Wydawaj TaterCoins zarobione na frytkach.
+Fry recipes	Przepisy na frytki
+How to make every kind of fries at home.	Jak zrobić w domu każdy rodzaj frytek.
+The fry stand	Stoisko z frytkami
+Make your fry station faster and richer.	Przyspiesz smażenie i zarabiaj więcej.
+Grow the rare potatoes you're after.	Wyhoduj rzadkie ziemniaki, których szukasz.
+Name it, and dress it up.	Nazwij go i przebierz.
+Wrap any photo round a potato and peel it.	Owiń ziemniaka zdjęciem i obierz go.
+Change what's behind your potato.	Zmień tło za ziemniakiem.
+For your counter	Na twój blat
+Decorations, and a jukebox that plays.	Ozdoby i grająca szafa.
+Banners and frames	Banery i ramki
+Dress up your portfolio and your photo.	Ozdób swoje portfolio i zdjęcie.
+Everyone sees yours when you play together.	Wszyscy widzą twoją podczas wspólnej gry.
+A new one every day, for TaterCoins.	Codziennie nowe, za TaterCoins.
+Everything that's on until January 5.	Wszystko, co trwa do 5 stycznia.
+While you peel, tap the potato's picture in the corner to read about it.	Podczas obierania dotknij obrazka ziemniaka w rogu, by o nim poczytać.
+While you peel, tap the camera to turn the potato and take its photo.	Podczas obierania dotknij aparatu, by obrócić ziemniaka i zrobić mu zdjęcie.
+After a Rush, you can watch the whole thing again.	Po Rushu możesz obejrzeć całość jeszcze raz.
+Double tap a message to give it a heart.	Dotknij wiadomości dwa razy, by dać serce.
+Tap someone on the leaderboard to add them as a friend.	Dotknij kogoś w rankingu, by dodać go do znajomych.
+The fry stand has upgrades that earn you more TaterCoins.	Stoisko z frytkami ma ulepszenia, które dają więcej TaterCoins.
+Point at your potato pet, or tap it, and see what it does.	Wskaż ziemniaczanego pupila albo go dotknij i zobacz, co zrobi.
+Save to the cloud first, and your portfolio is made for you	Najpierw zapisz w chmurze, a portfolio powstanie samo

@@ -2470,3 +2470,52 @@ Black marble with veins of gold.	Чёрный мрамор с золотыми �
 {0} reported message waiting	{0} сообщение с жалобой ждёт
 {0} reported messages waiting	{0} сообщений с жалобами ждут
 {0} reported messages waiting#few	{0} сообщения с жалобами ждут
+Explore	Обзор
+Try this next	Попробуй это
+You've tried {0} of {1}	Испробовано {0} из {1}
+Good to know	Полезно знать
+On now	Сейчас
+Games	Игры
+With other people	С другими
+Collect	Коллекция
+More with fries	Ещё про картошку фри
+No timer. Just you and a potato.	Без таймера. Только ты и картошка.
+Peel as many as you can in 60 seconds.	Очисти как можно больше за 60 секунд.
+Cut, fry and season them.	Нарежь, обжарь и приправь.
+Slice potatoes out of the air.	Режь картошку на лету.
+Hot potato. Pass it on before it blows.	Горячая картошка. Передай, пока не взорвалась.
+A snowball fight, with bots or friends.	Игра в снежки с ботами или друзьями.
+Run the drive-thru.	Управляй автокафе.
+Race other players, or make a room for friends.	Соревнуйся с другими или создай комнату для друзей.
+Tap anyone on it to see their portfolio.	Нажми на любого, чтобы увидеть портфолио.
+Talk to the TaterPeeler team and friends.	Общайся с командой TaterPeeler и друзьями.
+Your own page, for everyone to see.	Твоя страница, видная всем.
+Every kind there is, and the ones you've found.	Все сорта и те, что ты нашёл.
+Where each kind of potato comes from.	Откуда родом каждый сорт картошки.
+Unlock them, and pick the one you use.	Открывай их и выбирай свою.
+Earn one and wear it under your name.	Заслужи титул и носи его под именем.
+What you've done, and what's left to do.	Что сделано и что осталось.
+Spend the TaterCoins you earn from fries.	Трать TaterCoins, заработанные на картошке фри.
+Fry recipes	Рецепты картошки фри
+How to make every kind of fries at home.	Как приготовить любую картошку фри дома.
+The fry stand	Ларёк с картошкой фри
+Make your fry station faster and richer.	Сделай кухню быстрее и прибыльнее.
+Grow the rare potatoes you're after.	Вырасти редкую картошку, которую ищешь.
+Name it, and dress it up.	Дай имя и наряди.
+Wrap any photo round a potato and peel it.	Оберни картошку любым фото и очисти её.
+Change what's behind your potato.	Смени фон за картошкой.
+For your counter	Для твоей стойки
+Decorations, and a jukebox that plays.	Украшения и играющий джукбокс.
+Banners and frames	Баннеры и рамки
+Dress up your portfolio and your photo.	Укрась портфолио и фото.
+Everyone sees yours when you play together.	Все видят твою, когда вы играете вместе.
+A new one every day, for TaterCoins.	Каждый день новое, за TaterCoins.
+Everything that's on until January 5.	Всё, что идёт до 5 января.
+While you peel, tap the potato's picture in the corner to read about it.	Пока чистишь, нажми на картинку картошки в углу, чтобы прочитать о ней.
+While you peel, tap the camera to turn the potato and take its photo.	Пока чистишь, нажми на камеру, чтобы повернуть картошку и снять её.
+After a Rush, you can watch the whole thing again.	После Rush можно пересмотреть всё заново.
+Double tap a message to give it a heart.	Дважды нажми на сообщение, чтобы поставить сердечко.
+Tap someone on the leaderboard to add them as a friend.	Нажми на игрока в таблице лидеров, чтобы добавить в друзья.
+The fry stand has upgrades that earn you more TaterCoins.	В ларьке с картошкой фри есть улучшения, которые приносят больше TaterCoins.
+Point at your potato pet, or tap it, and see what it does.	Наведи на картофельного питомца или нажми на него и посмотри, что будет.
+Save to the cloud first, and your portfolio is made for you	Сначала сохранись в облаке, и портфолио появится

@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	Schwarzer Marmor mit Goldadern.
 {0} reported message waiting	{0} gemeldete Nachricht wartet
 {0} reported messages waiting	{0} gemeldete Nachrichten warten
 {0} reported messages waiting#few	{0} gemeldete Nachrichten warten
+Explore	Entdecken
+Try this next	Probier das als Nächstes
+You've tried {0} of {1}	{0} von {1} ausprobiert
+Good to know	Gut zu wissen
+On now	Gerade aktuell
+Games	Spiele
+With other people	Mit anderen
+Collect	Sammeln
+More with fries	Mehr mit Pommes
+No timer. Just you and a potato.	Keine Uhr. Nur du und eine Kartoffel.
+Peel as many as you can in 60 seconds.	Schäle in 60 Sekunden so viele wie möglich.
+Cut, fry and season them.	Schneiden, frittieren und würzen.
+Slice potatoes out of the air.	Zerschneide Kartoffeln in der Luft.
+Hot potato. Pass it on before it blows.	Heiße Kartoffel. Gib sie weiter, bevor sie hochgeht.
+A snowball fight, with bots or friends.	Eine Schneeballschlacht mit Bots oder Freunden.
+Run the drive-thru.	Leite den Drive-in.
+Race other players, or make a room for friends.	Tritt gegen andere an oder mach einen Raum für Freunde auf.
+Tap anyone on it to see their portfolio.	Tippe jemanden an, um das Portfolio zu sehen.
+Talk to the TaterPeeler team and friends.	Schreib mit dem TaterPeeler-Team und Freunden.
+Your own page, for everyone to see.	Deine eigene Seite, für alle sichtbar.
+Every kind there is, and the ones you've found.	Alle Sorten und die, die du gefunden hast.
+Where each kind of potato comes from.	Woher jede Kartoffelsorte kommt.
+Unlock them, and pick the one you use.	Schalte sie frei und wähle deinen.
+Earn one and wear it under your name.	Verdiene dir einen und trag ihn unter deinem Namen.
+What you've done, and what's left to do.	Was du geschafft hast und was noch fehlt.
+Spend the TaterCoins you earn from fries.	Gib die TaterCoins aus, die du mit Pommes verdienst.
+Fry recipes	Pommes-Rezepte
+How to make every kind of fries at home.	So machst du jede Sorte Pommes zu Hause.
+The fry stand	Der Pommesstand
+Make your fry station faster and richer.	Mach deine Frittierstation schneller und einträglicher.
+Grow the rare potatoes you're after.	Züchte die seltenen Kartoffeln, die du suchst.
+Name it, and dress it up.	Gib ihm einen Namen und zieh es an.
+Wrap any photo round a potato and peel it.	Wickle ein Foto um eine Kartoffel und schäle sie.
+Change what's behind your potato.	Ändere, was hinter deiner Kartoffel ist.
+For your counter	Für deine Theke
+Decorations, and a jukebox that plays.	Deko und eine Jukebox, die spielt.
+Banners and frames	Banner und Rahmen
+Dress up your portfolio and your photo.	Mach dein Portfolio und dein Foto schick.
+Everyone sees yours when you play together.	Alle sehen deinen, wenn ihr zusammen spielt.
+A new one every day, for TaterCoins.	Jeden Tag eine neue, für TaterCoins.
+Everything that's on until January 5.	Alles, was bis zum 5. Januar los ist.
+While you peel, tap the potato's picture in the corner to read about it.	Tippe beim Schälen auf das Kartoffelbild in der Ecke, um mehr zu erfahren.
+While you peel, tap the camera to turn the potato and take its photo.	Tippe beim Schälen auf die Kamera, um die Kartoffel zu drehen und zu fotografieren.
+After a Rush, you can watch the whole thing again.	Nach einem Rush kannst du dir alles noch einmal ansehen.
+Double tap a message to give it a heart.	Tippe doppelt auf eine Nachricht, um ihr ein Herz zu geben.
+Tap someone on the leaderboard to add them as a friend.	Tippe jemanden in der Bestenliste an, um Freunde zu werden.
+The fry stand has upgrades that earn you more TaterCoins.	Der Pommesstand hat Verbesserungen, die dir mehr TaterCoins bringen.
+Point at your potato pet, or tap it, and see what it does.	Zeig auf dein Kartoffeltier oder tippe es an und schau, was passiert.
+Save to the cloud first, and your portfolio is made for you	Speichere zuerst in der Cloud, dann bekommst du dein Portfolio

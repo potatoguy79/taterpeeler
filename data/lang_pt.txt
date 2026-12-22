@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	Mármore preto com veios de ouro.
 {0} reported message waiting	{0} mensagem denunciada aguardando
 {0} reported messages waiting	{0} mensagens denunciadas aguardando
 {0} reported messages waiting#few	{0} mensagens denunciadas aguardando
+Explore	Explorar
+Try this next	Experimente agora
+You've tried {0} of {1}	Você experimentou {0} de {1}
+Good to know	Bom saber
+On now	Agora
+Games	Jogos
+With other people	Com outras pessoas
+Collect	Colecione
+More with fries	Mais com batata frita
+No timer. Just you and a potato.	Sem tempo. Só você e uma batata.
+Peel as many as you can in 60 seconds.	Descasque o máximo que puder em 60 segundos.
+Cut, fry and season them.	Corte, frite e tempere.
+Slice potatoes out of the air.	Fatie batatas no ar.
+Hot potato. Pass it on before it blows.	Batata quente. Passe antes que exploda.
+A snowball fight, with bots or friends.	Uma guerra de neve com bots ou amigos.
+Run the drive-thru.	Cuide do drive-thru.
+Race other players, or make a room for friends.	Dispute com outros ou crie uma sala para amigos.
+Tap anyone on it to see their portfolio.	Toque em alguém para ver o portfólio.
+Talk to the TaterPeeler team and friends.	Fale com a equipe do TaterPeeler e amigos.
+Your own page, for everyone to see.	Sua própria página, para todos verem.
+Every kind there is, and the ones you've found.	Todos os tipos e os que você já achou.
+Where each kind of potato comes from.	De onde vem cada tipo de batata.
+Unlock them, and pick the one you use.	Desbloqueie e escolha o seu.
+Earn one and wear it under your name.	Ganhe um e use embaixo do seu nome.
+What you've done, and what's left to do.	O que você fez e o que falta.
+Spend the TaterCoins you earn from fries.	Gaste os TaterCoins que ganha com as fritas.
+Fry recipes	Receitas de batata frita
+How to make every kind of fries at home.	Como fazer cada tipo de batata frita em casa.
+The fry stand	A barraca de fritas
+Make your fry station faster and richer.	Deixe sua estação mais rápida e lucrativa.
+Grow the rare potatoes you're after.	Cultive as batatas raras que você quer.
+Name it, and dress it up.	Dê um nome e vista-o.
+Wrap any photo round a potato and peel it.	Enrole uma foto numa batata e descasque.
+Change what's behind your potato.	Mude o que fica atrás da batata.
+For your counter	Para seu balcão
+Decorations, and a jukebox that plays.	Enfeites e uma jukebox que toca.
+Banners and frames	Banners e molduras
+Dress up your portfolio and your photo.	Enfeite seu portfólio e sua foto.
+Everyone sees yours when you play together.	Todos veem o seu quando jogam juntos.
+A new one every day, for TaterCoins.	Um novo todo dia, por TaterCoins.
+Everything that's on until January 5.	Tudo o que rola até 5 de janeiro.
+While you peel, tap the potato's picture in the corner to read about it.	Enquanto descasca, toque na figura da batata no canto para ler sobre ela.
+While you peel, tap the camera to turn the potato and take its photo.	Enquanto descasca, toque na câmera para girar a batata e tirar uma foto.
+After a Rush, you can watch the whole thing again.	Depois de um Rush, dá para rever tudo.
+Double tap a message to give it a heart.	Toque duas vezes numa mensagem para dar um coração.
+Tap someone on the leaderboard to add them as a friend.	Toque em alguém no ranking para adicionar como amigo.
+The fry stand has upgrades that earn you more TaterCoins.	A barraca de fritas tem melhorias que rendem mais TaterCoins.
+Point at your potato pet, or tap it, and see what it does.	Aponte para seu bichinho batata, ou toque nele, e veja o que ele faz.
+Save to the cloud first, and your portfolio is made for you	Salve na nuvem primeiro e seu portfólio será criado

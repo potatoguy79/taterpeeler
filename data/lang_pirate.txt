@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	Black marble with veins o' gold.
 {0} reported message waiting	{0} reported message waitin
 {0} reported messages waiting	{0} reported messages waitin
 {0} reported messages waiting#few	{0} reported messages waitin
+Explore	Chart
+Try this next	Try this next, matey
+You've tried {0} of {1}	Ye've tried {0} o' {1}
+Good to know	Worth knowin
+On now	On now
+Games	Games
+With other people	With yer crew
+Collect	Gather yer loot
+More with fries	More with fries
+No timer. Just you and a potato.	No hourglass. Just ye and a spud.
+Peel as many as you can in 60 seconds.	Peel all ye can in 60 seconds.
+Cut, fry and season them.	Cut 'em, fry 'em, season 'em.
+Slice potatoes out of the air.	Slice spuds out o the air.
+Hot potato. Pass it on before it blows.	Hot spud. Pass it afore it blows.
+A snowball fight, with bots or friends.	A snowball battle, with bots or mates.
+Run the drive-thru.	Run the drive-thru.
+Race other players, or make a room for friends.	Race other sailors, or make a cabin for yer mates.
+Tap anyone on it to see their portfolio.	Tap any soul to see their portfolio.
+Talk to the TaterPeeler team and friends.	Parley with the TaterPeeler crew and mates.
+Your own page, for everyone to see.	Yer own page, for all to see.
+Every kind there is, and the ones you've found.	Every kind there be, and them ye've found.
+Where each kind of potato comes from.	Where each kind o spud hails from.
+Unlock them, and pick the one you use.	Unlock 'em, and pick yer blade.
+Earn one and wear it under your name.	Earn one and wear it under yer name.
+What you've done, and what's left to do.	What ye've done, and what be left.
+Spend the TaterCoins you earn from fries.	Spend the TaterCoins yer fries earn ye.
+Fry recipes	Fry recipes
+How to make every kind of fries at home.	How to fry every kind in yer own galley.
+The fry stand	The fry stand
+Make your fry station faster and richer.	Make yer fry station faster and richer.
+Grow the rare potatoes you're after.	Grow the rare spuds ye be after.
+Name it, and dress it up.	Name it, and dress it up fine.
+Wrap any photo round a potato and peel it.	Wrap any picture round a spud and peel it.
+Change what's behind your potato.	Change what be behind yer spud.
+For your counter	For yer counter
+Decorations, and a jukebox that plays.	Trinkets, and a jukebox that plays shanties.
+Banners and frames	Banners and frames
+Dress up your portfolio and your photo.	Dress up yer portfolio and yer portrait.
+Everyone sees yours when you play together.	All hands see yers when ye play together.
+A new one every day, for TaterCoins.	A new one each day, for TaterCoins.
+Everything that's on until January 5.	All that be on till January 5.
+While you peel, tap the potato's picture in the corner to read about it.	While ye peel, tap the spud's portrait in the corner to read of it.
+While you peel, tap the camera to turn the potato and take its photo.	While ye peel, tap the camera to turn the spud and take its portrait.
+After a Rush, you can watch the whole thing again.	After a Rush, ye can watch it all again.
+Double tap a message to give it a heart.	Double tap a message to give it a heart.
+Tap someone on the leaderboard to add them as a friend.	Tap a soul on the leaderboard to make them yer mate.
+The fry stand has upgrades that earn you more TaterCoins.	The fry stand has upgrades that earn ye more TaterCoins.
+Point at your potato pet, or tap it, and see what it does.	Point at yer spud pet, or tap it, and see what it does.
+Save to the cloud first, and your portfolio is made for you	Save to the cloud first, and yer portfolio be made for ye

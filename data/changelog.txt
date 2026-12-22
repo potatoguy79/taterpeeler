@@ -1,6 +1,12 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 74 | Dec 21, 2026
+- New: Explore, on the menu. Everything in TaterPeeler on one page, with a picture and a line about each thing, so nothing's hidden any more.
+- Explore puts a dot on what you haven't tried yet, picks out something to try next, and counts how much of the game you've seen.
+- Its cards open the exact spot: the leaderboard, your titles, the shop's hats, your own potato. Back brings you back to Explore.
+- "Good to know", at the end of Explore: the little things nobody would guess, like the heart on a message.
+
 == 73 | Dec 21, 2026
 - Snowball fight: much more to look at behind the fight. A moon and stars, mountains, a frozen pond with a potato skating on it, a tree covered in lights, a wreath, lights and firewood at the cabin, and a snowy fence with a robin.
 - Watch the sky in a snowball fight: someone flies past now and then.

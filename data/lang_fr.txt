@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	Du marbre noir veiné d'or.
 {0} reported message waiting	{0} message signalé en attente
 {0} reported messages waiting	{0} messages signalés en attente
 {0} reported messages waiting#few	{0} messages signalés en attente
+Explore	Explorer
+Try this next	Essaie ça ensuite
+You've tried {0} of {1}	Tu as essayé {0} sur {1}
+Good to know	Bon à savoir
+On now	En ce moment
+Games	Jeux
+With other people	Avec d'autres
+Collect	Collectionner
+More with fries	Encore des frites
+No timer. Just you and a potato.	Pas de chrono. Juste toi et une patate.
+Peel as many as you can in 60 seconds.	Épluches-en un maximum en 60 secondes.
+Cut, fry and season them.	Coupe, fais frire et assaisonne.
+Slice potatoes out of the air.	Tranche des patates en plein vol.
+Hot potato. Pass it on before it blows.	Patate chaude. Passe-la avant qu'elle n'explose.
+A snowball fight, with bots or friends.	Une bataille de neige avec des bots ou des amis.
+Run the drive-thru.	Tiens le drive.
+Race other players, or make a room for friends.	Affronte d'autres joueurs ou crée un salon pour tes amis.
+Tap anyone on it to see their portfolio.	Touche quelqu'un pour voir son portfolio.
+Talk to the TaterPeeler team and friends.	Parle avec l'équipe TaterPeeler et tes amis.
+Your own page, for everyone to see.	Ta page à toi, visible par tous.
+Every kind there is, and the ones you've found.	Toutes les variétés, et celles que tu as trouvées.
+Where each kind of potato comes from.	D'où vient chaque variété de patate.
+Unlock them, and pick the one you use.	Débloque-les et choisis le tien.
+Earn one and wear it under your name.	Gagnes-en un et porte-le sous ton nom.
+What you've done, and what's left to do.	Ce que tu as fait et ce qu'il reste à faire.
+Spend the TaterCoins you earn from fries.	Dépense les TaterCoins gagnés avec tes frites.
+Fry recipes	Recettes de frites
+How to make every kind of fries at home.	Comment faire chaque sorte de frites à la maison.
+The fry stand	Le stand de frites
+Make your fry station faster and richer.	Rends ta station plus rapide et plus rentable.
+Grow the rare potatoes you're after.	Fais pousser les patates rares que tu cherches.
+Name it, and dress it up.	Donne-lui un nom et habille-la.
+Wrap any photo round a potato and peel it.	Enroule une photo autour d’une patate et épluche-la.
+Change what's behind your potato.	Change ce qu'il y a derrière ta patate.
+For your counter	Pour ton comptoir
+Decorations, and a jukebox that plays.	Des décorations et un juke-box qui joue.
+Banners and frames	Bannières et cadres
+Dress up your portfolio and your photo.	Embellis ton portfolio et ta photo.
+Everyone sees yours when you play together.	Tout le monde voit le tien quand vous jouez ensemble.
+A new one every day, for TaterCoins.	Un nouveau chaque jour, pour des TaterCoins.
+Everything that's on until January 5.	Tout ce qui se passe jusqu'au 5 janvier.
+While you peel, tap the potato's picture in the corner to read about it.	Pendant l'épluchage, touche l'image de la patate dans le coin pour tout savoir sur elle.
+While you peel, tap the camera to turn the potato and take its photo.	Pendant l'épluchage, touche l'appareil photo pour tourner la patate et la photographier.
+After a Rush, you can watch the whole thing again.	Après un Rush, tu peux tout revoir.
+Double tap a message to give it a heart.	Touche deux fois un message pour lui mettre un cœur.
+Tap someone on the leaderboard to add them as a friend.	Touche quelqu'un dans le classement pour l'ajouter en ami.
+The fry stand has upgrades that earn you more TaterCoins.	Le stand de frites a des améliorations qui rapportent plus de TaterCoins.
+Point at your potato pet, or tap it, and see what it does.	Pointe ta patate de compagnie, ou touche-la, et regarde ce qu’elle fait.
+Save to the cloud first, and your portfolio is made for you	Sauvegarde d'abord dans le cloud et ton portfolio sera créé

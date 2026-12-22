@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	금빛 무늬가 있는 검은 대리석.
 {0} reported message waiting	신고된 메시지 {0}개 대기 중
 {0} reported messages waiting	신고된 메시지 {0}개 대기 중
 {0} reported messages waiting#few	신고된 메시지 {0}개 대기 중
+Explore	둘러보기
+Try this next	다음엔 이걸 해보세요
+You've tried {0} of {1}	{1}개 중 {0}개를 해봤어요
+Good to know	알아두면 좋아요
+On now	지금 진행 중
+Games	게임
+With other people	다른 사람과 함께
+Collect	모으기
+More with fries	감자튀김 더 즐기기
+No timer. Just you and a potato.	시간 제한 없이 당신과 감자뿐.
+Peel as many as you can in 60 seconds.	60초 동안 최대한 많이 깎으세요.
+Cut, fry and season them.	썰고, 튀기고, 간하기.
+Slice potatoes out of the air.	날아오르는 감자를 베세요.
+Hot potato. Pass it on before it blows.	뜨거운 감자. 터지기 전에 넘기세요.
+A snowball fight, with bots or friends.	봇이나 친구와 눈싸움.
+Run the drive-thru.	드라이브스루를 운영하세요.
+Race other players, or make a room for friends.	다른 사람과 겨루거나 친구 방을 만드세요.
+Tap anyone on it to see their portfolio.	누군가를 탭하면 포트폴리오를 볼 수 있어요.
+Talk to the TaterPeeler team and friends.	TaterPeeler 팀, 친구와 이야기하세요.
+Your own page, for everyone to see.	모두에게 보이는 나만의 페이지.
+Every kind there is, and the ones you've found.	모든 종류와 찾아낸 종류.
+Where each kind of potato comes from.	감자마다 어디에서 왔는지.
+Unlock them, and pick the one you use.	잠금을 풀고 쓸 것을 고르세요.
+Earn one and wear it under your name.	하나 얻어서 이름 아래에 달아보세요.
+What you've done, and what's left to do.	해낸 것과 남은 것.
+Spend the TaterCoins you earn from fries.	감자튀김으로 번 TaterCoins를 쓰세요.
+Fry recipes	감자튀김 레시피
+How to make every kind of fries at home.	집에서 모든 감자튀김을 만드는 법.
+The fry stand	감자튀김 가판대
+Make your fry station faster and richer.	튀김 코너를 더 빠르고 돈이 되게.
+Grow the rare potatoes you're after.	원하는 희귀 감자를 키우세요.
+Name it, and dress it up.	이름을 짓고 꾸며주세요.
+Wrap any photo round a potato and peel it.	사진을 감자에 씌워서 깎아보세요.
+Change what's behind your potato.	감자 뒤 배경을 바꿔보세요.
+For your counter	조리대 꾸미기
+Decorations, and a jukebox that plays.	장식과 음악이 나오는 주크박스.
+Banners and frames	배너와 액자
+Dress up your portfolio and your photo.	포트폴리오와 사진을 꾸미세요.
+Everyone sees yours when you play together.	함께 플레이할 때 모두에게 보여요.
+A new one every day, for TaterCoins.	매일 새로운 도전, 보상은 TaterCoins.
+Everything that's on until January 5.	1월 5일까지 열리는 모든 것.
+While you peel, tap the potato's picture in the corner to read about it.	깎는 동안 구석의 감자 그림을 탭하면 설명을 볼 수 있어요.
+While you peel, tap the camera to turn the potato and take its photo.	깎는 동안 카메라를 탭하면 감자를 돌려 사진을 찍을 수 있어요.
+After a Rush, you can watch the whole thing again.	Rush가 끝나면 처음부터 다시 볼 수 있어요.
+Double tap a message to give it a heart.	메시지를 두 번 탭하면 하트를 줄 수 있어요.
+Tap someone on the leaderboard to add them as a friend.	순위표에서 누군가를 탭하면 친구로 추가할 수 있어요.
+The fry stand has upgrades that earn you more TaterCoins.	감자튀김 가판대를 업그레이드하면 TaterCoins를 더 벌어요.
+Point at your potato pet, or tap it, and see what it does.	감자 펫을 가리키거나 탭해서 어떻게 하는지 보세요.
+Save to the cloud first, and your portfolio is made for you	먼저 클라우드에 저장하면 포트폴리오가 만들어져요

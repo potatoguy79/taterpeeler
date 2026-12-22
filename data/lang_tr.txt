@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	Altın damarlı siyah mermer.
 {0} reported message waiting	{0} bildirilen mesaj bekliyor
 {0} reported messages waiting	{0} bildirilen mesaj bekliyor
 {0} reported messages waiting#few	{0} bildirilen mesaj bekliyor
+Explore	Keşfet
+Try this next	Sırada bunu dene
+You've tried {0} of {1}	{1} özellikten {0} tanesini denedin
+Good to know	Bilmekte fayda var
+On now	Şu anda
+Games	Oyunlar
+With other people	Başkalarıyla
+Collect	Topla
+More with fries	Kızartmayla dahası
+No timer. Just you and a potato.	Süre yok. Sadece sen ve bir patates.
+Peel as many as you can in 60 seconds.	60 saniyede soyabildiğin kadar soy.
+Cut, fry and season them.	Kes, kızart, baharatla.
+Slice potatoes out of the air.	Patatesleri havada dilimle.
+Hot potato. Pass it on before it blows.	Sıcak patates. Patlamadan devret.
+A snowball fight, with bots or friends.	Botlarla ya da arkadaşlarla kar topu savaşı.
+Run the drive-thru.	Arabaya servisi sen yönet.
+Race other players, or make a room for friends.	Başkalarıyla yarış ya da arkadaşların için oda kur.
+Tap anyone on it to see their portfolio.	Portfolyosunu görmek için birine dokun.
+Talk to the TaterPeeler team and friends.	TaterPeeler ekibi ve arkadaşlarınla konuş.
+Your own page, for everyone to see.	Herkesin görebildiği kendi sayfan.
+Every kind there is, and the ones you've found.	Tüm çeşitler ve bulduğun çeşitler.
+Where each kind of potato comes from.	Her patates çeşidinin geldiği yer.
+Unlock them, and pick the one you use.	Kilitlerini aç ve kullanacağını seç.
+Earn one and wear it under your name.	Bir unvan kazan ve adının altında taşı.
+What you've done, and what's left to do.	Yaptıkların ve kalanlar.
+Spend the TaterCoins you earn from fries.	Kızartmadan kazandığın TaterCoins’i harca.
+Fry recipes	Kızartma tarifleri
+How to make every kind of fries at home.	Her tür kızartmayı evde yapmanın yolu.
+The fry stand	Kızartma tezgâhı
+Make your fry station faster and richer.	Kızartma istasyonunu hızlandır, kazancını artır.
+Grow the rare potatoes you're after.	Aradığın nadir patatesleri yetiştir.
+Name it, and dress it up.	Ona isim ver ve giydir.
+Wrap any photo round a potato and peel it.	Bir fotoğrafı patatese sar ve soy.
+Change what's behind your potato.	Patatesinin arkasındakini değiştir.
+For your counter	Tezgâhın için
+Decorations, and a jukebox that plays.	Süsler ve çalan bir müzik kutusu.
+Banners and frames	Afişler ve çerçeveler
+Dress up your portfolio and your photo.	Portfolyonu ve fotoğrafını süsle.
+Everyone sees yours when you play together.	Birlikte oynarken herkes seninkini görür.
+A new one every day, for TaterCoins.	Her gün yenisi, ödülü TaterCoins.
+Everything that's on until January 5.	5 Ocak'a kadar olan her şey.
+While you peel, tap the potato's picture in the corner to read about it.	Soyarken köşedeki patates resmine dokunup hakkında bilgi al.
+While you peel, tap the camera to turn the potato and take its photo.	Soyarken kameraya dokunup patatesi çevir ve fotoğrafını çek.
+After a Rush, you can watch the whole thing again.	Bir Rush'tan sonra hepsini yeniden izleyebilirsin.
+Double tap a message to give it a heart.	Bir mesaja kalp vermek için iki kez dokun.
+Tap someone on the leaderboard to add them as a friend.	Arkadaş eklemek için sıralamada birine dokun.
+The fry stand has upgrades that earn you more TaterCoins.	Kızartma tezgâhının daha çok TaterCoins kazandıran yükseltmeleri var.
+Point at your potato pet, or tap it, and see what it does.	Patates evcilini göster ya da ona dokun, bak ne yapıyor.
+Save to the cloud first, and your portfolio is made for you	Önce buluta kaydet, portfolyon hazır olsun

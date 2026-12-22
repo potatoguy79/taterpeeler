@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	Mármol negro con vetas de oro.
 {0} reported message waiting	{0} mensaje denunciado en espera
 {0} reported messages waiting	{0} mensajes denunciados en espera
 {0} reported messages waiting#few	{0} mensajes denunciados en espera
+Explore	Explorar
+Try this next	Prueba esto ahora
+You've tried {0} of {1}	Has probado {0} de {1}
+Good to know	Es bueno saberlo
+On now	Ahora mismo
+Games	Juegos
+With other people	Con otras personas
+Collect	Colecciona
+More with fries	Más con papas fritas
+No timer. Just you and a potato.	Sin reloj. Solo tú y una papa.
+Peel as many as you can in 60 seconds.	Pela todas las que puedas en 60 segundos.
+Cut, fry and season them.	Córtalas, fríelas y sazónalas.
+Slice potatoes out of the air.	Corta papas en el aire.
+Hot potato. Pass it on before it blows.	Papa caliente. Pásala antes de que explote.
+A snowball fight, with bots or friends.	Una guerra de nieve con bots o amigos.
+Run the drive-thru.	Atiende el autoservicio.
+Race other players, or make a room for friends.	Compite con otros o crea una sala para tus amigos.
+Tap anyone on it to see their portfolio.	Toca a cualquiera para ver su portafolio.
+Talk to the TaterPeeler team and friends.	Habla con el equipo de TaterPeeler y tus amigos.
+Your own page, for everyone to see.	Tu propia página, a la vista de todos.
+Every kind there is, and the ones you've found.	Todos los tipos y los que has encontrado.
+Where each kind of potato comes from.	De dónde viene cada tipo de papa.
+Unlock them, and pick the one you use.	Desbloquéalos y elige el tuyo.
+Earn one and wear it under your name.	Gana uno y llévalo bajo tu nombre.
+What you've done, and what's left to do.	Lo que has hecho y lo que te falta.
+Spend the TaterCoins you earn from fries.	Gasta los TaterCoins que ganas con las papas fritas.
+Fry recipes	Recetas de papas fritas
+How to make every kind of fries at home.	Cómo hacer cada tipo de papas fritas en casa.
+The fry stand	El puesto de papas fritas
+Make your fry station faster and richer.	Haz tu estación más rápida y rentable.
+Grow the rare potatoes you're after.	Cultiva las papas raras que buscas.
+Name it, and dress it up.	Ponle nombre y vístela.
+Wrap any photo round a potato and peel it.	Envuelve una papa con una foto y pélala.
+Change what's behind your potato.	Cambia lo que hay detrás de tu papa.
+For your counter	Para tu mostrador
+Decorations, and a jukebox that plays.	Adornos y una rocola que suena.
+Banners and frames	Banners y marcos
+Dress up your portfolio and your photo.	Decora tu portafolio y tu foto.
+Everyone sees yours when you play together.	Todos ven el tuyo cuando juegan juntos.
+A new one every day, for TaterCoins.	Uno nuevo cada día, por TaterCoins.
+Everything that's on until January 5.	Todo lo que hay hasta el 5 de enero.
+While you peel, tap the potato's picture in the corner to read about it.	Mientras pelas, toca la imagen de la papa en la esquina para leer sobre ella.
+While you peel, tap the camera to turn the potato and take its photo.	Mientras pelas, toca la cámara para girar la papa y sacarle una foto.
+After a Rush, you can watch the whole thing again.	Después de un Rush, puedes volver a verlo entero.
+Double tap a message to give it a heart.	Toca dos veces un mensaje para darle un corazón.
+Tap someone on the leaderboard to add them as a friend.	Toca a alguien en la clasificación para agregarlo como amigo.
+The fry stand has upgrades that earn you more TaterCoins.	El puesto de papas fritas tiene mejoras que te dan más TaterCoins.
+Point at your potato pet, or tap it, and see what it does.	Señala a tu mascota papa, o tócala, y mira qué hace.
+Save to the cloud first, and your portfolio is made for you	Guarda primero en la nube y tendrás tu portafolio

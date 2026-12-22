@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	带金色纹理的黑色大理石。
 {0} reported message waiting	{0}条被举报的消息待处理
 {0} reported messages waiting	{0}条被举报的消息待处理
 {0} reported messages waiting#few	{0}条被举报的消息待处理
+Explore	探索
+Try this next	接下来试试这个
+You've tried {0} of {1}	已体验{0}/{1}
+Good to know	小技巧
+On now	正在进行
+Games	游戏
+With other people	和大家一起
+Collect	收集
+More with fries	更多薯条玩法
+No timer. Just you and a potato.	没有计时，只有你和土豆。
+Peel as many as you can in 60 seconds.	60秒内尽量多削。
+Cut, fry and season them.	切好、炸好、调好味。
+Slice potatoes out of the air.	在空中切开土豆。
+Hot potato. Pass it on before it blows.	烫手山芋，爆炸前快传出去。
+A snowball fight, with bots or friends.	跟机器人或朋友打雪仗。
+Run the drive-thru.	经营汽车餐厅。
+Race other players, or make a room for friends.	跟其他玩家比赛，或为朋友开房间。
+Tap anyone on it to see their portfolio.	点任何人都能看到TA的主页。
+Talk to the TaterPeeler team and friends.	和TaterPeeler团队及朋友聊天。
+Your own page, for everyone to see.	你自己的主页，人人可见。
+Every kind there is, and the ones you've found.	所有品种，以及你找到的。
+Where each kind of potato comes from.	每种土豆的产地。
+Unlock them, and pick the one you use.	解锁并挑选你要用的。
+Earn one and wear it under your name.	赢得头衔，挂在名字下面。
+What you've done, and what's left to do.	已完成的和待完成的。
+Spend the TaterCoins you earn from fries.	花掉你炸薯条赚的TaterCoins。
+Fry recipes	薯条食谱
+How to make every kind of fries at home.	在家做各种薯条的方法。
+The fry stand	薯条摊
+Make your fry station faster and richer.	让炸薯条更快、赚得更多。
+Grow the rare potatoes you're after.	种出你想要的稀有土豆。
+Name it, and dress it up.	取个名字，打扮一下。
+Wrap any photo round a potato and peel it.	把照片裹在土豆上再削掉。
+Change what's behind your potato.	更换土豆背后的场景。
+For your counter	台面摆设
+Decorations, and a jukebox that plays.	装饰品，还有能放歌的点唱机。
+Banners and frames	横幅和相框
+Dress up your portfolio and your photo.	装点你的主页和照片。
+Everyone sees yours when you play together.	一起玩时大家都能看到你的帽子。
+A new one every day, for TaterCoins.	每天一个新挑战，奖励TaterCoins。
+Everything that's on until January 5.	1月5日前的所有活动。
+While you peel, tap the potato's picture in the corner to read about it.	削皮时点角落的土豆图片，可以看它的介绍。
+While you peel, tap the camera to turn the potato and take its photo.	削皮时点相机，可以转动土豆并拍照。
+After a Rush, you can watch the whole thing again.	Rush结束后可以完整回放。
+Double tap a message to give it a heart.	双击消息可以点个爱心。
+Tap someone on the leaderboard to add them as a friend.	点排行榜上的人可以加好友。
+The fry stand has upgrades that earn you more TaterCoins.	薯条摊可以升级，让你赚更多TaterCoins。
+Point at your potato pet, or tap it, and see what it does.	指向或点一下你的土豆宠物，看看它的反应。
+Save to the cloud first, and your portfolio is made for you	先保存到云端，主页就会自动创建

@@ -2441,3 +2441,52 @@ Black marble with veins of gold.	金の筋が入った黒い大理石。
 {0} reported message waiting	通報されたメッセージ: {0}件
 {0} reported messages waiting	通報されたメッセージ: {0}件
 {0} reported messages waiting#few	通報されたメッセージ: {0}件
+Explore	見つける
+Try this next	次はこれを試そう
+You've tried {0} of {1}	{1}個のうち{0}個を試しました
+Good to know	知っておくと便利
+On now	開催中
+Games	ゲーム
+With other people	みんなと
+Collect	集める
+More with fries	ポテトをもっと
+No timer. Just you and a potato.	時間制限なし。あなたとじゃがいもだけ。
+Peel as many as you can in 60 seconds.	60秒でできるだけたくさんむこう。
+Cut, fry and season them.	切って、揚げて、味つけ。
+Slice potatoes out of the air.	空中のじゃがいもをスライス。
+Hot potato. Pass it on before it blows.	あつあつポテト。爆発する前に渡そう。
+A snowball fight, with bots or friends.	ボットや友だちと雪合戦。
+Run the drive-thru.	ドライブスルーを切り盛り。
+Race other players, or make a room for friends.	ほかの人と競争したり、友だち用の部屋を作ったり。
+Tap anyone on it to see their portfolio.	名前をタップするとポートフォリオが見られます。
+Talk to the TaterPeeler team and friends.	TaterPeelerチームや友だちと話そう。
+Your own page, for everyone to see.	みんなに見せる、あなたのページ。
+Every kind there is, and the ones you've found.	すべての種類と、見つけた種類。
+Where each kind of potato comes from.	それぞれのじゃがいもの産地。
+Unlock them, and pick the one you use.	手に入れて、使うものを選ぼう。
+Earn one and wear it under your name.	手に入れて、名前の下につけよう。
+What you've done, and what's left to do.	できたことと、これからのこと。
+Spend the TaterCoins you earn from fries.	ポテトで稼いだTaterCoinsを使おう。
+Fry recipes	ポテトのレシピ
+How to make every kind of fries at home.	家で作れる、いろいろなポテト。
+The fry stand	ポテトの屋台
+Make your fry station faster and richer.	フライヤーをもっと速く、もっと稼げるように。
+Grow the rare potatoes you're after.	ほしいレアなじゃがいもを育てよう。
+Name it, and dress it up.	名前をつけて、着せかえよう。
+Wrap any photo round a potato and peel it.	好きな写真をじゃがいもに巻いて、むこう。
+Change what's behind your potato.	じゃがいもの後ろの景色を変えよう。
+For your counter	カウンターに
+Decorations, and a jukebox that plays.	飾りと、曲が流れるジュークボックス。
+Banners and frames	バナーとフレーム
+Dress up your portfolio and your photo.	ポートフォリオと写真を飾ろう。
+Everyone sees yours when you play together.	一緒に遊ぶとき、みんなに見えます。
+A new one every day, for TaterCoins.	毎日新しい挑戦。TaterCoinsがもらえます。
+Everything that's on until January 5.	1月5日までのお楽しみ。
+While you peel, tap the potato's picture in the corner to read about it.	むいている間に、すみのじゃがいもの絵をタップすると説明が読めます。
+While you peel, tap the camera to turn the potato and take its photo.	むいている間にカメラをタップすると、じゃがいもを回して写真を撮れます。
+After a Rush, you can watch the whole thing again.	Rushのあと、最初から見返せます。
+Double tap a message to give it a heart.	メッセージをダブルタップするとハートをつけられます。
+Tap someone on the leaderboard to add them as a friend.	ランキングの人をタップすると友だちに追加できます。
+The fry stand has upgrades that earn you more TaterCoins.	ポテトの屋台をアップグレードすると、TaterCoinsがもっと稼げます。
+Point at your potato pet, or tap it, and see what it does.	ポテトペットにカーソルを合わせるかタップして、反応を見てみよう。
+Save to the cloud first, and your portfolio is made for you	先にクラウドに保存すると、ポートフォリオができます
