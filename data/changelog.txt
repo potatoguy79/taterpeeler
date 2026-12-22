@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 77 | Dec 21, 2026
+- New game: TaterGuessr! Look all the way around a real 360-degree street photo, put a pin on the map where you think it is, then pick which potatoes grow there. Five places a game, up to 50,000 points.
+- 100 real places to land in: Idaho, Maine, Peru, Ireland, Japan, Hawaii and 19 more.
+- You pick the timer: off, or as long as you like it.
+- TaterGuessr online: everyone gets the same five places, and the most points wins.
+- TaterGuessr is in the menu, in Explore and in Online, and it takes its turn as the weekly tournament.
+- Every photo names the person who took it. Tap the name after you answer to see the original on Mapillary.
+- Fixed: zoomed in on the World map, a strip of the wrong country could show under North America and Europe.
+
 == 76 | Dec 21, 2026
 - New: weekly tournaments. A different game every week, Monday to Sunday. Your best score counts, and on Monday the prizes go out: 3,000 TaterCoins for first, and something for everyone who played.
 - New: a calendar with everything that's on and coming up. Tap a day to see what's happening, or an event that's on to go to it.
