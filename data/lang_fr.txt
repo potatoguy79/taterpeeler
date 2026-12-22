@@ -719,7 +719,7 @@ Salted fries	Frites salées
 Loaded baked potato	Pomme de terre garnie
 Chili cheese potato	Pomme de terre chili cheese
 Baked potato	Pomme de terre au four
-Hi there!	Salut !
+Hi there!	Coucou !
 Hey! How's it going?	Hé ! Ça va ?
 Hello!	Bonjour !
 Hi, can I order?	Salut, je peux commander ?
@@ -2932,3 +2932,16 @@ Together	Ensemble
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Épluche une patate à plusieurs en coop, lance des boules de neige, participe au tournoi de la semaine et visite les cuisines des autres.
 Find everything	Tout trouver
 Explore, on the menu, shows every game and everything you can do.	Explorer, dans le menu, montre tous les jeux et tout ce que tu peux faire.
+Good morning!	Bonjour !
+So sleepy...	J'ai sommeil...
+Eek!	Hiii !
+Yuck!	Beurk !
+Too loud!	Trop fort !
+Next time!	La prochaine fois !
+So shiny!	Ça brille !
+Again! Again!	Encore ! Encore !
+Who turned off the lights?	Qui a éteint la lumière ?
+So bright!	C'est lumineux !
+Hey, I was dancing!	Hé, je dansais !
+Nice kitchen!	Jolie cuisine !
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Chaque chapeau et accessoire a ses tours. Elle en fait un de temps en temps, ou touche-la là-haut pour en voir un autre.

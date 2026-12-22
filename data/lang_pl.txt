@@ -2986,3 +2986,16 @@ Together	Razem
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Obieraj jednego ziemniaka ze znajomymi w co-opie, rzucaj śnieżkami, graj w cotygodniowym turnieju i odwiedzaj kuchnie innych graczy.
 Find everything	Znajdź wszystko
 Explore, on the menu, shows every game and everything you can do.	Odkrywaj w menu pokazuje każdą grę i wszystko, co możesz robić.
+Good morning!	Dzień dobry!
+So sleepy...	Ale śpiący...
+Eek!	Ojej!
+Yuck!	Fuj!
+Too loud!	Za głośno!
+Next time!	Następnym razem!
+So shiny!	Ale błyszczy!
+Again! Again!	Jeszcze! Jeszcze!
+Who turned off the lights?	Kto zgasił światło?
+So bright!	Jak jasno!
+Hey, I was dancing!	Hej, tańczyłem!
+Nice kitchen!	Ładna kuchnia!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Każda czapka i dodatek ma swoje sztuczki. Robi je co jakiś czas, albo dotknij go u góry, by zobaczyć kolejną.

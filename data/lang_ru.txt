@@ -3361,3 +3361,16 @@ Together	Вместе
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Чистите одну картошку с друзьями в кооперативе, кидайтесь снежками, участвуй в турнире недели и ходи в гости на чужие кухни.
 Find everything	Найти всё
 Explore, on the menu, shows every game and everything you can do.	Раздел «Обзор» в меню показывает все игры и всё, что можно делать.
+Good morning!	Доброе утро!
+So sleepy...	Так спать хочется...
+Eek!	Ой!
+Yuck!	Фу!
+Too loud!	Слишком громко!
+Next time!	В следующий раз!
+So shiny!	Как блестит!
+Again! Again!	Ещё! Ещё!
+Who turned off the lights?	Кто выключил свет?
+So bright!	Как светло!
+Hey, I was dancing!	Эй, я же танцевал!
+Nice kitchen!	Классная кухня!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	У каждой шляпы и вещи свои трюки. Питомец показывает их время от времени, или нажми на него вверху, чтобы увидеть ещё.

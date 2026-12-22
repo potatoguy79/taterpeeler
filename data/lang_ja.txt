@@ -719,7 +719,7 @@ Salted fries	塩フライ
 Loaded baked potato	全部のせベイクドポテト
 Chili cheese potato	チリチーズポテト
 Baked potato	ベイクドポテト
-Hi there!	こんにちは！
+Hi there!	やあ！
 Hey! How's it going?	やあ！調子どう？
 Hello!	こんにちは！
 Hi, can I order?	すみません、注文いいですか？
@@ -3332,3 +3332,16 @@ Together	みんなで
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	協力モードで友だちとひとつのじゃがいもをむいたり、雪玉を投げたり、週間トーナメントに出たり、ほかの人のキッチンをたずねたりできます。
 Find everything	ぜんぶ見つけよう
 Explore, on the menu, shows every game and everything you can do.	メニューの「見つける」で、すべてのゲームとできることが見られます。
+Good morning!	おはよう！
+So sleepy...	ねむい…
+Eek!	ひゃっ！
+Yuck!	うえっ！
+Too loud!	うるさい！
+Next time!	次はいける！
+So shiny!	ぴかぴか！
+Again! Again!	もう一回！もう一回！
+Who turned off the lights?	電気を消したのはだれ？
+So bright!	まぶしい！
+Hey, I was dancing!	おどってたのに！
+Nice kitchen!	すてきなキッチン！
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	帽子とアクセサリーごとにいろいろな特技があります。ときどき見せてくれます。上でタップすると別の特技が見られます。

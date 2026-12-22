@@ -719,7 +719,7 @@ Salted fries	Salted fries
 Loaded baked potato	Loaded baked spud
 Chili cheese potato	Chili cheese spud
 Baked potato	Baked spud
-Hi there!	Ahoy there!
+Hi there!	Ahoy!
 Hey! How's it going?	Ahoy! How be ye?
 Hello!	Ahoy!
 Hi, can I order?	Ahoy, can I order?
@@ -2645,3 +2645,16 @@ Together	With yer crew
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Peel one spud with yer mates in co-op, throw snowballs, enter the weekly tournament, an' visit other players' galleys.
 Find everything	Find all the loot
 Explore, on the menu, shows every game and everything you can do.	Chart, on the menu, shows every game an' everythin' ye can do.
+Good morning!	Mornin', matey!
+So sleepy...	So sleepy...
+Eek!	Shiver me!
+Yuck!	Bilge!
+Too loud!	Too loud!
+Next time!	Next voyage!
+So shiny!	Treasure!
+Again! Again!	Again! Again!
+Who turned off the lights?	Who doused the lanterns?
+So bright!	So bright!
+Hey, I was dancing!	Oi, I was dancin'!
+Nice kitchen!	Fine galley!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Every hat an' extra has its own tricks. It does one now an' then, or tap it up there to see another.

@@ -719,7 +719,7 @@ Salted fries	盐味薯条
 Loaded baked potato	全料烤土豆
 Chili cheese potato	辣肉酱奶酪土豆
 Baked potato	烤土豆
-Hi there!	你好！
+Hi there!	你好呀！
 Hey! How's it going?	嘿！最近怎么样？
 Hello!	你好！
 Hi, can I order?	你好，可以点餐吗？
@@ -3332,3 +3332,16 @@ Together	一起玩
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	合作模式里和朋友一起削一个土豆，扔雪球，参加每周锦标赛，还能参观其他玩家的厨房。
 Find everything	发现一切
 Explore, on the menu, shows every game and everything you can do.	菜单里的“探索”会显示每个游戏和你能做的一切。
+Good morning!	早上好！
+So sleepy...	好困……
+Eek!	哇呀！
+Yuck!	好恶心！
+Too loud!	太吵了！
+Next time!	下次一定行！
+So shiny!	好闪亮！
+Again! Again!	再来！再来！
+Who turned off the lights?	谁把灯关了？
+So bright!	好亮！
+Hey, I was dancing!	喂，我还在跳舞呢！
+Nice kitchen!	厨房真好看！
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	每顶帽子和配饰都有好几种绝活。它会不时表演，也可以在上面点它看另一个。

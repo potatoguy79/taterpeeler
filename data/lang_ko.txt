@@ -719,7 +719,7 @@ Salted fries	소금 감자튀김
 Loaded baked potato	토핑 가득 구운 감자
 Chili cheese potato	칠리 치즈 감자
 Baked potato	구운 감자
-Hi there!	안녕하세요!
+Hi there!	안녕!
 Hey! How's it going?	안녕! 잘 지내?
 Hello!	안녕하세요!
 Hi, can I order?	저기요, 주문해도 될까요?
@@ -3332,3 +3332,16 @@ Together	함께
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	협동 모드로 친구와 감자 하나를 함께 깎고, 눈덩이를 던지고, 주간 토너먼트에 참가하고, 다른 플레이어의 주방에 놀러 가세요.
 Find everything	모두 찾아보기
 Explore, on the menu, shows every game and everything you can do.	메뉴의 둘러보기에서 모든 게임과 할 수 있는 모든 것을 볼 수 있어요.
+Good morning!	좋은 아침!
+So sleepy...	졸려...
+Eek!	으악!
+Yuck!	웩!
+Too loud!	시끄러워!
+Next time!	다음엔 꼭!
+So shiny!	반짝반짝!
+Again! Again!	한 번 더! 한 번 더!
+Who turned off the lights?	누가 불 껐어?
+So bright!	눈부셔!
+Hey, I was dancing!	춤추고 있었는데!
+Nice kitchen!	주방 멋지다!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	모자와 액세서리마다 여러 재주가 있어요. 가끔 보여주고, 위에서 탭하면 다른 재주를 볼 수 있어요.

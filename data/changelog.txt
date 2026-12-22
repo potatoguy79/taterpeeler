@@ -1,6 +1,13 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 83 | Dec 21, 2026
+- Your potato pet knows 45 new tricks! Every hat and every extra has several now. In a chef's hat it can flip pancakes, chop a carrot, toss a pizza, taste the soup, bake cookies or salt the fries.
+- It has a few tricks for when it isn't wearing anything too, like playing football or blowing bubbles.
+- It talks! It says good morning, and it has something to say when a potato explodes, goes mouldy or screams, when you find something shiny, peel fast, turn the lights off, stop the music or change the kitchen.
+- Tap right beside it and it jumps.
+- The Android app is 5.0 now too. If you have an older one, turn on Cloud save first (in Settings), uninstall the old app, then install this one: Android sees it as a different app, just this once.
+
 == 82 | Dec 21, 2026
 - The iPhone, iPad, Mac and Windows apps are 5.0 now, with everything the website has. Get them from the download page. Your progress stays.
 - The download page says which version each app is.

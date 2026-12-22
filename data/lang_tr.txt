@@ -719,7 +719,7 @@ Salted fries	Tuzlu patates kızartması
 Loaded baked potato	Her şeyli fırın patates
 Chili cheese potato	Chili peynirli patates
 Baked potato	Fırın patates
-Hi there!	Merhaba!
+Hi there!	Selam!
 Hey! How's it going?	Selam! Nasıl gidiyor?
 Hello!	Merhaba!
 Hi, can I order?	Selam, sipariş verebilir miyim?
@@ -2953,3 +2953,16 @@ Together	Birlikte
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Co-op'ta arkadaşlarınla tek bir patates soy, kartopu at, haftalık turnuvaya katıl ve diğer oyuncuların mutfaklarını ziyaret et.
 Find everything	Her şeyi bul
 Explore, on the menu, shows every game and everything you can do.	Menüdeki Keşfet, her oyunu ve yapabileceğin her şeyi gösterir.
+Good morning!	Günaydın!
+So sleepy...	Çok uykum var...
+Eek!	Ayy!
+Yuck!	Iyy!
+Too loud!	Çok gürültülü!
+Next time!	Bir dahakine!
+So shiny!	Pırıl pırıl!
+Again! Again!	Bir daha! Bir daha!
+Who turned off the lights?	Işıkları kim kapattı?
+So bright!	Çok parlak!
+Hey, I was dancing!	Hey, dans ediyordum!
+Nice kitchen!	Güzel mutfak!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Her şapkanın ve ekstranın kendi numaraları var. Ara sıra yapar ya da başka birini görmek için yukarıda ona dokun.

@@ -2888,3 +2888,16 @@ Together	Zusammen
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Schäle im Koop mit Freunden eine Kartoffel, wirf Schneebälle, mach beim Wochenturnier mit und besuche die Küchen anderer.
 Find everything	Alles finden
 Explore, on the menu, shows every game and everything you can do.	Entdecken im Menü zeigt jedes Spiel und alles, was du tun kannst.
+Good morning!	Guten Morgen!
+So sleepy...	So müde ...
+Eek!	Iiih!
+Yuck!	Igitt!
+Too loud!	Zu laut!
+Next time!	Nächstes Mal!
+So shiny!	So glänzend!
+Again! Again!	Noch mal! Noch mal!
+Who turned off the lights?	Wer hat das Licht ausgemacht?
+So bright!	So hell!
+Hey, I was dancing!	He, ich hab getanzt!
+Nice kitchen!	Schöne Küche!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Jeder Hut und jedes Extra hat eigene Tricks. Ab und zu macht es einen, oder tippe es oben an, um noch einen zu sehen.

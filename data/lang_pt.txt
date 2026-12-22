@@ -2980,3 +2980,16 @@ Together	Juntos
 Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Descasque uma batata com amigos no cooperativo, jogue bolas de neve, entre no torneio semanal e visite a cozinha de outros jogadores.
 Find everything	Encontre tudo
 Explore, on the menu, shows every game and everything you can do.	Explorar, no menu, mostra todos os jogos e tudo o que você pode fazer.
+Good morning!	Bom dia!
+So sleepy...	Que sono...
+Eek!	Ai!
+Yuck!	Eca!
+Too loud!	Muito alto!
+Next time!	Na próxima!
+So shiny!	Que brilho!
+Again! Again!	De novo! De novo!
+Who turned off the lights?	Quem apagou a luz?
+So bright!	Que claridade!
+Hey, I was dancing!	Ei, eu estava dançando!
+Nice kitchen!	Que cozinha linda!
+Every hat and extra has its own tricks. It does one now and then, or tap it up there to see another.	Cada chapéu e extra tem seus truques. Ele faz um de vez em quando, ou toque nele ali em cima para ver outro.
