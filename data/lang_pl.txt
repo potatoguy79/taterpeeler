@@ -259,7 +259,7 @@ A quick tour of everything in here	Szybki przegląd wszystkiego, co tu jest
 Pick the game's language	Wybierz język gry
 Language	Język
 Kitchen	Kuchnia
-Plain	Gładkie
+Plain	Gładki
 Your photo	Twoje zdjęcie
 Background	Tło
 Pick a kitchen, or use your own photo	Wybierz kuchnię albo użyj własnego zdjęcia
@@ -649,7 +649,7 @@ You have {0} potatoes peeled. Add some, or take some away.#few	Masz {0} obrane z
 Removed {0} potatoes#few	Usunięto {0} ziemniaki
 Start the screensaver	Włącz wygaszacz ekranu
 The bouncing logo, right now. Tap anywhere to stop it	Odbijające się logo, od razu. Dotknij gdziekolwiek, żeby je zatrzymać
-Start	Włącz
+Start	Zacznij
 That photo couldn't be opened. Try a JPG or PNG photo	Nie udało się otworzyć tego zdjęcia. Spróbuj zdjęcia JPG albo PNG
 potatoes peeled. The fry station is open.	obranych ziemniaków. Smażalnia jest otwarta.
 potatoes peeled. TaterSlice is open.	obranych ziemniaków. TaterSlice jest otwarte.
@@ -1380,7 +1380,7 @@ Turns up all the time	Trafia się cały czas
 About 1 in every {0} potatoes	Mniej więcej 1 na {0} ziemniaków
 Very, very rare	Bardzo, bardzo rzadki
 Skin	Skórka
-Inside	Miąższ
+Inside	Środek
 Shape	Kształt
 Size	Wielkość
 Texture	Konsystencja
@@ -2950,3 +2950,39 @@ Visit their kitchen	Odwiedź kuchnię
 See it, and who's come by	Zobacz ją i kto wpadł
 See what's on their counter	Zobacz, co stoi na blacie
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Każda czapka i dodatek ma swoją sztuczkę. Robi ją co jakiś czas, albo dotknij go u góry.
+Design a potato	Zaprojektuj ziemniaka
+Pattern	Wzór
+Paint	Maluj
+Length	Długość
+Fatness	Grubość
+Bend	Wygięcie
+Bumps	Guzki
+Eyes	Oczka
+Surprise me	Zaskocz mnie
+New bumps	Inne guzki
+Patches	Łaty
+You'll see it when you peel.	Zobaczysz przy obieraniu.
+Stripes	Paski
+Dots	Kropki
+Halves	Połówki
+Swirl	Spirala
+Checks	Kratka
+Pick a pattern, then its colour.	Wybierz wzór, a potem kolor.
+Turn it	Obróć
+Undo	Cofnij
+Clear	Wyczyść
+Change it	Zmień
+Your own design	Twój projekt
+Design and paint one, or wrap a photo round one.	Zaprojektuj i pomaluj albo owiń zdjęciem.
+The potato's full! Undo something to make room	Ziemniak jest pełny! Cofnij coś
+Paint on the potato. Drag beside it to turn it	Maluj po ziemniaku. Przeciągnij obok, by go obrócić
+Pick its shape and colours, and paint on it	Wybierz kształt i kolory, i pomaluj go
+Update 5.0 is now out! Here's what's new!	Aktualizacja 5.0 już jest! Oto nowości!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	Oto nowości w 5.0, największej jak dotąd aktualizacji. Dzięki za grę!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Rozejrzyj się po prawdziwym zdjęciu ulicy, zgadnij, gdzie na świecie jesteś, i wybierz, jakie ziemniaki tam rosną. Samemu lub online.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Wybierz kształt, kolory i wzór, pomaluj go, a potem obierz. Znajdziesz to w Kolekcji.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	Mały pikselowy ziemniak, który wszędzie za tobą chodzi. Ubierz go, a pokaże sztuczkę z tym, co ma na sobie.
+Together	Razem
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Obieraj jednego ziemniaka ze znajomymi w co-opie, rzucaj śnieżkami, graj w cotygodniowym turnieju i odwiedzaj kuchnie innych graczy.
+Find everything	Znajdź wszystko
+Explore, on the menu, shows every game and everything you can do.	Odkrywaj w menu pokazuje każdą grę i wszystko, co możesz robić.

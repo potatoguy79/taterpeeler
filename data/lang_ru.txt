@@ -259,7 +259,7 @@ A quick tour of everything in here	Быстрый тур по всему, что
 Pick the game's language	Выбери язык игры
 Language	Язык
 Kitchen	Кухня
-Plain	Простой
+Plain	Без узора
 Your photo	Твоё фото
 Background	Фон
 Pick a kitchen, or use your own photo	Выбери кухню или поставь своё фото
@@ -649,7 +649,7 @@ You have {0} potatoes peeled. Add some, or take some away.#few	У тебя по�
 Removed {0} potatoes#few	Убрано {0} картошки
 Start the screensaver	Включить заставку
 The bouncing logo, right now. Tap anywhere to stop it	Прыгающий логотип прямо сейчас. Нажми куда угодно, чтобы остановить
-Start	Включить
+Start	Начать
 That photo couldn't be opened. Try a JPG or PNG photo	Не получилось открыть это фото. Попробуй фото в JPG или PNG
 potatoes peeled. The fry station is open.	картошек почищено. Фритюрница открыта.
 potatoes peeled. TaterSlice is open.	картошек почищено. TaterSlice открыт.
@@ -1380,7 +1380,7 @@ Turns up all the time	Попадается постоянно
 About 1 in every {0} potatoes	Примерно 1 из {0} картошек
 Very, very rare	Очень-очень редкая
 Skin	Кожура
-Inside	Мякоть
+Inside	Внутри
 Shape	Форма
 Size	Размер
 Texture	Текстура
@@ -3325,3 +3325,39 @@ Visit their kitchen	Зайти на кухню
 See it, and who's come by	Посмотри её и кто заходил
 See what's on their counter	Посмотри, что на столешнице
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	У каждой шляпы и вещи свой трюк. Питомец показывает его время от времени, или нажми на него вверху.
+Design a potato	Создай картошку
+Pattern	Узор
+Paint	Рисунок
+Length	Длина
+Fatness	Толщина
+Bend	Изгиб
+Bumps	Бугры
+Eyes	Глазки
+Surprise me	Удиви меня
+New bumps	Другие бугры
+Patches	Пятна
+You'll see it when you peel.	Увидишь, когда почистишь.
+Stripes	Полоски
+Dots	Горошек
+Halves	Пополам
+Swirl	Спираль
+Checks	Клетка
+Pick a pattern, then its colour.	Выбери узор, потом его цвет.
+Turn it	Повернуть
+Undo	Отменить
+Clear	Очистить
+Change it	Изменить
+Your own design	Твой дизайн
+Design and paint one, or wrap a photo round one.	Придумай и раскрась свою или оберни её фото.
+The potato's full! Undo something to make room	На картошке нет места! Отмени что-нибудь
+Paint on the potato. Drag beside it to turn it	Рисуй на картошке. Веди рядом, чтобы повернуть
+Pick its shape and colours, and paint on it	Выбери форму и цвета и раскрась
+Update 5.0 is now out! Here's what's new!	Вышло обновление 5.0! Вот что нового!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	Вот что нового в 5.0, самом большом обновлении. Спасибо за игру!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Осмотрись на настоящем фото улицы, угадай, где ты, и выбери, какая картошка там растёт. В одиночку или онлайн.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Выбери форму, цвета и узор, раскрась, а потом почисти. Это в Коллекции.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	Маленькая пиксельная картошка, которая всюду ходит за тобой. Наряди её, и она покажет трюк с тем, что на ней надето.
+Together	Вместе
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Чистите одну картошку с друзьями в кооперативе, кидайтесь снежками, участвуй в турнире недели и ходи в гости на чужие кухни.
+Find everything	Найти всё
+Explore, on the menu, shows every game and everything you can do.	Раздел «Обзор» в меню показывает все игры и всё, что можно делать.

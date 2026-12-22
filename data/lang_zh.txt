@@ -636,7 +636,7 @@ Removed {0} potato	已减少 {0} 个土豆
 Removed {0} potatoes	已减少 {0} 个土豆
 Start the screensaver	启动屏幕保护
 The bouncing logo, right now. Tap anywhere to stop it	弹跳的标志，马上出现。点任意位置即可停止
-Start	启动
+Start	开始
 That photo couldn't be opened. Try a JPG or PNG photo	这张照片打不开。请换一张 JPG 或 PNG 照片
 potatoes peeled. The fry station is open.	个土豆已削完。炸薯条站开放了。
 potatoes peeled. TaterSlice is open.	个土豆已削完。TaterSlice 开放了。
@@ -1360,8 +1360,8 @@ Tiny	很小
 Turns up all the time	经常出现
 About 1 in every {0} potatoes	大约每 {0} 个土豆出 1 个
 Very, very rare	非常非常稀有
-Skin	皮
-Inside	肉
+Skin	外皮
+Inside	里面
 Shape	形状
 Size	大小
 Texture	口感
@@ -3296,3 +3296,39 @@ Visit their kitchen	参观厨房
 See it, and who's come by	看看厨房和谁来过
 See what's on their counter	看看台面上有什么
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	每顶帽子和配饰都有自己的绝活。它会不时表演，也可以在上面点它来看。
+Design a potato	设计土豆
+Pattern	图案
+Paint	绘画
+Length	长度
+Fatness	粗细
+Bend	弯曲
+Bumps	凸起
+Eyes	芽眼
+Surprise me	随机来一个
+New bumps	换凸起
+Patches	斑块
+You'll see it when you peel.	削皮时就能看到。
+Stripes	条纹
+Dots	圆点
+Halves	两半
+Swirl	螺旋
+Checks	格子
+Pick a pattern, then its colour.	先选图案，再选颜色。
+Turn it	转动
+Undo	撤销
+Clear	清空
+Change it	修改
+Your own design	你的设计
+Design and paint one, or wrap a photo round one.	设计并涂色，或把照片贴上去。
+The potato's full! Undo something to make room	土豆画满了！撤销一些吧
+Paint on the potato. Drag beside it to turn it	在土豆上画。在旁边拖动可转动它
+Pick its shape and colours, and paint on it	选形状和颜色，再在上面画画
+Update 5.0 is now out! Here's what's new!	5.0更新来了！看看有什么新内容！
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	这是5.0的新内容，迄今最大的一次更新。感谢你来玩！
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	在真实街景照片里四处看看，猜猜你在世界哪里，再选出那里种哪些土豆。单人或联机都可以。
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	选好形状、颜色和图案，画上几笔，然后削皮。就在收藏里。
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	一只到处跟着你的像素小土豆。给它打扮，它就会用身上的东西表演绝活。
+Together	一起玩
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	合作模式里和朋友一起削一个土豆，扔雪球，参加每周锦标赛，还能参观其他玩家的厨房。
+Find everything	发现一切
+Explore, on the menu, shows every game and everything you can do.	菜单里的“探索”会显示每个游戏和你能做的一切。

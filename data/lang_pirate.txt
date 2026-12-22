@@ -636,7 +636,7 @@ Removed {0} potato	Removed {0} spud
 Removed {0} potatoes	Removed {0} spuds
 Start the screensaver	Start the screensaver
 The bouncing logo, right now. Tap anywhere to stop it	The bouncin' logo, right now. Tap anywhere to stop it
-Start	Start
+Start	Set sail
 That photo couldn't be opened. Try a JPG or PNG photo	That paintin' couldn't be opened. Try a JPG or PNG one
 potatoes peeled. The fry station is open.	spuds skinned. The fry galley be open.
 potatoes peeled. TaterSlice is open.	spuds skinned. TaterSlice be open.
@@ -1361,7 +1361,7 @@ Turns up all the time	Turns up all the time
 About 1 in every {0} potatoes	About 1 in every {0} taters
 Very, very rare	Very, very rare
 Skin	Skin
-Inside	Inside
+Inside	Innards
 Shape	Shape
 Size	Size
 Texture	Texture
@@ -2609,3 +2609,39 @@ Visit their kitchen	Visit their galley
 See it, and who's come by	See it, and who's come aboard
 See what's on their counter	See what's on their counter
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Every hat an' extra has its own trick. It does one now an' then, or tap it up there to see.
+Design a potato	Design a spud
+Pattern	Pattern
+Paint	Paint
+Length	Length
+Fatness	Girth
+Bend	Bend
+Bumps	Lumps
+Eyes	Eyes
+Surprise me	Surprise me
+New bumps	New lumps
+Patches	Patches
+You'll see it when you peel.	Ye'll see it when ye peel.
+Stripes	Stripes
+Dots	Dots
+Halves	Halves
+Swirl	Whirl
+Checks	Checks
+Pick a pattern, then its colour.	Pick a pattern, then its colour.
+Turn it	Turn it
+Undo	Undo
+Clear	Swab it
+Change it	Change it
+Your own design	Yer own design
+Design and paint one, or wrap a photo round one.	Design an' paint one, or wrap a photo round one.
+The potato's full! Undo something to make room	The spud's full! Undo somethin' to make room
+Paint on the potato. Drag beside it to turn it	Paint on the spud. Drag beside it to turn it
+Pick its shape and colours, and paint on it	Pick its shape an' colours, an' paint on it
+Update 5.0 is now out! Here's what's new!	Update 5.0 be out! Here be what's new!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	Here be what's new in 5.0, the biggest update yet. Thank ye fer playin'!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Look round a real street photo, guess where in the world ye be, then pick which spuds grow there. Alone or online.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Pick its shape, colours an' pattern, paint on it, then peel it. It be in the Treasure Chest.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	A wee pixel spud that follows ye about. Dress it up, an' it does a trick with whatever it be wearin'.
+Together	With yer crew
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Peel one spud with yer mates in co-op, throw snowballs, enter the weekly tournament, an' visit other players' galleys.
+Find everything	Find all the loot
+Explore, on the menu, shows every game and everything you can do.	Chart, on the menu, shows every game an' everythin' ye can do.

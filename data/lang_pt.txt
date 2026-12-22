@@ -253,7 +253,7 @@ A quick tour of everything in here	Um tour rápido por tudo que tem aqui
 Pick the game's language	Escolha o idioma do jogo
 Language	Idioma
 Kitchen	Cozinha
-Plain	Lisa
+Plain	Liso
 Your photo	Sua foto
 Background	Fundo
 Pick a kitchen, or use your own photo	Escolha uma cozinha ou use sua própria foto
@@ -636,7 +636,7 @@ Removed {0} potato	{0} batata removida
 Removed {0} potatoes	{0} batatas removidas
 Start the screensaver	Iniciar o protetor de tela
 The bouncing logo, right now. Tap anywhere to stop it	O logo quicando, agora mesmo. Toque em qualquer lugar para parar
-Start	Iniciar
+Start	Começar
 That photo couldn't be opened. Try a JPG or PNG photo	Não deu para abrir essa foto. Tente uma foto JPG ou PNG
 potatoes peeled. The fry station is open.	batatas descascadas. A fritadeira está aberta.
 potatoes peeled. TaterSlice is open.	batatas descascadas. O TaterSlice está aberto.
@@ -1361,8 +1361,8 @@ Turns up all the time	Aparece toda hora
 About 1 in every {0} potatoes	Mais ou menos 1 a cada {0} batatas
 Very, very rare	Muito, muito rara
 Skin	Casca
-Inside	Polpa
-Shape	Formato
+Inside	Dentro
+Shape	Forma
 Size	Tamanho
 Texture	Textura
 Your share	Sua parte
@@ -2944,3 +2944,39 @@ Visit their kitchen	Visitar a cozinha
 See it, and who's come by	Veja, e quem passou por aqui
 See what's on their counter	Veja o que tem na bancada
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Cada chapéu e extra tem seu truque. Ele faz um de vez em quando, ou toque nele ali em cima.
+Design a potato	Crie uma batata
+Pattern	Estampa
+Paint	Pintar
+Length	Tamanho
+Fatness	Grossura
+Bend	Curva
+Bumps	Calombos
+Eyes	Olhos
+Surprise me	Me surpreenda
+New bumps	Outros calombos
+Patches	Manchas
+You'll see it when you peel.	Você vê ao descascar.
+Stripes	Listras
+Dots	Bolinhas
+Halves	Metades
+Swirl	Espiral
+Checks	Xadrez
+Pick a pattern, then its colour.	Escolha uma estampa e depois a cor.
+Turn it	Girar
+Undo	Desfazer
+Clear	Limpar
+Change it	Mudar
+Your own design	Sua criação
+Design and paint one, or wrap a photo round one.	Crie e pinte uma, ou enrole uma foto nela.
+The potato's full! Undo something to make room	A batata está cheia! Desfaça algo
+Paint on the potato. Drag beside it to turn it	Pinte na batata. Arraste ao lado para girar
+Pick its shape and colours, and paint on it	Escolha a forma e as cores, e pinte
+Update 5.0 is now out! Here's what's new!	A atualização 5.0 chegou! Veja o que há de novo!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	Veja o que há de novo na 5.0, a maior atualização até agora. Obrigado por jogar!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Olhe em volta em uma foto real de rua, adivinhe em que lugar do mundo você está e escolha quais batatas crescem lá. Sozinho ou online.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Escolha a forma, as cores e a estampa, pinte e depois descasque. Fica na Coleção.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	Uma batatinha de pixels que segue você por aí. Vista-a e ela faz um truque com o que estiver usando.
+Together	Juntos
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Descasque uma batata com amigos no cooperativo, jogue bolas de neve, entre no torneio semanal e visite a cozinha de outros jogadores.
+Find everything	Encontre tudo
+Explore, on the menu, shows every game and everything you can do.	Explorar, no menu, mostra todos os jogos e tudo o que você pode fazer.

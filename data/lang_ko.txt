@@ -253,7 +253,7 @@ A quick tour of everything in here	여기 있는 모든 것을 빠르게 소개�
 Pick the game's language	게임 언어 고르기
 Language	언어
 Kitchen	주방
-Plain	단색
+Plain	없음
 Your photo	내 사진
 Background	배경
 Pick a kitchen, or use your own photo	주방을 고르거나 내 사진을 쓰세요
@@ -1361,7 +1361,7 @@ Turns up all the time	항상 나와요
 About 1 in every {0} potatoes	감자 {0}개 중 1개 정도
 Very, very rare	아주아주 희귀
 Skin	껍질
-Inside	속살
+Inside	속
 Shape	모양
 Size	크기
 Texture	식감
@@ -3296,3 +3296,39 @@ Visit their kitchen	주방 방문하기
 See it, and who's come by	주방과 다녀간 사람 보기
 See what's on their counter	조리대 위를 구경하세요
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	모자와 액세서리마다 재주가 있어요. 가끔 보여주고, 위에서 탭해도 볼 수 있어요.
+Design a potato	감자 디자인하기
+Pattern	무늬
+Paint	칠하기
+Length	길이
+Fatness	두께
+Bend	휘어짐
+Bumps	울퉁불퉁
+Eyes	눈
+Surprise me	아무거나
+New bumps	다른 모양
+Patches	얼룩
+You'll see it when you peel.	깎으면 보여요.
+Stripes	줄무늬
+Dots	물방울
+Halves	반반
+Swirl	소용돌이
+Checks	체크
+Pick a pattern, then its colour.	무늬를 고르고 색을 정하세요.
+Turn it	돌리기
+Undo	되돌리기
+Clear	지우기
+Change it	바꾸기
+Your own design	내가 디자인함
+Design and paint one, or wrap a photo round one.	디자인하고 칠하거나 사진을 입혀보세요.
+The potato's full! Undo something to make room	감자가 꽉 찼어요! 하나 되돌려 주세요
+Paint on the potato. Drag beside it to turn it	감자에 칠하세요. 옆을 끌면 돌아가요
+Pick its shape and colours, and paint on it	모양과 색을 고르고 칠해 보세요
+Update 5.0 is now out! Here's what's new!	5.0 업데이트가 나왔어요! 새로운 점을 확인하세요!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	5.0의 새로운 점이에요. 지금까지 가장 큰 업데이트예요. 플레이해 주셔서 고마워요!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	실제 거리 사진을 둘러보고 어디인지 맞힌 다음, 그곳에서 자라는 감자를 고르세요. 혼자서도, 온라인으로도요.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	모양, 색, 무늬를 고르고 칠한 다음 깎아 보세요. 컬렉션에 있어요.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	어디든 따라다니는 작은 픽셀 감자예요. 꾸며주면 착용한 것으로 재주를 부려요.
+Together	함께
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	협동 모드로 친구와 감자 하나를 함께 깎고, 눈덩이를 던지고, 주간 토너먼트에 참가하고, 다른 플레이어의 주방에 놀러 가세요.
+Find everything	모두 찾아보기
+Explore, on the menu, shows every game and everything you can do.	메뉴의 둘러보기에서 모든 게임과 할 수 있는 모든 것을 볼 수 있어요.

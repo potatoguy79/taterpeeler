@@ -253,7 +253,7 @@ A quick tour of everything in here	ここにあるすべてをざっと紹介
 Pick the game's language	ゲームの言語を選ぶ
 Language	言語
 Kitchen	キッチン
-Plain	無地
+Plain	なし
 Your photo	あなたの写真
 Background	背景
 Pick a kitchen, or use your own photo	キッチンを選ぶか、自分の写真を使う
@@ -636,7 +636,7 @@ Removed {0} potato	じゃがいもを{0}個減らしました
 Removed {0} potatoes	じゃがいもを{0}個減らしました
 Start the screensaver	スクリーンセーバーを開始
 The bouncing logo, right now. Tap anywhere to stop it	跳ねるロゴを今すぐ表示。どこかをタップすると止まります
-Start	開始
+Start	はじめる
 That photo couldn't be opened. Try a JPG or PNG photo	その写真は開けませんでした。JPGかPNGの写真を試してください
 potatoes peeled. The fry station is open.	個のじゃがいもをむきました。フライステーションが開きました。
 potatoes peeled. TaterSlice is open.	個のじゃがいもをむきました。TaterSliceが開きました。
@@ -3296,3 +3296,39 @@ Visit their kitchen	キッチンに行く
 See it, and who's come by	キッチンと来てくれた人を見る
 See what's on their counter	カウンターの上を見てみよう
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	帽子とアクセサリーにはそれぞれ特技があります。ときどき見せてくれます。上でタップしても見られます。
+Design a potato	じゃがいもをデザイン
+Pattern	もよう
+Paint	ペイント
+Length	長さ
+Fatness	太さ
+Bend	曲がり
+Bumps	でこぼこ
+Eyes	芽
+Surprise me	おまかせ
+New bumps	でこぼこを変える
+Patches	まだら
+You'll see it when you peel.	むくと見えます。
+Stripes	しま
+Dots	水玉
+Halves	半分
+Swirl	うずまき
+Checks	チェック
+Pick a pattern, then its colour.	もようを選んで、色を決めよう。
+Turn it	回す
+Undo	元に戻す
+Clear	全部消す
+Change it	変える
+Your own design	あなたのデザイン
+Design and paint one, or wrap a photo round one.	デザインして色をぬったり、写真を巻いたりできます。
+The potato's full! Undo something to make room	もういっぱいです！何か元に戻してください
+Paint on the potato. Drag beside it to turn it	じゃがいもにぬろう。横をドラッグすると回ります
+Pick its shape and colours, and paint on it	形と色を選んで、ペイントしよう
+Update 5.0 is now out! Here's what's new!	アップデート5.0が出ました！新しいところはこちら！
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	5.0の新しいところです。これまでで一番大きなアップデートです。遊んでくれてありがとう！
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	本物の街の写真を見回して、世界のどこかを当て、そこで育つじゃがいもを選びます。ひとりでもオンラインでも。
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	形、色、もようを選んで、ペイントして、むこう。コレクションにあります。
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	どこへでもついてくる小さなドット絵のじゃがいも。着せかえると、身につけたもので特技を見せます。
+Together	みんなで
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	協力モードで友だちとひとつのじゃがいもをむいたり、雪玉を投げたり、週間トーナメントに出たり、ほかの人のキッチンをたずねたりできます。
+Find everything	ぜんぶ見つけよう
+Explore, on the menu, shows every game and everything you can do.	メニューの「見つける」で、すべてのゲームとできることが見られます。

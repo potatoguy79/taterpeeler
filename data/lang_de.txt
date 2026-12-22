@@ -636,7 +636,7 @@ Removed {0} potato	{0} Kartoffel entfernt
 Removed {0} potatoes	{0} Kartoffeln entfernt
 Start the screensaver	Bildschirmschoner starten
 The bouncing logo, right now. Tap anywhere to stop it	Das hüpfende Logo, sofort. Tipp irgendwo, um es zu stoppen
-Start	Starten
+Start	Los
 That photo couldn't be opened. Try a JPG or PNG photo	Dieses Foto ließ sich nicht öffnen. Versuch ein JPG- oder PNG-Foto
 potatoes peeled. The fry station is open.	Kartoffeln geschält. Die Pommes-Station ist offen.
 potatoes peeled. TaterSlice is open.	Kartoffeln geschält. TaterSlice ist offen.
@@ -1361,7 +1361,7 @@ Turns up all the time	Kommt ständig vor
 About 1 in every {0} potatoes	Etwa 1 von {0} Kartoffeln
 Very, very rare	Sehr, sehr selten
 Skin	Schale
-Inside	Inneres
+Inside	Innen
 Shape	Form
 Size	Größe
 Texture	Konsistenz
@@ -2852,3 +2852,39 @@ Visit their kitchen	Küche besuchen
 See it, and who's come by	Schau sie an, und wer da war
 See what's on their counter	Schau, was auf der Theke steht
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Jeder Hut und jedes Extra hat einen eigenen Trick. Ab und zu macht es einen, oder tippe es oben an.
+Design a potato	Kartoffel gestalten
+Pattern	Muster
+Paint	Malen
+Length	Länge
+Fatness	Dicke
+Bend	Biegung
+Bumps	Beulen
+Eyes	Augen
+Surprise me	Überrasch mich
+New bumps	Neue Beulen
+Patches	Flecken
+You'll see it when you peel.	Siehst du beim Schälen.
+Stripes	Streifen
+Dots	Punkte
+Halves	Halb
+Swirl	Spirale
+Checks	Karos
+Pick a pattern, then its colour.	Wähle ein Muster, dann seine Farbe.
+Turn it	Drehen
+Undo	Rückgängig
+Clear	Leeren
+Change it	Ändern
+Your own design	Dein eigenes Design
+Design and paint one, or wrap a photo round one.	Gestalte und bemale eine oder wickle ein Foto herum.
+The potato's full! Undo something to make room	Die Kartoffel ist voll! Mach etwas rückgängig
+Paint on the potato. Drag beside it to turn it	Male auf die Kartoffel. Zieh daneben, um sie zu drehen
+Pick its shape and colours, and paint on it	Wähle Form und Farben und bemale sie
+Update 5.0 is now out! Here's what's new!	Update 5.0 ist da! Das ist neu!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	Das ist neu in 5.0, dem bisher größten Update. Danke fürs Spielen!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Sieh dich in einem echten Straßenfoto um, rate, wo auf der Welt du bist, und wähle, welche Kartoffeln dort wachsen. Allein oder online.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Wähle Form, Farben und Muster, bemale sie und schäl sie dann. In der Sammlung.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	Eine kleine Pixelkartoffel, die dir überallhin folgt. Zieh sie an, und sie macht einen Trick mit dem, was sie trägt.
+Together	Zusammen
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Schäle im Koop mit Freunden eine Kartoffel, wirf Schneebälle, mach beim Wochenturnier mit und besuche die Küchen anderer.
+Find everything	Alles finden
+Explore, on the menu, shows every game and everything you can do.	Entdecken im Menü zeigt jedes Spiel und alles, was du tun kannst.

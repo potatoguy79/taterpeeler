@@ -636,7 +636,7 @@ Removed {0} potato	{0} patate enlevée
 Removed {0} potatoes	{0} patates enlevées
 Start the screensaver	Lancer l'économiseur d'écran
 The bouncing logo, right now. Tap anywhere to stop it	Le logo qui rebondit, tout de suite. Touche n'importe où pour l'arrêter
-Start	Lancer
+Start	Commencer
 That photo couldn't be opened. Try a JPG or PNG photo	Impossible d'ouvrir cette photo. Essaie une photo JPG ou PNG
 potatoes peeled. The fry station is open.	patates épluchées. La friteuse est ouverte.
 potatoes peeled. TaterSlice is open.	patates épluchées. TaterSlice est ouvert.
@@ -1361,7 +1361,7 @@ Turns up all the time	Se trouve tout le temps
 About 1 in every {0} potatoes	Environ 1 pomme de terre sur {0}
 Very, very rare	Très, très rare
 Skin	Peau
-Inside	Chair
+Inside	Intérieur
 Shape	Forme
 Size	Taille
 Texture	Texture
@@ -2896,3 +2896,39 @@ Visit their kitchen	Visiter sa cuisine
 See it, and who's come by	Regarde-la, et qui est passé
 See what's on their counter	Regarde ce qui est sur son comptoir
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Chaque chapeau et accessoire a son tour. Elle en fait un de temps en temps, ou touche-la là-haut pour voir.
+Design a potato	Crée ta patate
+Pattern	Motif
+Paint	Peindre
+Length	Longueur
+Fatness	Épaisseur
+Bend	Courbure
+Bumps	Bosses
+Eyes	Yeux
+Surprise me	Surprends-moi
+New bumps	Autres bosses
+Patches	Taches
+You'll see it when you peel.	Tu le verras en épluchant.
+Stripes	Rayures
+Dots	Pois
+Halves	Moitiés
+Swirl	Spirale
+Checks	Damier
+Pick a pattern, then its colour.	Choisis un motif, puis sa couleur.
+Turn it	Tourner
+Undo	Annuler
+Clear	Effacer
+Change it	Modifier
+Your own design	Ta création
+Design and paint one, or wrap a photo round one.	Crée et peins la tienne, ou enveloppe-la d'une photo.
+The potato's full! Undo something to make room	La patate est pleine ! Annule quelque chose
+Paint on the potato. Drag beside it to turn it	Peins sur la patate. Glisse à côté pour la tourner
+Pick its shape and colours, and paint on it	Choisis sa forme, ses couleurs, et peins-la
+Update 5.0 is now out! Here's what's new!	La mise à jour 5.0 est là ! Voici les nouveautés !
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	Voici les nouveautés de la 5.0, la plus grosse mise à jour à ce jour. Merci de jouer !
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Regarde autour de toi dans une vraie photo de rue, devine où tu es dans le monde, puis choisis les patates qui y poussent. Seul ou en ligne.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Choisis sa forme, ses couleurs et son motif, peins-la, puis épluche-la. C'est dans la Collection.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	Une petite patate en pixels qui te suit partout. Habille-la et elle fait un tour avec ce qu'elle porte.
+Together	Ensemble
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Épluche une patate à plusieurs en coop, lance des boules de neige, participe au tournoi de la semaine et visite les cuisines des autres.
+Find everything	Tout trouver
+Explore, on the menu, shows every game and everything you can do.	Explorer, dans le menu, montre tous les jeux et tout ce que tu peux faire.

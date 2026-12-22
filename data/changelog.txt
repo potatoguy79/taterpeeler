@@ -1,6 +1,16 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 81 | Dec 21, 2026
+- TaterPeeler is version 5.0 now, the biggest update yet! What's new has been rewritten for it.
+- New: design your own potato! Pick how long, fat, bent and bumpy it is, its colours outside and inside, and a pattern: stripes, dots, halves, a swirl or checks.
+- Paint on it too, with three brushes and 16 colours, or put on hearts, stars, eyes and smiles. Undo and Clear if you change your mind.
+- "Peel it" and it's the potato you get in Peel and Rush, until you stop using it. It's in the Collection, under your own photo's potato, and in Explore.
+- The shape, colours and pattern go to all your devices with Cloud save. The painting stays on the device you painted it on.
+- Fixed: the tip jar at the fry station looked wrong, with coins sticking out of it. It's see-through glass now, with the coins inside.
+- The things on the fry station's counter don't stick up behind the kinds of fries any more.
+- Fixed: with your own photo's potato on, online races and co-op give you the same potato as everyone else.
+
 == 80 | Dec 21, 2026
 - New: your potato pet does tricks with what it's wearing! In a chef's hat it calls up a stove and flips pancakes. In headphones it jams out with music notes. All 12 hats have a trick, and so do all 7 extras.
 - It does one now and then on the menus, and right after you put something on it. You can also tap it on the Potato pet page to see one.

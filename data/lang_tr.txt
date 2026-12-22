@@ -253,7 +253,7 @@ A quick tour of everything in here	Buradaki her şeyin hızlı bir turu
 Pick the game's language	Oyunun dilini seç
 Language	Dil
 Kitchen	Mutfak
-Plain	Sade
+Plain	Düz
 Your photo	Fotoğrafın
 Background	Arka plan
 Pick a kitchen, or use your own photo	Bir mutfak seç ya da kendi fotoğrafını kullan
@@ -636,7 +636,7 @@ Removed {0} potato	{0} patates çıkarıldı
 Removed {0} potatoes	{0} patates çıkarıldı
 Start the screensaver	Ekran koruyucuyu başlat
 The bouncing logo, right now. Tap anywhere to stop it	Zıplayan logo, hemen şimdi. Durdurmak için herhangi bir yere dokun
-Start	Başlat
+Start	Başla
 That photo couldn't be opened. Try a JPG or PNG photo	Bu fotoğraf açılamadı. JPG ya da PNG bir fotoğraf dene
 potatoes peeled. The fry station is open.	patates soyuldu. Kızartma tezgâhı açıldı.
 potatoes peeled. TaterSlice is open.	patates soyuldu. TaterSlice açıldı.
@@ -1361,7 +1361,7 @@ Turns up all the time	Sık sık çıkar
 About 1 in every {0} potatoes	Yaklaşık {0} patateste 1
 Very, very rare	Çok ama çok nadir
 Skin	Kabuk
-Inside	İç
+Inside	İçi
 Shape	Şekil
 Size	Boyut
 Texture	Doku
@@ -2917,3 +2917,39 @@ Visit their kitchen	Mutfağını ziyaret et
 See it, and who's come by	Onu ve kimlerin uğradığını gör
 See what's on their counter	Tezgâhında ne var gör
 Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Her şapkanın ve ekstranın kendi numarası var. Ara sıra yapar ya da görmek için yukarıda ona dokun.
+Design a potato	Patates tasarla
+Pattern	Desen
+Paint	Boya
+Length	Uzunluk
+Fatness	Kalınlık
+Bend	Eğim
+Bumps	Çıkıntı
+Eyes	Göz
+Surprise me	Şaşırt beni
+New bumps	Yeni çıkıntılar
+Patches	Lekeler
+You'll see it when you peel.	Soyunca görürsün.
+Stripes	Çizgili
+Dots	Puanlı
+Halves	Yarım
+Swirl	Sarmal
+Checks	Kareli
+Pick a pattern, then its colour.	Bir desen seç, sonra rengini.
+Turn it	Çevir
+Undo	Geri al
+Clear	Temizle
+Change it	Değiştir
+Your own design	Kendi tasarımın
+Design and paint one, or wrap a photo round one.	Bir tane tasarla ve boya ya da bir fotoğrafla kapla.
+The potato's full! Undo something to make room	Patates doldu! Yer açmak için bir şeyi geri al
+Paint on the potato. Drag beside it to turn it	Patatesi boya. Çevirmek için yanında sürükle
+Pick its shape and colours, and paint on it	Şeklini ve renklerini seç, üstünü boya
+Update 5.0 is now out! Here's what's new!	5.0 güncellemesi çıktı! İşte yenilikler!
+Here's what's new in 5.0, the biggest update yet. Thanks for playing!	5.0 ile gelenler, şimdiye kadarki en büyük güncelleme. Oynadığın için teşekkürler!
+Look around a real street photo, guess where in the world you are, then pick which potatoes grow there. Alone or online.	Gerçek bir sokak fotoğrafında etrafına bak, dünyanın neresinde olduğunu tahmin et, sonra orada hangi patateslerin yetiştiğini seç. Tek başına ya da çevrimiçi.
+Pick its shape, colours and pattern, paint on it, then peel it. It's in the Collection.	Şeklini, renklerini ve desenini seç, boya, sonra soy. Koleksiyonda.
+A little pixel potato that follows you around. Dress it up, and it does a trick with whatever it's wearing.	Seni takip eden küçük bir piksel patates. Onu giydir, üstündekiyle bir numara yapsın.
+Together	Birlikte
+Peel one potato with friends in co-op, throw snowballs, enter the weekly tournament, and visit other players' kitchens.	Co-op'ta arkadaşlarınla tek bir patates soy, kartopu at, haftalık turnuvaya katıl ve diğer oyuncuların mutfaklarını ziyaret et.
+Find everything	Her şeyi bul
+Explore, on the menu, shows every game and everything you can do.	Menüdeki Keşfet, her oyunu ve yapabileceğin her şeyi gösterir.
