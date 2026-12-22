@@ -2399,3 +2399,30 @@ Last Spud Sitting	Last Spud Sittin'
 Win a game of TaterMaster	Win a game o' TaterMaster
 Over the Hill	Over the Swell
 Reach level 50	Reach rank 50
+Snowballs	Snowballs
+Snowball fight	Snowball battle
+Most hits	Most hits
+hit	hit
+hits	hits
+hits#few	hits
+{0} hit	{0} hit
+{0} hits	{0} hits
+{0} hits#few	{0} hits
+Most hits in {0} wins. Duck to pack, stand up to throw	Most hits in {0} wins. Duck to pack, stand to throw, arr
+Your knees gave out!	Yer knees gave out!
+No snowballs! Duck to pack some	No snowballs! Duck and pack some
+Hold Space, or the mouse down here, to duck and pack	Hold Space, or the mouse down here, to duck and pack
+Hold down here to duck and pack	Hold down here to duck and pack
+Three packed. Let go!	Three packed. Let go!
+Packing...	Packin'...
+Tap someone to throw	Tap a scallywag to throw
+Hold down low to duck. You're safe, and you pack snowballs.	Hold down low to duck. Ye be safe, and ye pack snowballs.
+Let go to stand up, then tap someone to throw.	Let go to stand up, then tap a scallywag to throw.
+The most hits when the time's up wins.	The most hits when the sand runs out wins.
+You won!	Ye won!
+Play online	Play on the high seas
+You packed a snowball! Tap it to throw	Ye packed a snowball! Tap it to throw
+{0} got you with a snowball!	{0} got ye with a snowball!
+Splat! Right on {0}	Splat! Right on {0}
+Throw!	Heave!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Duck behind yer wall to pack snowballs, stand and throw. Fight bots or mates. In online races, every spud ye peel packs ye one to throw at whoever leads.

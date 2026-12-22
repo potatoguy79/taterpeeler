@@ -2428,3 +2428,30 @@ Last Spud Sitting	Последняя картошка
 Win a game of TaterMaster	Выиграй в TaterMaster
 Over the Hill	За перевалом
 Reach level 50	Достигни 50-го уровня
+Snowballs	Снежки
+Snowball fight	Игра в снежки
+Most hits	Больше попаданий
+hit	попадание
+hits	попаданий
+hits#few	попадания
+{0} hit	{0} попадание
+{0} hits	{0} попаданий
+{0} hits#few	{0} попадания
+Most hits in {0} wins. Duck to pack, stand up to throw	Побеждает тот, кто попадёт больше за {0}. Пригнись, чтобы лепить, встань, чтобы бросать
+Your knees gave out!	Колени не выдержали!
+No snowballs! Duck to pack some	Снежки кончились! Пригнись и слепи
+Hold Space, or the mouse down here, to duck and pack	Держи пробел или мышь здесь внизу, чтобы пригнуться и лепить
+Hold down here to duck and pack	Держи здесь, чтобы пригнуться и лепить
+Three packed. Let go!	Три готовы. Отпускай!
+Packing...	Лепим...
+Tap someone to throw	Нажми на кого-нибудь, чтобы бросить
+Hold down low to duck. You're safe, and you pack snowballs.	Держи внизу, чтобы пригнуться. Ты в безопасности и лепишь снежки.
+Let go to stand up, then tap someone to throw.	Отпусти, чтобы встать, и нажми на соперника, чтобы бросить.
+The most hits when the time's up wins.	Побеждает тот, у кого больше попаданий в конце.
+You won!	Победа!
+Play online	Играть по сети
+You packed a snowball! Tap it to throw	Снежок готов! Нажми на него, чтобы бросить
+{0} got you with a snowball!	{0} попадает в тебя снежком!
+Splat! Right on {0}	Шлёп! Прямо в цель: {0}
+Throw!	Бросай!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Пригнись за стенкой и лепи снежки, потом встань и бросай. С ботами или друзьями. В сетевых гонках за каждую картошку получаешь снежок для лидера.

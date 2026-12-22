@@ -1,6 +1,14 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 71 | Dec 21, 2026
+- New game: Snowball fight! Everyone has a wall of snow. Hold down low to duck and pack snowballs, let go to stand up, and tap someone to throw. The most hits wins.
+- Play it on your own against three bots (Snowballs, on the menu), or online with two to six players once it's switched on.
+- It's in a snowy yard at dusk, with a cabin, pine trees and a string of lights. Your hat from the shop comes along.
+- Online peeling races: every potato you finish packs you a snowball. Tap it to throw it at whoever's ahead, and snow covers their screen. Keep peeling to wipe it off sooner.
+- Your potato pet dodges snowballs in the corner.
+- Fixed: on the Online page, tapping TaterMaster could start looking for an opponent right away.
+
 == 70 | Dec 21, 2026
 - Achievements show how far along you are, with a bar and the numbers.
 - Three tabs for them in the Collection: All, To do (the closest ones first) and Earned.

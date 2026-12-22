@@ -2428,3 +2428,30 @@ Last Spud Sitting	Ostatni ziemniak
 Win a game of TaterMaster	Wygraj grę w TaterMaster
 Over the Hill	Z górki
 Reach level 50	Osiągnij poziom 50
+Snowballs	Śnieżki
+Snowball fight	Bitwa na śnieżki
+Most hits	Najwięcej trafień
+hit	trafienie
+hits	trafień
+hits#few	trafienia
+{0} hit	{0} trafienie
+{0} hits	{0} trafień
+{0} hits#few	{0} trafienia
+Most hits in {0} wins. Duck to pack, stand up to throw	Wygrywa najwięcej trafień w {0}. Kucnij, by lepić, wstań, by rzucać
+Your knees gave out!	Kolana nie wytrzymały!
+No snowballs! Duck to pack some	Brak śnieżek! Kucnij i ulep
+Hold Space, or the mouse down here, to duck and pack	Przytrzymaj spację lub mysz tu na dole, by kucnąć i lepić
+Hold down here to duck and pack	Przytrzymaj tutaj, by kucnąć i lepić
+Three packed. Let go!	Trzy gotowe. Puść!
+Packing...	Lepienie...
+Tap someone to throw	Dotknij kogoś, by rzucić
+Hold down low to duck. You're safe, and you pack snowballs.	Przytrzymaj na dole, by kucnąć. Jesteś bezpieczny i lepisz śnieżki.
+Let go to stand up, then tap someone to throw.	Puść, by wstać, a potem dotknij kogoś, by rzucić.
+The most hits when the time's up wins.	Wygrywa ten, kto ma najwięcej trafień na koniec.
+You won!	Wygrana!
+Play online	Graj online
+You packed a snowball! Tap it to throw	Masz śnieżkę! Dotknij jej, by rzucić
+{0} got you with a snowball!	{0} trafia cię śnieżką!
+Splat! Right on {0}	Plask! Prosto w cel: {0}
+Throw!	Rzuć!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Kucnij za murkiem i lep śnieżki, potem wstań i rzucaj. Z botami albo znajomymi. W wyścigach online każdy obrany ziemniak daje ci śnieżkę na lidera.

@@ -2399,3 +2399,30 @@ Last Spud Sitting	마지막 감자
 Win a game of TaterMaster	TaterMaster에서 이기기
 Over the Hill	반환점
 Reach level 50	레벨 50 달성하기
+Snowballs	눈덩이
+Snowball fight	눈싸움
+Most hits	최다 명중
+hit	명중
+hits	명중
+hits#few	명중
+{0} hit	{0}회 명중
+{0} hits	{0}회 명중
+{0} hits#few	{0}회 명중
+Most hits in {0} wins. Duck to pack, stand up to throw	{0} 동안 가장 많이 맞히면 승리. 숙여서 뭉치고 일어나서 던지세요
+Your knees gave out!	무릎이 못 버텼어요!
+No snowballs! Duck to pack some	눈덩이가 없어요! 숙여서 뭉치세요
+Hold Space, or the mouse down here, to duck and pack	스페이스바나 아래쪽을 누르고 있으면 숙여서 눈을 뭉쳐요
+Hold down here to duck and pack	여기를 누르고 있으면 숙여서 눈을 뭉쳐요
+Three packed. Let go!	세 개 완성. 손을 떼세요!
+Packing...	뭉치는 중...
+Tap someone to throw	상대를 탭해서 던지세요
+Hold down low to duck. You're safe, and you pack snowballs.	아래쪽을 누르고 있으면 숙여요. 안전하고 눈덩이도 뭉쳐요.
+Let go to stand up, then tap someone to throw.	손을 떼면 일어나요. 상대를 탭해서 던지세요.
+The most hits when the time's up wins.	시간이 끝났을 때 가장 많이 맞힌 사람이 이겨요.
+You won!	이겼어요!
+Play online	온라인 플레이
+You packed a snowball! Tap it to throw	눈덩이를 만들었어요! 탭해서 던지세요
+{0} got you with a snowball!	{0}의 눈덩이에 맞았어요!
+Splat! Right on {0}	철퍽! {0} 명중
+Throw!	던져!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	벽 뒤에 숙여 눈을 뭉치고 일어나서 던지세요. 봇이나 친구와 즐길 수 있어요. 온라인 경주에서는 감자를 하나 깎을 때마다 앞선 사람에게 던질 눈덩이가 생겨요.

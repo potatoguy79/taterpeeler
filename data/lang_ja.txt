@@ -2399,3 +2399,30 @@ Last Spud Sitting	最後のひとつ
 Win a game of TaterMaster	TaterMasterで勝つ
 Over the Hill	折り返し地点
 Reach level 50	レベル50になる
+Snowballs	雪玉
+Snowball fight	雪合戦
+Most hits	命中数で勝負
+hit	命中
+hits	命中
+hits#few	命中
+{0} hit	{0}回命中
+{0} hits	{0}回命中
+{0} hits#few	{0}回命中
+Most hits in {0} wins. Duck to pack, stand up to throw	{0}でいちばん多く当てた人の勝ち。しゃがんで雪玉を作り、立って投げよう
+Your knees gave out!	ひざが限界！
+No snowballs! Duck to pack some	雪玉がない！しゃがんで作ろう
+Hold Space, or the mouse down here, to duck and pack	スペースキーか画面の下を押し続けると、しゃがんで雪玉を作ります
+Hold down here to duck and pack	ここを押し続けると、しゃがんで雪玉を作ります
+Three packed. Let go!	3つできた。指をはなして！
+Packing...	雪玉を作っています...
+Tap someone to throw	相手をタップして投げよう
+Hold down low to duck. You're safe, and you pack snowballs.	画面の下を押し続けるとしゃがみます。当たらず、雪玉も作れます。
+Let go to stand up, then tap someone to throw.	指をはなすと立ちます。相手をタップして投げましょう。
+The most hits when the time's up wins.	時間切れのとき、いちばん多く当てた人の勝ち。
+You won!	勝ち！
+Play online	オンラインで遊ぶ
+You packed a snowball! Tap it to throw	雪玉ができた！タップして投げよう
+{0} got you with a snowball!	{0}の雪玉が命中！
+Splat! Right on {0}	べちゃっ！{0}に命中
+Throw!	投げる！
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	壁のかげで雪玉を作り、立って投げよう。ボットとも友だちとも遊べます。オンラインのレースでは、1個むくごとに雪玉がもらえて、先頭の人に投げられます。

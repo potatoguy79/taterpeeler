@@ -2399,3 +2399,30 @@ Last Spud Sitting	最后一颗土豆
 Win a game of TaterMaster	赢下一局TaterMaster
 Over the Hill	翻过山头
 Reach level 50	达到50级
+Snowballs	雪球
+Snowball fight	打雪仗
+Most hits	命中最多
+hit	次命中
+hits	次命中
+hits#few	次命中
+{0} hit	命中{0}次
+{0} hits	命中{0}次
+{0} hits#few	命中{0}次
+Most hits in {0} wins. Duck to pack, stand up to throw	{0}内命中最多者获胜。蹲下捏雪球，站起来扔
+Your knees gave out!	膝盖撑不住了！
+No snowballs! Duck to pack some	没雪球了！蹲下捏几个
+Hold Space, or the mouse down here, to duck and pack	按住空格键，或在下方按住鼠标，蹲下捏雪球
+Hold down here to duck and pack	按住这里蹲下捏雪球
+Three packed. Let go!	捏好三个了，松手！
+Packing...	正在捏雪球……
+Tap someone to throw	点对手扔出雪球
+Hold down low to duck. You're safe, and you pack snowballs.	按住下方蹲下，既安全又能捏雪球。
+Let go to stand up, then tap someone to throw.	松手站起来，再点对手扔雪球。
+The most hits when the time's up wins.	时间到时命中最多的人获胜。
+You won!	你赢了！
+Play online	联机
+You packed a snowball! Tap it to throw	你捏好了一个雪球！点它扔出去
+{0} got you with a snowball!	{0}用雪球砸中了你！
+Splat! Right on {0}	啪！正中{0}
+Throw!	扔！
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	躲在雪墙后捏雪球，站起来扔。可以跟机器人或朋友玩。联机比赛中，每削完一个土豆就能得到一个雪球，砸向领先的人。

@@ -2399,3 +2399,30 @@ Last Spud Sitting	A última batata
 Win a game of TaterMaster	Vença uma partida de TaterMaster
 Over the Hill	Metade do caminho
 Reach level 50	Chegue ao nível 50
+Snowballs	Bolas de neve
+Snowball fight	Guerra de neve
+Most hits	Mais acertos
+hit	acerto
+hits	acertos
+hits#few	acertos
+{0} hit	{0} acerto
+{0} hits	{0} acertos
+{0} hits#few	{0} acertos
+Most hits in {0} wins. Duck to pack, stand up to throw	Vence quem acertar mais em {0}. Abaixe para fazer bolas, levante para jogar
+Your knees gave out!	Seus joelhos não aguentaram!
+No snowballs! Duck to pack some	Sem bolas! Abaixe e faça mais
+Hold Space, or the mouse down here, to duck and pack	Segure Espaço, ou o mouse aqui embaixo, para abaixar e fazer bolas
+Hold down here to duck and pack	Segure aqui para abaixar e fazer bolas
+Three packed. Let go!	Três prontas. Solte!
+Packing...	Fazendo bolas...
+Tap someone to throw	Toque em alguém para jogar
+Hold down low to duck. You're safe, and you pack snowballs.	Segure embaixo para abaixar. Você fica a salvo e faz bolas de neve.
+Let go to stand up, then tap someone to throw.	Solte para levantar e toque em alguém para jogar.
+The most hits when the time's up wins.	Quem tiver mais acertos no fim do tempo vence.
+You won!	Você venceu!
+Play online	Jogar online
+You packed a snowball! Tap it to throw	Você fez uma bola de neve! Toque nela para jogar
+{0} got you with a snowball!	{0} te acertou com uma bola de neve!
+Splat! Right on {0}	Ploft! Bem em {0}
+Throw!	Joga!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Abaixe atrás do muro para fazer bolas, levante e jogue. Contra bots ou amigos. Nas corridas online, cada batata descascada rende uma bola para jogar em quem está na frente.

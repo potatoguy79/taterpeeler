@@ -2399,3 +2399,30 @@ Last Spud Sitting	Son Patates
 Win a game of TaterMaster	Bir TaterMaster oyunu kazan
 Over the Hill	Yarı Yolu Geçtin
 Reach level 50	50. seviyeye ulaş
+Snowballs	Kar topları
+Snowball fight	Kar topu savaşı
+Most hits	En çok isabet
+hit	isabet
+hits	isabet
+hits#few	isabet
+{0} hit	{0} isabet
+{0} hits	{0} isabet
+{0} hits#few	{0} isabet
+Most hits in {0} wins. Duck to pack, stand up to throw	{0} içinde en çok isabet eden kazanır. Hazırlamak için çömel, atmak için kalk
+Your knees gave out!	Dizlerin dayanamadı!
+No snowballs! Duck to pack some	Kar topu yok! Çömel ve hazırla
+Hold Space, or the mouse down here, to duck and pack	Çömelip hazırlamak için Boşluk tuşunu ya da fareyi burada basılı tut
+Hold down here to duck and pack	Çömelip hazırlamak için burayı basılı tut
+Three packed. Let go!	Üçü hazır. Bırak!
+Packing...	Hazırlanıyor...
+Tap someone to throw	Atmak için birine dokun
+Hold down low to duck. You're safe, and you pack snowballs.	Çömelmek için aşağıyı basılı tut. Güvendesin ve kar topu hazırlarsın.
+Let go to stand up, then tap someone to throw.	Kalkmak için bırak, sonra atmak için birine dokun.
+The most hits when the time's up wins.	Süre dolduğunda en çok isabet eden kazanır.
+You won!	Kazandın!
+Play online	Çevrimiçi oyna
+You packed a snowball! Tap it to throw	Bir kar topu hazırladın! Atmak için dokun
+{0} got you with a snowball!	{0} seni kar topuyla vurdu!
+Splat! Right on {0}	Şlap! Tam isabet: {0}
+Throw!	At!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Duvarının arkasında çömelip kar topu hazırla, kalk ve at. Botlarla ya da arkadaşlarınla. Çevrimiçi yarışlarda soyduğun her patates sana önde olana atacağın bir kar topu verir.

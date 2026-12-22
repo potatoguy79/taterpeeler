@@ -2399,3 +2399,30 @@ Last Spud Sitting	Dernière patate assise
 Win a game of TaterMaster	Gagne une partie de TaterMaster
 Over the Hill	Passé le sommet
 Reach level 50	Atteins le niveau 50
+Snowballs	Boules de neige
+Snowball fight	Bataille de neige
+Most hits	Le plus de touches
+hit	touche
+hits	touches
+hits#few	touches
+{0} hit	{0} touche
+{0} hits	{0} touches
+{0} hits#few	{0} touches
+Most hits in {0} wins. Duck to pack, stand up to throw	Le plus de touches en {0} gagne. Baisse-toi pour préparer, lève-toi pour lancer
+Your knees gave out!	Tes genoux ont lâché !
+No snowballs! Duck to pack some	Plus de boules ! Baisse-toi pour en faire
+Hold Space, or the mouse down here, to duck and pack	Maintiens Espace, ou la souris ici en bas, pour te baisser et préparer
+Hold down here to duck and pack	Reste appuyé ici pour te baisser et préparer
+Three packed. Let go!	Trois prêtes. Lâche !
+Packing...	Préparation...
+Tap someone to throw	Touche quelqu'un pour lancer
+Hold down low to duck. You're safe, and you pack snowballs.	Reste appuyé en bas pour te baisser. Tu es à l’abri et tu prépares des boules.
+Let go to stand up, then tap someone to throw.	Lâche pour te lever, puis touche quelqu'un pour lancer.
+The most hits when the time's up wins.	À la fin du temps, le plus de touches gagne.
+You won!	Tu as gagné !
+Play online	Jouer en ligne
+You packed a snowball! Tap it to throw	Tu as fait une boule de neige ! Touche-la pour la lancer
+{0} got you with a snowball!	{0} t'a eu avec une boule de neige !
+Splat! Right on {0}	Splatch ! En plein sur {0}
+Throw!	Lance !
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Baisse-toi derrière ton mur pour préparer des boules, lève-toi et lance. Contre des bots ou des amis. Dans les courses en ligne, chaque patate épluchée t'en donne une à lancer sur celui qui mène.

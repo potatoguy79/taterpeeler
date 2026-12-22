@@ -2399,3 +2399,30 @@ Last Spud Sitting	Die letzte Kartoffel
 Win a game of TaterMaster	Gewinne eine Runde TaterMaster
 Over the Hill	Über den Berg
 Reach level 50	Erreiche Level 50
+Snowballs	Schneebälle
+Snowball fight	Schneeballschlacht
+Most hits	Die meisten Treffer
+hit	Treffer
+hits	Treffer
+hits#few	Treffer
+{0} hit	{0} Treffer
+{0} hits	{0} Treffer
+{0} hits#few	{0} Treffer
+Most hits in {0} wins. Duck to pack, stand up to throw	Die meisten Treffer in {0} gewinnen. Ducken zum Formen, aufstehen zum Werfen
+Your knees gave out!	Deine Knie machen schlapp!
+No snowballs! Duck to pack some	Keine Schneebälle! Duck dich und form welche
+Hold Space, or the mouse down here, to duck and pack	Halte die Leertaste oder die Maus hier unten gedrückt, um dich zu ducken und zu formen
+Hold down here to duck and pack	Halte hier gedrückt, um dich zu ducken und zu formen
+Three packed. Let go!	Drei fertig. Loslassen!
+Packing...	Formt...
+Tap someone to throw	Tippe jemanden an, um zu werfen
+Hold down low to duck. You're safe, and you pack snowballs.	Halte unten gedrückt, um dich zu ducken. Du bist sicher und formst Schneebälle.
+Let go to stand up, then tap someone to throw.	Lass los, um aufzustehen, und tippe dann jemanden an, um zu werfen.
+The most hits when the time's up wins.	Wer am Ende die meisten Treffer hat, gewinnt.
+You won!	Gewonnen!
+Play online	Online spielen
+You packed a snowball! Tap it to throw	Du hast einen Schneeball geformt! Tippe ihn an, um zu werfen
+{0} got you with a snowball!	{0} hat dich mit einem Schneeball erwischt!
+Splat! Right on {0}	Platsch! Voll auf {0}
+Throw!	Wirf!
+Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Duck dich hinter deine Mauer, form Schneebälle, steh auf und wirf. Gegen Bots oder Freunde. In Online-Rennen bekommst du für jede Kartoffel einen Schneeball für den, der vorne liegt.
