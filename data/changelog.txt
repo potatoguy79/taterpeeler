@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 88 | Dec 22, 2026
+- TaterCorner 2.2.1 (beta testers): walking works on an iPad. You could look around but not walk.
+- TaterCorner's TV: videos in TaterTube play on an iPad, with their sound. They could stay on Loading, or stop when you tapped for sound.
+- TaterCorner's TV: a video that doesn't start tries again by itself.
+- TaterCorner's TV: the pictures in TaterTube show up right away.
+- Channel 6 on TaterCorner's TV: whole potatoes get peeled now, one after another.
+- Channel 6 on TaterCorner's TV sounds like peeling. It was one noise over and over.
+- Channel 6 on TaterCorner's TV has a new commentator, Dale. Ron is doing his best.
+
 == 87 | Dec 22, 2026
 - The screen could turn gray and stay that way, most often on a big page. If that happens now, the game starts again by itself after a moment.
 - The game gives graphics memory back when you leave a 3D place, so other pages have room.

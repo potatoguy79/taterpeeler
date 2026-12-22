@@ -436,15 +436,40 @@
   /* 1.0.2: the TV's video players, made ready inside a tap: Safari plays a video with sound only if it was started by a
      tap, and the TV starts its video a frame later. A player that has been started once inside a tap may play later */
   const vidPool = [];
+  function vidEl() {   /* (in the page, a dot in the corner nobody sees: an iPad doesn't always draw a video that isn't in it) */
+    const v = document.createElement('video'); v.playsInline = true; v.setAttribute('playsinline', ''); v.crossOrigin = 'anonymous'; v.preload = 'auto'; v.tabIndex = -1; v.setAttribute('aria-hidden', 'true');
+    v.style.cssText = 'position:fixed;left:0;top:0;width:2px;height:2px;opacity:.01;pointer-events:none;z-index:-1'; try { document.body.appendChild(v); } catch (e) {}
+    return v;
+  }
   function vidPlayer() {
     for (const v of vidPool) if (!v.tpBusy) { v.tpBusy = true; return v; }
-    const v = document.createElement('video'); v.playsInline = true; v.setAttribute('playsinline', ''); v.tpBusy = true; vidPool.push(v); return v;
+    const v = vidEl(); v.tpBusy = true; vidPool.push(v); return v;
   }
-  function vidBless() {   /* (in a tap: every free player is started once, so it may play later; a muted one gets its sound) */
-    while (vidPool.length < 2) { const v = document.createElement('video'); v.playsInline = true; v.setAttribute('playsinline', ''); vidPool.push(v); }
-    for (const v of vidPool) if (!v.tpBlessed && !v.tpBusy) { v.tpBlessed = true; try { const pr = v.play(); if (pr) pr.catch(() => {}); } catch (e) {} }
-    for (const o of tvVids) if (o && o.needSound) { o.needSound = false; o.v.muted = false; o.v.play().catch(() => {}); }
+  const vidPlay = o => { try { const pr = o.v.play(); return pr || Promise.resolve(); } catch (e) { return Promise.reject(e); } };
+  /* (in a tap: every free player is started once, so it may play later; a muted or stuck one gets going, with its sound).
+     5.0 (build 88): only as the finger lifts. An iPad doesn't count it coming down, and the one chance was used up on that */
+  function vidBless() {
+    while (vidPool.length < 2) vidPool.push(vidEl());
+    for (const v of vidPool) if (!v.tpBlessed && !v.tpBusy) { v.tpBlessed = true; try { const pr = v.play(); if (pr) pr.catch(e => { if (e && e.name === 'NotAllowedError') v.tpBlessed = false; }); } catch (e) {} }
+    for (const o of tvVids) if (o && (o.needSound || (o.want && o.v.paused && !o.v.ended))) {
+      o.v.muted = false; vidPlay(o).then(() => { o.needSound = false; }, () => { if (tvVids.includes(o) && o.v.paused) { o.v.muted = true; o.needSound = true; vidPlay(o).catch(() => {}); } });
+    }
   }
+  /* a video that hasn't got going: ask again, then fetch the whole of it and play that */
+  setInterval(() => {
+    for (const o of tvVids) {
+      if (!o || !o.want || o.v.ended || (o.v.readyState >= 2 && !o.v.paused)) { if (o) o.stuck = 0; continue; }
+      o.stuck++;
+      if (o.v.paused && o.stuck % 3 === 2) { vidPlay(o).catch(() => { if (o.v.paused && !o.v.muted) { o.v.muted = true; o.needSound = true; vidPlay(o).catch(() => {}); } }); }
+      if ((o.stuck === 6 || o.v.error) && !o.whole && o.v.readyState < 2) {
+        o.whole = 1;
+        fetch(o.url).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(bl => {
+          if (!tvVids.includes(o) || o.v.readyState >= 2) return;
+          o.blob = URL.createObjectURL(bl.type ? bl : new Blob([bl], { type: 'video/mp4' })); o.v.src = o.blob; vidPlay(o).catch(() => { o.v.muted = true; o.needSound = true; vidPlay(o).catch(() => {}); });
+        }).catch(() => {});
+      }
+    }
+  }, 500);
   const tvThumbs = {}; let thumbBusy = 0;   /* 1.0.2: TaterTube's thumbnails: a picture from a second in */
   let tvPicked = null;   /* 4.2: the video chosen in Admin, until it's uploaded */
   const loops = {};
@@ -473,8 +498,8 @@
     }
     unlocked = true;
     if (musicWanted && !musicStarted) music.play().then(() => { musicStarted = true; }).catch(() => {});
-    try { vidBless(); } catch (e) {}
   }
+  for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) window.addEventListener(ev, () => { try { vidBless(); } catch (e) {} }, { passive: true, capture: true });
   /* keep listening: iOS only counts some gestures, and it suspends audio again after backgrounding */
   ['pointerdown', 'pointerup', 'touchstart', 'touchend', 'mousedown', 'keydown'].forEach(ev => window.addEventListener(ev, unlockAudio, { passive: true, capture: true }));
 
@@ -1024,11 +1049,11 @@
     /* 4.0: TaterTV's videos: a <video> each, its picture copied into a texture when it moves on */
     plat_video_open: p => {
       try {
-        const v = vidPlayer();
-        v.crossOrigin = 'anonymous'; v.preload = 'auto'; v.muted = false; v.src = str(p);
-        const o = { v, tex: 0, t: -1, needSound: false }, id = tvVids.length; tvVids.push(o);
+        const v = vidPlayer(), url = str(p);
+        v.muted = false; v.src = url;
+        const o = { v, url, tex: 0, t: -1, needSound: false, want: true, stuck: 0 }, id = tvVids.length; tvVids.push(o);
         /* (the browser won't play it with sound yet: it plays without, and its sound comes on with the next tap) */
-        v.play().catch(() => { if (tvVids[id] !== o) return; v.muted = true; o.needSound = true; v.play().catch(() => {}); });
+        vidPlay(o).catch(() => { if (tvVids[id] !== o || !o.want) return; v.muted = true; o.needSound = true; vidPlay(o).catch(() => {}); });
         return id;
       } catch (e) { return -1; }
     },
@@ -1037,10 +1062,20 @@
     plat_video_thumb: (p, wp, hp) => {
       const url = str(p); let t = tvThumbs[url];
       if (!t) {
+        if (/^data\/videos\//.test(url)) {   /* 5.0 (build 88): the game's own come with their pictures */
+          t = tvThumbs[url] = { tex: 0, w: 0, h: 0 }; const im = new Image();
+          im.onload = () => { try {
+            const g = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, g);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+            gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, im); t.tex = add(objs.tex, g); t.w = im.naturalWidth; t.h = im.naturalHeight; } catch (e) {} };
+          im.src = url.replace(/\.mp4$/, '.jpg'); return 0;
+        }
         if (thumbBusy >= 2) return 0;
         t = tvThumbs[url] = { tex: 0, w: 0, h: 0 }; thumbBusy++;
-        const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.crossOrigin = 'anonymous'; v.preload = 'auto';
-        let done = false;
+        const v = vidEl(); v.muted = true;
+        let done = false; setTimeout(() => { if (!done) { done = true; thumbBusy--; v.removeAttribute('src'); v.remove(); } }, 15000);   /* (never came: let the next one have its turn) */
         const grab = () => {
           if (done || v.readyState < 2 || !v.videoWidth) return;
           done = true; thumbBusy--;
@@ -1052,12 +1087,12 @@
             gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, v);
             t.tex = add(objs.tex, g); t.w = v.videoWidth; t.h = v.videoHeight;
           } catch (e) {}
-          v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) {}
+          v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) {} v.remove();
         };
         v.addEventListener('loadedmetadata', () => { try { v.currentTime = Math.min(1, (v.duration || 2) / 3); } catch (e) {} });
         v.addEventListener('seeked', grab);
         v.addEventListener('error', () => { if (!done) { done = true; thumbBusy--; t.tex = -1; } });
-        setTimeout(() => { if (!done) { const pr = v.play(); if (pr) pr.then(() => setTimeout(() => { v.pause(); grab(); }, 250)).catch(() => {}); } }, 4000);   /* (a browser that won't seek a video it hasn't played) */
+        setTimeout(() => { if (!done) { const pr = v.play(); if (pr) pr.then(() => setTimeout(() => { v.pause(); grab(); }, 250)).catch(() => {}); } }, 700);   /* (a browser that won't seek a video it hasn't played: an iPad) */
         v.src = url;
         return 0;
       }
@@ -1068,11 +1103,11 @@
     plat_video_ctl: (id, cmd, val) => {
       const o = tvVids[id]; if (!o) return;
       const v = o.v;
-      if (cmd === 0) v.play().catch(() => {});
-      else if (cmd === 1) v.pause();
+      if (cmd === 0) { o.want = true; vidPlay(o).catch(() => {}); }
+      else if (cmd === 1) { o.want = false; v.pause(); }
       else if (cmd === 2) { try { v.currentTime = val; } catch (e) {} }
       else if (cmd === 3) v.volume = Math.max(0, Math.min(1, val));
-      else if (cmd === 4) { v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) {} v.muted = false; v.tpBusy = false; if (o.tex) { gl.deleteTexture(objs.tex[o.tex]); objs.tex[o.tex] = null; } tvVids[id] = null; }
+      else if (cmd === 4) { o.want = false; if (o.blob) URL.revokeObjectURL(o.blob); v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) {} v.muted = false; v.tpBusy = false; if (o.tex) { gl.deleteTexture(objs.tex[o.tex]); objs.tex[o.tex] = null; } tvVids[id] = null; }
     },
     plat_video_info: (id, what) => {
       const o = tvVids[id]; if (!o) return 0;
@@ -1249,9 +1284,19 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       try { ex.tp_pointer(5, pointerId, cx, cy, button, touch); } catch (e) {}
       try { ex.tp_pointer(3, pointerId, cx, cy, button, touch); } catch (e) {}
     };
+    /* 5.0 (build 88): fingers numbered 2, 3, 4... for the game, whatever the browser calls them. Safari on an iPad gives them big
+       numbers, often below zero, and below zero means "nobody" in the game: you could look around TaterCorner but never walk */
+    const fingers = new Map();
+    const pid = e => {
+      if (e.pointerType === 'mouse') return 1;
+      let k = fingers.get(e.pointerId); if (k) return k;
+      const used = new Set(fingers.values()); for (k = 2; used.has(k); ) k++;
+      if (e.type === 'pointerdown' || e.buttons) { if (fingers.size > 12) fingers.clear(); fingers.set(e.pointerId, k); }
+      return k;
+    };
     canvas.addEventListener('pointerdown', e => {
       e.preventDefault(); const was = locked(); sawPointer(e);
-      if (finger(e)) { fingerAt = performance.now(); if (was) { early = e.pointerId; try { canvas.setPointerCapture(e.pointerId); } catch (_) {} return; } }   /* (with the mouse captured, a finger's first touch is given at the mouse's old place: wait for where it really is) */
+      if (finger(e)) { fingerAt = performance.now(); if (was) { early = pid(e); try { canvas.setPointerCapture(e.pointerId); } catch (_) {} return; } }   /* (with the mouse captured, a finger's first touch is given at the mouse's old place: wait for where it really is) */
       if (lockWant && e.pointerType === 'mouse' && canvas.requestPointerLock) {
         if (locked()) { ex.tp_key(101, 1); return; }
         try { const p = canvas.requestPointerLock(); if (p && p.catch) p.catch(() => {}); } catch (_) {}
@@ -1259,10 +1304,10 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
       const [x, y] = pos(e);
       if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) {
-        safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0);
+        safeCancel(pid(e), x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0);
         return;
       }
-      ex.tp_pointer(0, e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0);
+      ex.tp_pointer(0, pid(e), x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0);
     });
     canvas.addEventListener('pointermove', e => {
       if (locked() && !finger(e)) {   /* (the first moment, and any wild jump, are the browser's, not your hand's) */
@@ -1273,9 +1318,9 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       if (!finger(e) && performance.now() - fingerAt < 700) return;   /* (the mouse's echo of a finger) */
       const [x, y] = pos(e);
       const touch = finger(e) ? 1 : 0; if (touch) fingerAt = performance.now();
-      if (early === e.pointerId) { if (locked()) return; early = null; ex.tp_pointer(0, e.pointerId, x, y, 0, 1); }
+      if (early === pid(e)) { if (locked()) return; early = null; ex.tp_pointer(0, pid(e), x, y, 0, 1); }
       if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) {
-        safeCancel(e.pointerId, x, y, e.buttons ? 0 : 0, touch);
+        safeCancel(pid(e), x, y, e.buttons ? 0 : 0, touch);
         return;
       }
       const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : null;
@@ -1283,17 +1328,18 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       for (const ce of list) {
         const [cx, cy] = ce === e ? [x, y] : pos(ce);
         if (cx < -10 || cx > viewW + 10 || cy < -10 || cy > viewH + 10) {
-          safeCancel(ce.pointerId, cx, cy, 0, finger(ce) ? 1 : 0);
+          safeCancel(pid(e), cx, cy, 0, finger(ce) ? 1 : 0);
           return;
         }
-        ex.tp_pointer(e.buttons ? 1 : 4, ce.pointerId, cx, cy, 0, finger(ce) ? 1 : 0);
+        ex.tp_pointer(e.buttons ? 1 : 4, pid(e), cx, cy, 0, finger(ce) ? 1 : 0);
       }
     });
-    const up = t => e => { const [x, y] = pos(e); if (finger(e)) fingerAt = performance.now(); if (early === e.pointerId) { early = null; if (locked() || t !== 2) return; ex.tp_pointer(0, e.pointerId, x, y, 0, 1); } if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) { safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0); return; } ex.tp_pointer(t, e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0); };
+    const up = t => e => { const [x, y] = pos(e); if (finger(e)) fingerAt = performance.now(); if (early === pid(e)) { early = null; if (locked() || t !== 2) return; ex.tp_pointer(0, pid(e), x, y, 0, 1); } if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) { safeCancel(pid(e), x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0); return; } ex.tp_pointer(t, pid(e), x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0); };
     canvas.addEventListener('pointerup', e => { if (locked() && !finger(e)) { ex.tp_key(101, 0); return; } });
     canvas.addEventListener('pointerup', up(2));
     canvas.addEventListener('pointercancel', up(3));
-    canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !e.buttons) { const [x, y] = pos(e); safeCancel(e.pointerId, x, y, 0, 0); } });
+    for (const t of ['pointerup', 'pointercancel']) canvas.addEventListener(t, e => { fingers.delete(e.pointerId); });
+    canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !e.buttons) { const [x, y] = pos(e); safeCancel(pid(e), x, y, 0, 0); } });
     canvas.addEventListener('contextmenu', e => e.preventDefault());
     canvas.addEventListener('wheel', e => {
       e.preventDefault();
