@@ -2455,3 +2455,18 @@ You packed a snowball! Tap it to throw	Снежок готов! Нажми на 
 Splat! Right on {0}	Шлёп! Прямо в цель: {0}
 Throw!	Бросай!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Пригнись за стенкой и лепи снежки, потом встань и бросай. С ботами или друзьями. В сетевых гонках за каждую картошку получаешь снежок для лидера.
+Edit	Изменить
+Potato field	Картофельное поле
+Snowy village	Снежная деревня
+Pile of fries	Гора картошки фри
+Rows of potatoes in the morning sun.	Грядки картошки под утренним солнцем.
+Warm windows, and snow coming down.	Тёплые окна и падающий снег.
+Nothing but fries, with a little salt.	Только картошка фри и немного соли.
+The sun going down over the sea.	Солнце садится в море.
+A shiny candy cane, all the way across.	Блестящая карамельная трость от края до края.
+Stars and a moon over the pine trees.	Звёзды и луна над соснами.
+The northern lights over snowy mountains.	Северное сияние над снежными горами.
+Black marble with veins of gold.	Чёрный мрамор с золотыми прожилками.
+{0} reported message waiting	{0} сообщение с жалобой ждёт
+{0} reported messages waiting	{0} сообщений с жалобами ждут
+{0} reported messages waiting#few	{0} сообщения с жалобами ждут

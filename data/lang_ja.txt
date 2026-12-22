@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	雪玉ができた！タップして投�
 Splat! Right on {0}	べちゃっ！{0}に命中
 Throw!	投げる！
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	壁のかげで雪玉を作り、立って投げよう。ボットとも友だちとも遊べます。オンラインのレースでは、1個むくごとに雪玉がもらえて、先頭の人に投げられます。
+Edit	編集
+Potato field	じゃがいも畑
+Snowy village	雪の村
+Pile of fries	フライドポテトの山
+Rows of potatoes in the morning sun.	朝日を浴びるじゃがいもの列。
+Warm windows, and snow coming down.	明かりのともる窓と、降る雪。
+Nothing but fries, with a little salt.	ポテトだけ。塩を少々。
+The sun going down over the sea.	海に沈む夕日。
+A shiny candy cane, all the way across.	端から端まで、つやつやのキャンディケイン。
+Stars and a moon over the pine trees.	松林の上に星と月。
+The northern lights over snowy mountains.	雪山の上のオーロラ。
+Black marble with veins of gold.	金の筋が入った黒い大理石。
+{0} reported message waiting	通報されたメッセージ: {0}件
+{0} reported messages waiting	通報されたメッセージ: {0}件
+{0} reported messages waiting#few	通報されたメッセージ: {0}件

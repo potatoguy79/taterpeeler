@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	Tu as fait une boule de neige ! Touche-la
 Splat! Right on {0}	Splatch ! En plein sur {0}
 Throw!	Lance !
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Baisse-toi derrière ton mur pour préparer des boules, lève-toi et lance. Contre des bots ou des amis. Dans les courses en ligne, chaque patate épluchée t'en donne une à lancer sur celui qui mène.
+Edit	Modifier
+Potato field	Champ de patates
+Snowy village	Village enneigé
+Pile of fries	Tas de frites
+Rows of potatoes in the morning sun.	Des rangs de patates au soleil du matin.
+Warm windows, and snow coming down.	Des fenêtres éclairées et la neige qui tombe.
+Nothing but fries, with a little salt.	Rien que des frites, avec un peu de sel.
+The sun going down over the sea.	Le soleil se couche sur la mer.
+A shiny candy cane, all the way across.	Un sucre d'orge brillant, d'un bout à l'autre.
+Stars and a moon over the pine trees.	Des étoiles et la lune au-dessus des pins.
+The northern lights over snowy mountains.	Une aurore boréale sur des montagnes enneigées.
+Black marble with veins of gold.	Du marbre noir veiné d'or.
+{0} reported message waiting	{0} message signalé en attente
+{0} reported messages waiting	{0} messages signalés en attente
+{0} reported messages waiting#few	{0} messages signalés en attente

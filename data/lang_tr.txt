@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	Bir kar topu hazırladın! Atmak için do
 Splat! Right on {0}	Şlap! Tam isabet: {0}
 Throw!	At!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Duvarının arkasında çömelip kar topu hazırla, kalk ve at. Botlarla ya da arkadaşlarınla. Çevrimiçi yarışlarda soyduğun her patates sana önde olana atacağın bir kar topu verir.
+Edit	Düzenle
+Potato field	Patates tarlası
+Snowy village	Karlı köy
+Pile of fries	Patates kızartması yığını
+Rows of potatoes in the morning sun.	Sabah güneşinde sıra sıra patates.
+Warm windows, and snow coming down.	Sıcak pencereler ve yağan kar.
+Nothing but fries, with a little salt.	Sadece patates kızartması, biraz da tuz.
+The sun going down over the sea.	Denizin üzerinde batan güneş.
+A shiny candy cane, all the way across.	Boydan boya parlak bir şekerleme.
+Stars and a moon over the pine trees.	Çamların üzerinde yıldızlar ve ay.
+The northern lights over snowy mountains.	Karlı dağların üzerinde kuzey ışıkları.
+Black marble with veins of gold.	Altın damarlı siyah mermer.
+{0} reported message waiting	{0} bildirilen mesaj bekliyor
+{0} reported messages waiting	{0} bildirilen mesaj bekliyor
+{0} reported messages waiting#few	{0} bildirilen mesaj bekliyor

@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	¡Hiciste una bola de nieve! Tócala para
 Splat! Right on {0}	¡Plaf! Justo en {0}
 Throw!	¡Lanza!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Agáchate tras tu muro para hacer bolas, levántate y lanza. Contra bots o amigos. En las carreras en línea, cada papa que pelas te da una para lanzársela a quien va primero.
+Edit	Editar
+Potato field	Campo de papas
+Snowy village	Pueblo nevado
+Pile of fries	Montaña de papas fritas
+Rows of potatoes in the morning sun.	Hileras de papas al sol de la mañana.
+Warm windows, and snow coming down.	Ventanas cálidas y nieve cayendo.
+Nothing but fries, with a little salt.	Solo papas fritas, con un poco de sal.
+The sun going down over the sea.	El sol poniéndose en el mar.
+A shiny candy cane, all the way across.	Un bastón de caramelo brillante, de lado a lado.
+Stars and a moon over the pine trees.	Estrellas y luna sobre los pinos.
+The northern lights over snowy mountains.	La aurora boreal sobre montañas nevadas.
+Black marble with veins of gold.	Mármol negro con vetas de oro.
+{0} reported message waiting	{0} mensaje denunciado en espera
+{0} reported messages waiting	{0} mensajes denunciados en espera
+{0} reported messages waiting#few	{0} mensajes denunciados en espera

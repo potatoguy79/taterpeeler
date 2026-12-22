@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	你捏好了一个雪球！点它扔出�
 Splat! Right on {0}	啪！正中{0}
 Throw!	扔！
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	躲在雪墙后捏雪球，站起来扔。可以跟机器人或朋友玩。联机比赛中，每削完一个土豆就能得到一个雪球，砸向领先的人。
+Edit	编辑
+Potato field	土豆田
+Snowy village	雪中小村
+Pile of fries	薯条堆
+Rows of potatoes in the morning sun.	晨光里一排排的土豆。
+Warm windows, and snow coming down.	温暖的窗户，飘落的雪花。
+Nothing but fries, with a little salt.	只有薯条，撒点盐。
+The sun going down over the sea.	太阳落入海面。
+A shiny candy cane, all the way across.	一整条亮晶晶的拐杖糖。
+Stars and a moon over the pine trees.	松林上的星星和月亮。
+The northern lights over snowy mountains.	雪山上的北极光。
+Black marble with veins of gold.	带金色纹理的黑色大理石。
+{0} reported message waiting	{0}条被举报的消息待处理
+{0} reported messages waiting	{0}条被举报的消息待处理
+{0} reported messages waiting#few	{0}条被举报的消息待处理

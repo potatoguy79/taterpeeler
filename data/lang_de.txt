@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	Du hast einen Schneeball geformt! Tippe i
 Splat! Right on {0}	Platsch! Voll auf {0}
 Throw!	Wirf!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Duck dich hinter deine Mauer, form Schneebälle, steh auf und wirf. Gegen Bots oder Freunde. In Online-Rennen bekommst du für jede Kartoffel einen Schneeball für den, der vorne liegt.
+Edit	Bearbeiten
+Potato field	Kartoffelfeld
+Snowy village	Verschneites Dorf
+Pile of fries	Pommesberg
+Rows of potatoes in the morning sun.	Kartoffelreihen in der Morgensonne.
+Warm windows, and snow coming down.	Warme Fenster und fallender Schnee.
+Nothing but fries, with a little salt.	Nur Pommes, mit etwas Salz.
+The sun going down over the sea.	Die Sonne geht über dem Meer unter.
+A shiny candy cane, all the way across.	Eine glänzende Zuckerstange, quer darüber.
+Stars and a moon over the pine trees.	Sterne und Mond über den Kiefern.
+The northern lights over snowy mountains.	Nordlichter über verschneiten Bergen.
+Black marble with veins of gold.	Schwarzer Marmor mit Goldadern.
+{0} reported message waiting	{0} gemeldete Nachricht wartet
+{0} reported messages waiting	{0} gemeldete Nachrichten warten
+{0} reported messages waiting#few	{0} gemeldete Nachrichten warten

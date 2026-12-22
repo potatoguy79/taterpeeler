@@ -2455,3 +2455,18 @@ You packed a snowball! Tap it to throw	Masz śnieżkę! Dotknij jej, by rzucić
 Splat! Right on {0}	Plask! Prosto w cel: {0}
 Throw!	Rzuć!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Kucnij za murkiem i lep śnieżki, potem wstań i rzucaj. Z botami albo znajomymi. W wyścigach online każdy obrany ziemniak daje ci śnieżkę na lidera.
+Edit	Edytuj
+Potato field	Pole ziemniaków
+Snowy village	Zaśnieżona wioska
+Pile of fries	Góra frytek
+Rows of potatoes in the morning sun.	Rzędy ziemniaków w porannym słońcu.
+Warm windows, and snow coming down.	Ciepłe okna i padający śnieg.
+Nothing but fries, with a little salt.	Same frytki, z odrobiną soli.
+The sun going down over the sea.	Słońce zachodzące nad morzem.
+A shiny candy cane, all the way across.	Lśniąca cukrowa laska od brzegu do brzegu.
+Stars and a moon over the pine trees.	Gwiazdy i księżyc nad sosnami.
+The northern lights over snowy mountains.	Zorza polarna nad ośnieżonymi górami.
+Black marble with veins of gold.	Czarny marmur ze złotymi żyłkami.
+{0} reported message waiting	{0} zgłoszona wiadomość czeka
+{0} reported messages waiting	{0} zgłoszonych wiadomości czeka
+{0} reported messages waiting#few	{0} zgłoszone wiadomości czekają

@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	Você fez uma bola de neve! Toque nela pa
 Splat! Right on {0}	Ploft! Bem em {0}
 Throw!	Joga!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Abaixe atrás do muro para fazer bolas, levante e jogue. Contra bots ou amigos. Nas corridas online, cada batata descascada rende uma bola para jogar em quem está na frente.
+Edit	Editar
+Potato field	Campo de batatas
+Snowy village	Vila nevada
+Pile of fries	Montanha de batatas fritas
+Rows of potatoes in the morning sun.	Fileiras de batatas no sol da manhã.
+Warm windows, and snow coming down.	Janelas acesas e neve caindo.
+Nothing but fries, with a little salt.	Só batata frita, com um pouco de sal.
+The sun going down over the sea.	O sol se pondo no mar.
+A shiny candy cane, all the way across.	Uma bengala doce brilhante, de ponta a ponta.
+Stars and a moon over the pine trees.	Estrelas e lua sobre os pinheiros.
+The northern lights over snowy mountains.	A aurora boreal sobre montanhas nevadas.
+Black marble with veins of gold.	Mármore preto com veios de ouro.
+{0} reported message waiting	{0} mensagem denunciada aguardando
+{0} reported messages waiting	{0} mensagens denunciadas aguardando
+{0} reported messages waiting#few	{0} mensagens denunciadas aguardando

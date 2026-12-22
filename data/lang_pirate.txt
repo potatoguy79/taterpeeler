@@ -2426,3 +2426,18 @@ You packed a snowball! Tap it to throw	Ye packed a snowball! Tap it to throw
 Splat! Right on {0}	Splat! Right on {0}
 Throw!	Heave!
 Duck behind your wall to pack snowballs, stand up and throw. Play bots or friends. In online races, every potato you peel packs you one to throw at whoever's ahead.	Duck behind yer wall to pack snowballs, stand and throw. Fight bots or mates. In online races, every spud ye peel packs ye one to throw at whoever leads.
+Edit	Change it
+Potato field	Spud field
+Snowy village	Snowy port
+Pile of fries	Heap o' fries
+Rows of potatoes in the morning sun.	Rows o' spuds in the mornin' sun.
+Warm windows, and snow coming down.	Warm windows, an' snow comin' down.
+Nothing but fries, with a little salt.	Naught but fries, an' a pinch o' salt.
+The sun going down over the sea.	The sun sinkin' into the sea.
+A shiny candy cane, all the way across.	A shiny candy cane, stem to stern.
+Stars and a moon over the pine trees.	Stars an' a moon over the pines.
+The northern lights over snowy mountains.	The northern lights over snowy peaks.
+Black marble with veins of gold.	Black marble with veins o' gold.
+{0} reported message waiting	{0} reported message waitin
+{0} reported messages waiting	{0} reported messages waitin
+{0} reported messages waiting#few	{0} reported messages waitin

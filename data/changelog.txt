@@ -1,6 +1,15 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 72 | Dec 21, 2026
+- Fixed: with a lot on your portfolio, the end of the page went missing, so you couldn't get to the part where you change it. Other very full pages can't run out of room any more either.
+- Your portfolio has an Edit button at the top that takes you straight there.
+- The portfolio banners are painted scenes now: a sunset over the sea, a candy cane, a starry night, the northern lights, and black marble with gold. If you had one, you have the new one.
+- Three new banners: Potato field, Snowy village and Pile of fries. (Shop, Profile.)
+- Photo frames are nicer up close, and the frame you wear shows round your photo on the leaderboard too.
+- Achievements on a portfolio are easier to read, and the number tiles no longer overlap on phones.
+- For the TaterPeeler owners: a red dot on Online, Messages and Admin when a reported message is waiting, with a shortcut to it at the top of Messages.
+
 == 71 | Dec 21, 2026
 - New game: Snowball fight! Everyone has a wall of snow. Hold down low to duck and pack snowballs, let go to stand up, and tap someone to throw. The most hits wins.
 - Play it on your own against three bots (Snowballs, on the menu), or online with two to six players once it's switched on.
