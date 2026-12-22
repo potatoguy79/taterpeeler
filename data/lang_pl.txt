@@ -3029,3 +3029,11 @@ Don't move	Nie ruszaj się
 He heard you.	Usłyszał cię.
 [E]  Put it back	[E]  Odłóż
 Tap to put it back	Dotknij, by odłożyć
+Leave it on the sill	Zostaw to na parapecie
+Get the bird	Weź ptaka
+See what he left	Zobacz, co zostawił
+Check on the birds	Zajrzyj do ptaków
+Get in the closet, with the birds	Wejdź do schowka, do ptaków
+Look at something else for a while	Popatrz chwilę gdzie indziej
+See if it went	Sprawdź, czy zniknęło
+Put the bird in the closet with the others	Zanieś ptaka do schowka, do innych

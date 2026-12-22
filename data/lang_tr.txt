@@ -2996,3 +2996,11 @@ Don't move	Kıpırdama
 He heard you.	Seni duydu.
 [E]  Put it back	[E]  Geri koy
 Tap to put it back	Geri koymak için dokun
+Leave it on the sill	Pencere pervazına bırak
+Get the bird	Kuşu al
+See what he left	Ne bıraktığına bak
+Check on the birds	Kuşlara bak
+Get in the closet, with the birds	Dolaba gir, kuşların yanına
+Look at something else for a while	Biraz başka yere bak
+See if it went	Gitmiş mi, bak
+Put the bird in the closet with the others	Kuşu dolaptaki diğerlerinin yanına koy

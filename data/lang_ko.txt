@@ -3375,3 +3375,11 @@ Don't move	움직이지 마
 He heard you.	들켰다.
 [E]  Put it back	[E]  도로 넣기
 Tap to put it back	탭해서 도로 넣기
+Leave it on the sill	창턱에 두기
+Get the bird	새 가져오기
+See what he left	그가 뭘 두고 갔는지 보기
+Check on the birds	새들 살펴보기
+Get in the closet, with the birds	창고로 들어가기, 새들 곁으로
+Look at something else for a while	잠시 다른 곳 보기
+See if it went	없어졌는지 보기
+Put the bird in the closet with the others	새를 창고의 다른 새들 옆에 두기

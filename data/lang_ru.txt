@@ -3404,3 +3404,11 @@ Don't move	Не двигайся
 He heard you.	Он тебя услышал.
 [E]  Put it back	[E]  Положить обратно
 Tap to put it back	Коснись, чтобы вернуть
+Leave it on the sill	Оставь на подоконнике
+Get the bird	Возьми птицу
+See what he left	Посмотри, что он оставил
+Check on the birds	Проверь птиц
+Get in the closet, with the birds	Прячься в кладовку, к птицам
+Look at something else for a while	Посмотри пока на что-нибудь другое
+See if it went	Посмотри, исчезло ли
+Put the bird in the closet with the others	Отнеси птицу в кладовку к остальным

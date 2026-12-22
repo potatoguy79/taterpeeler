@@ -3375,3 +3375,11 @@ Don't move	别动
 He heard you.	他听见你了。
 [E]  Put it back	[E]  放回去
 Tap to put it back	点按放回去
+Leave it on the sill	放在窗台上
+Get the bird	拿走那只鸟
+See what he left	看看他留下了什么
+Check on the birds	去看看那些鸟
+Get in the closet, with the birds	躲进储物间，和鸟待在一起
+Look at something else for a while	先看别处一会儿
+See if it went	看看它还在不在
+Put the bird in the closet with the others	把鸟放进储物间，和其他鸟一起

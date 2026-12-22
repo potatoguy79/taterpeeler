@@ -3012,3 +3012,11 @@ Don't move	No te muevas
 He heard you.	Te oyó.
 [E]  Put it back	[E]  Dejarlo
 Tap to put it back	Toca para dejarlo
+Leave it on the sill	Déjalo en el alféizar
+Get the bird	Toma el pájaro
+See what he left	Mira qué dejó
+Check on the birds	Ve a ver los pájaros
+Get in the closet, with the birds	Métete en el armario, con los pájaros
+Look at something else for a while	Mira otra cosa un rato
+See if it went	Mira si ya no está
+Put the bird in the closet with the others	Pon el pájaro en el armario con los demás

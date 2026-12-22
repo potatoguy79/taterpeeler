@@ -1,6 +1,23 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 86 | Dec 22, 2026
+- TaterCorner 2.1 (beta testers): the story is new, all five nights. At ten past three the printer prints one order by itself.
+- The drivers at TaterCorner are whole people now, sitting in a seat with their hands on the wheel. They turn their head to look at you, breathe, and move their mouth when they talk.
+- TaterCorner's cars have insides: seats, a dashboard, a steering wheel, doors and a back seat. You can see through their windows.
+- The driver sits at the front window of every car at TaterCorner. In the van they were at the back one.
+- The faces at TaterCorner are lit by the window you're standing in.
+- TaterCorner's kitchen looks used: stains, chipped paint, clutter on the counters and notes on the walls.
+- There's a new opening day photo on the wall at TaterCorner.
+- There's a gas station across the road from TaterCorner, and power lines along the highway.
+- The trees around TaterCorner are real scanned ones now: dark firs, and bare ones by the lot. The bushes outside the window are new too.
+- The sky at TaterCorner was hiding everything more than 60 metres away. You can see the woods and the lights of the town now.
+- TaterCorner's title screen is slow shots of the place at night, from the ground.
+- The drive to work is gone from TaterCorner. You start in the kitchen.
+- The iron railings that floated in TaterCorner's parking lot are gone.
+- Hiding in the closet at TaterCorner: the door isn't in the way any more, and you can see who's out there.
+- The man who wants mustard sits inside his car at TaterCorner, not through its roof.
+
 == 85 | Dec 22, 2026
 - Tap your level (the sticker on the menu, or in Collection) and it says what it is and how many potatoes are left to the next one.
 - TaterCorner 2.0 (beta testers): a story, five nights long, Monday to Friday. Talk to the people at the window, pick what you say, read your texts, watch the cameras.

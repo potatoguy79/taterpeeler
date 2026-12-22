@@ -2931,3 +2931,11 @@ Don't move	Nicht bewegen
 He heard you.	Er hat dich gehört.
 [E]  Put it back	[E]  Zurücklegen
 Tap to put it back	Tippen, um es zurückzulegen
+Leave it on the sill	Leg es auf die Fensterbank
+Get the bird	Hol den Vogel
+See what he left	Sieh nach, was er dagelassen hat
+Check on the birds	Sieh nach den Vögeln
+Get in the closet, with the birds	In den Abstellraum, zu den Vögeln
+Look at something else for a while	Sieh eine Weile woanders hin
+See if it went	Sieh nach, ob es weg ist
+Put the bird in the closet with the others	Bring den Vogel in den Abstellraum zu den anderen

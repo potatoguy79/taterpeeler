@@ -2688,3 +2688,11 @@ Don't move	Don't move
 He heard you.	He heard ye.
 [E]  Put it back	[E]  Put it back
 Tap to put it back	Tap to put it back
+Leave it on the sill	Leave it on the sill
+Get the bird	Fetch the bird
+See what he left	See what he left
+Check on the birds	Check on the birds
+Get in the closet, with the birds	Into the locker, with the birds
+Look at something else for a while	Look elsewhere a while
+See if it went	See if it be gone
+Put the bird in the closet with the others	Stow the bird in the locker with the others

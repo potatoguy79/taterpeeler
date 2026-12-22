@@ -2975,3 +2975,11 @@ Don't move	Ne bouge pas
 He heard you.	Il t'a entendu.
 [E]  Put it back	[E]  Le reposer
 Tap to put it back	Touche pour le reposer
+Leave it on the sill	Pose-le sur le rebord
+Get the bird	Prends l'oiseau
+See what he left	Regarde ce qu'il a laissé
+Check on the birds	Va voir les oiseaux
+Get in the closet, with the birds	Va dans le placard, avec les oiseaux
+Look at something else for a while	Regarde ailleurs un moment
+See if it went	Regarde si c'est parti
+Put the bird in the closet with the others	Mets l'oiseau au placard avec les autres
