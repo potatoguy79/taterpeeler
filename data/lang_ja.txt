@@ -3276,3 +3276,23 @@ Santiago	サンティアゴ
 Kolkata	コルカタ
 Rio de Janeiro	リオデジャネイロ
 São Paulo	サンパウロ
+Tap to name me!	タップして名前をつけてね！
+Your kitchen	あなたのキッチン
+{0}'s kitchen	{0}のキッチン
+Nobody's home right now. Try again in a bit	今は留守みたいです。少ししてからもう一度
+Knocking...	ノックしています...
+Their favourite, the {0}	お気に入り: {0}
+Your favourite, the {0}	あなたのお気に入り: {0}
+You left a heart	ハートを残しました
+Leave a heart	ハートを残す
+Save your progress to the cloud to leave a heart	ハートを残すには、クラウドに保存してください
+Who's come by	来てくれた人
+Nobody yet. Friends can visit from your portfolio.	まだだれも来ていません。友だちはあなたのポートフォリオから来られます。
+{0} d ago	{0}日前
+{0} h ago	{0}時間前
+{0} min ago	{0}分前
+Just now	たった今
+Visit their kitchen	キッチンに行く
+See it, and who's come by	キッチンと来てくれた人を見る
+See what's on their counter	カウンターの上を見てみよう
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	帽子とアクセサリーにはそれぞれ特技があります。ときどき見せてくれます。上でタップしても見られます。

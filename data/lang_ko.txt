@@ -3276,3 +3276,23 @@ Santiago	산티아고
 Kolkata	콜카타
 Rio de Janeiro	리우데자네이루
 São Paulo	상파울루
+Tap to name me!	탭해서 이름을 지어줘!
+Your kitchen	내 주방
+{0}'s kitchen	{0}의 주방
+Nobody's home right now. Try again in a bit	지금은 아무도 없어요. 잠시 후 다시 시도하세요
+Knocking...	노크하는 중...
+Their favourite, the {0}	좋아하는 감자: {0}
+Your favourite, the {0}	내가 좋아하는 감자: {0}
+You left a heart	하트를 남겼어요
+Leave a heart	하트 남기기
+Save your progress to the cloud to leave a heart	하트를 남기려면 진행 상황을 클라우드에 저장하세요
+Who's come by	다녀간 사람
+Nobody yet. Friends can visit from your portfolio.	아직 아무도 없어요. 친구들이 내 포트폴리오에서 방문할 수 있어요.
+{0} d ago	{0}일 전
+{0} h ago	{0}시간 전
+{0} min ago	{0}분 전
+Just now	방금
+Visit their kitchen	주방 방문하기
+See it, and who's come by	주방과 다녀간 사람 보기
+See what's on their counter	조리대 위를 구경하세요
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	모자와 액세서리마다 재주가 있어요. 가끔 보여주고, 위에서 탭해도 볼 수 있어요.

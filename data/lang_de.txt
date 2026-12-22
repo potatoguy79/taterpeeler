@@ -2832,3 +2832,23 @@ Cairo	Kairo
 Tokyo	Tokio
 Santiago	Santiago de Chile
 Kolkata	Kalkutta
+Tap to name me!	Tippen und mir einen Namen geben!
+Your kitchen	Deine Küche
+{0}'s kitchen	Küche von {0}
+Nobody's home right now. Try again in a bit	Gerade ist niemand da. Versuch es gleich noch mal
+Knocking...	Klopf, klopf ...
+Their favourite, the {0}	Lieblingskartoffel: {0}
+Your favourite, the {0}	Deine Lieblingskartoffel: {0}
+You left a heart	Du hast ein Herz dagelassen
+Leave a heart	Ein Herz dalassen
+Save your progress to the cloud to leave a heart	Speichere deinen Fortschritt in der Cloud, um ein Herz dazulassen
+Who's come by	Wer zu Besuch war
+Nobody yet. Friends can visit from your portfolio.	Noch niemand. Freunde können über dein Portfolio vorbeikommen.
+{0} d ago	vor {0} T.
+{0} h ago	vor {0} Std.
+{0} min ago	vor {0} Min.
+Just now	Gerade eben
+Visit their kitchen	Küche besuchen
+See it, and who's come by	Schau sie an, und wer da war
+See what's on their counter	Schau, was auf der Theke steht
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Jeder Hut und jedes Extra hat einen eigenen Trick. Ab und zu macht es einen, oder tippe es oben an.

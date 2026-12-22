@@ -2930,3 +2930,23 @@ Shanghai	Szanghaj
 Tokyo	Tokio
 Mumbai	Mumbaj
 Paris	Paryż
+Tap to name me!	Dotknij i nazwij mnie!
+Your kitchen	Twoja kuchnia
+{0}'s kitchen	Kuchnia: {0}
+Nobody's home right now. Try again in a bit	Nikogo nie ma w domu. Spróbuj za chwilę
+Knocking...	Puk, puk...
+Their favourite, the {0}	Ulubiony: {0}
+Your favourite, the {0}	Twój ulubiony: {0}
+You left a heart	Zostawiono serduszko
+Leave a heart	Zostaw serduszko
+Save your progress to the cloud to leave a heart	Zapisz postępy w chmurze, aby zostawić serduszko
+Who's come by	Kto wpadł
+Nobody yet. Friends can visit from your portfolio.	Jeszcze nikt. Znajomi mogą wpaść z twojego portfolio.
+{0} d ago	{0} d temu
+{0} h ago	{0} h temu
+{0} min ago	{0} min temu
+Just now	Przed chwilą
+Visit their kitchen	Odwiedź kuchnię
+See it, and who's come by	Zobacz ją i kto wpadł
+See what's on their counter	Zobacz, co stoi na blacie
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Każda czapka i dodatek ma swoją sztuczkę. Robi ją co jakiś czas, albo dotknij go u góry.

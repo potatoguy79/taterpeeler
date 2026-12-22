@@ -34,9 +34,11 @@ Original recording | https://xeno-canto.org/136045
 Cutting board wood: Jenelle van Heerden, Poly Haven (CC0)
 Kitchens: Poly Haven textures and models (CC0)
 World map: an idea by Felix Chavez
-Map data: Natural Earth (public domain) | https://www.naturalearthdata.com/
-TaterGuessr's street photos: Mapillary and the people who took them, resized (CC BY-SA 4.0) | https://www.mapillary.com/
-Each photo's photographer is named under it
+Map data: Natural Earth (public domain)
+Natural Earth | https://www.naturalearthdata.com/
+
+TaterGuessr's street photos: from Mapillary, by the people named under each photo, resized (CC BY-SA 4.0)
+Mapillary | https://www.mapillary.com/
 Licence | https://creativecommons.org/licenses/by-sa/4.0/
 
 This game uses copyright-free assets and sounds. The music is used under the licenses credited above.

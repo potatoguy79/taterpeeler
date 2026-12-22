@@ -2913,3 +2913,23 @@ Paris	París
 Santiago	Santiago de Chile
 Kolkata	Calcuta
 Rio de Janeiro	Río de Janeiro
+Tap to name me!	¡Toca para ponerme nombre!
+Your kitchen	Tu cocina
+{0}'s kitchen	La cocina de {0}
+Nobody's home right now. Try again in a bit	No hay nadie en casa. Intenta de nuevo en un rato
+Knocking...	Llamando a la puerta...
+Their favourite, the {0}	Su favorita: {0}
+Your favourite, the {0}	Tu favorita: {0}
+You left a heart	Has dejado un corazón
+Leave a heart	Dejar un corazón
+Save your progress to the cloud to leave a heart	Guarda tu progreso en la nube para dejar un corazón
+Who's come by	Quién ha venido
+Nobody yet. Friends can visit from your portfolio.	Nadie todavía. Tus amigos pueden venir desde tu portfolio.
+{0} d ago	hace {0} d
+{0} h ago	hace {0} h
+{0} min ago	hace {0} min
+Just now	Ahora mismo
+Visit their kitchen	Visitar su cocina
+See it, and who's come by	Mírala, y quién ha venido
+See what's on their counter	Mira qué hay en su encimera
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Cada sombrero y extra tiene su truco. Hace uno de vez en cuando, o tócala arriba para verlo.

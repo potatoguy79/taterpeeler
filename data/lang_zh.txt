@@ -3276,3 +3276,23 @@ Santiago	圣地亚哥
 Kolkata	加尔各答
 Rio de Janeiro	里约热内卢
 São Paulo	圣保罗
+Tap to name me!	点我取个名字！
+Your kitchen	你的厨房
+{0}'s kitchen	{0}的厨房
+Nobody's home right now. Try again in a bit	现在没人在家，请稍后再试
+Knocking...	正在敲门……
+Their favourite, the {0}	最喜欢的：{0}
+Your favourite, the {0}	你最喜欢的：{0}
+You left a heart	你留下了一颗心
+Leave a heart	留下一颗心
+Save your progress to the cloud to leave a heart	将进度保存到云端才能留下爱心
+Who's come by	谁来过
+Nobody yet. Friends can visit from your portfolio.	还没有人。朋友可以从你的作品集来访。
+{0} d ago	{0}天前
+{0} h ago	{0}小时前
+{0} min ago	{0}分钟前
+Just now	刚刚
+Visit their kitchen	参观厨房
+See it, and who's come by	看看厨房和谁来过
+See what's on their counter	看看台面上有什么
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	每顶帽子和配饰都有自己的绝活。它会不时表演，也可以在上面点它来看。

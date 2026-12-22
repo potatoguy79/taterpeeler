@@ -2897,3 +2897,23 @@ Bogota	Bogotá
 Cairo	Kahire
 Shanghai	Şanghay
 Kolkata	Kalküta
+Tap to name me!	Dokun ve bana isim ver!
+Your kitchen	Senin mutfağın
+{0}'s kitchen	{0} mutfağı
+Nobody's home right now. Try again in a bit	Şu an evde kimse yok. Birazdan tekrar dene
+Knocking...	Kapı çalınıyor...
+Their favourite, the {0}	En sevdiği: {0}
+Your favourite, the {0}	En sevdiğin: {0}
+You left a heart	Bir kalp bıraktın
+Leave a heart	Bir kalp bırak
+Save your progress to the cloud to leave a heart	Kalp bırakmak için ilerlemeni buluta kaydet
+Who's come by	Kimler uğradı
+Nobody yet. Friends can visit from your portfolio.	Henüz kimse yok. Arkadaşların portföyünden ziyaret edebilir.
+{0} d ago	{0} g önce
+{0} h ago	{0} sa önce
+{0} min ago	{0} dk önce
+Just now	Az önce
+Visit their kitchen	Mutfağını ziyaret et
+See it, and who's come by	Onu ve kimlerin uğradığını gör
+See what's on their counter	Tezgâhında ne var gör
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Her şapkanın ve ekstranın kendi numarası var. Ara sıra yapar ya da görmek için yukarıda ona dokun.

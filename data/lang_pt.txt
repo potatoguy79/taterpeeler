@@ -2924,3 +2924,23 @@ Shanghai	Xangai
 Tokyo	Tóquio
 Mumbai	Bombaim
 Kolkata	Calcutá
+Tap to name me!	Toque para me dar um nome!
+Your kitchen	Sua cozinha
+{0}'s kitchen	Cozinha de {0}
+Nobody's home right now. Try again in a bit	Não tem ninguém em casa. Tente daqui a pouco
+Knocking...	Batendo na porta...
+Their favourite, the {0}	A favorita: {0}
+Your favourite, the {0}	Sua favorita: {0}
+You left a heart	Você deixou um coração
+Leave a heart	Deixar um coração
+Save your progress to the cloud to leave a heart	Salve seu progresso na nuvem para deixar um coração
+Who's come by	Quem passou por aqui
+Nobody yet. Friends can visit from your portfolio.	Ninguém ainda. Seus amigos podem visitar pelo seu portfólio.
+{0} d ago	há {0} d
+{0} h ago	há {0} h
+{0} min ago	há {0} min
+Just now	Agora mesmo
+Visit their kitchen	Visitar a cozinha
+See it, and who's come by	Veja, e quem passou por aqui
+See what's on their counter	Veja o que tem na bancada
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Cada chapéu e extra tem seu truque. Ele faz um de vez em quando, ou toque nele ali em cima.

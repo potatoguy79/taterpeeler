@@ -2876,3 +2876,23 @@ Beijing	Pékin
 Cairo	Le Caire
 Mumbai	Bombay
 Kolkata	Calcutta
+Tap to name me!	Touche-moi pour me nommer !
+Your kitchen	Ta cuisine
+{0}'s kitchen	La cuisine de {0}
+Nobody's home right now. Try again in a bit	Il n'y a personne. Réessaie dans un moment
+Knocking...	Toc toc...
+Their favourite, the {0}	Sa préférée : {0}
+Your favourite, the {0}	Ta préférée : {0}
+You left a heart	Tu as laissé un cœur
+Leave a heart	Laisser un cœur
+Save your progress to the cloud to leave a heart	Sauvegarde ta progression dans le cloud pour laisser un cœur
+Who's come by	Tes visiteurs
+Nobody yet. Friends can visit from your portfolio.	Personne pour le moment. Tes amis peuvent venir depuis ton portfolio.
+{0} d ago	il y a {0} j
+{0} h ago	il y a {0} h
+{0} min ago	il y a {0} min
+Just now	À l'instant
+Visit their kitchen	Visiter sa cuisine
+See it, and who's come by	Regarde-la, et qui est passé
+See what's on their counter	Regarde ce qui est sur son comptoir
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	Chaque chapeau et accessoire a son tour. Elle en fait un de temps en temps, ou touche-la là-haut pour voir.

@@ -1,6 +1,17 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 80 | Dec 21, 2026
+- New: your potato pet does tricks with what it's wearing! In a chef's hat it calls up a stove and flips pancakes. In headphones it jams out with music notes. All 12 hats have a trick, and so do all 7 extras.
+- It does one now and then on the menus, and right after you put something on it. You can also tap it on the Potato pet page to see one.
+
+== 79 | Dec 21, 2026
+- New: visit someone's kitchen! Open their portfolio and tap "Visit their kitchen". You'll see the kitchen they picked, what's on their counter and their favourite potato, hear their jukebox, and meet their pet. Leave a heart if you like it.
+- Your own kitchen has a guest list: who's come by, and who left a heart. It's on your portfolio, under "Your kitchen".
+- Naming your potato pet is easy to find now. If it has no name, it asks for one on the menu. Tap it to name it.
+- The pet's exclamation mark and music notes go white in dark mode, and have an edge round them, so you can see them on any background.
+- Fixed: long lines in the credits at the bottom of Settings ran off the screen.
+
 == 78 | Dec 21, 2026
 - New: co-op peel, in Online! Everyone in the room peels the same potato at the same time, and you can see where the others are peeling. See how many you can finish together. 2 to 6 players, with someone new or with friends.
 - The co-op bar shows how much of each potato everybody peeled, and the end shows each person's share.

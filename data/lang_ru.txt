@@ -3305,3 +3305,23 @@ Santiago	Сантьяго
 Kolkata	Калькутта
 Rio de Janeiro	Рио-де-Жанейро
 São Paulo	Сан-Паулу
+Tap to name me!	Нажми и дай мне имя!
+Your kitchen	Твоя кухня
+{0}'s kitchen	Кухня: {0}
+Nobody's home right now. Try again in a bit	Никого нет дома. Попробуй чуть позже
+Knocking...	Стучимся...
+Their favourite, the {0}	Любимая: {0}
+Your favourite, the {0}	Твоя любимая: {0}
+You left a heart	Ты оставил сердечко
+Leave a heart	Оставить сердечко
+Save your progress to the cloud to leave a heart	Сохрани прогресс в облаке, чтобы оставить сердечко
+Who's come by	Кто заходил
+Nobody yet. Friends can visit from your portfolio.	Пока никто. Друзья могут зайти из твоего портфолио.
+{0} d ago	{0} д назад
+{0} h ago	{0} ч назад
+{0} min ago	{0} мин назад
+Just now	Только что
+Visit their kitchen	Зайти на кухню
+See it, and who's come by	Посмотри её и кто заходил
+See what's on their counter	Посмотри, что на столешнице
+Every hat and extra has its own trick. It does one now and then, or tap it up there to see.	У каждой шляпы и вещи свой трюк. Питомец показывает его время от времени, или нажми на него вверху.
