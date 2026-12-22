@@ -1,0 +1,5 @@
+# TaterTube: title, tab, file (data/videos/)
+World Peeling Championship	ch_peel.mp4
+Slice Night	ch_slice.mp4
+The Table	ch_master.mp4
+Rain at Mile 40	ch_night.mp4

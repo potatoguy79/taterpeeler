@@ -1,6 +1,18 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 87 | Dec 22, 2026
+- The screen could turn gray and stay that way, most often on a big page. If that happens now, the game starts again by itself after a moment.
+- The game gives graphics memory back when you leave a 3D place, so other pages have room.
+- TaterCorner 2.2 (beta testers): you can walk with your finger on a touchscreen laptop. It could only look around before.
+- TaterCorner shows a walking stick at the bottom left when you play by touch.
+- TaterCorner needs less than half the graphics memory on phones, and looks the same.
+- TaterCorner's TV: pick up the remote and you step right up to the screen, so you can read it.
+- TaterCorner's TV has live channels: news, peeling, slicing, a card table, cooking, a camera on the road, and channel 40. CH up and down work from anywhere.
+- TaterCorner's TV has four new videos in TaterTube, and the list of videos shows up now.
+- The weather on TaterCorner's TV matches the night outside. It said 72 and sunny in a storm.
+- The remote is bigger on a phone held upright at TaterCorner.
+
 == 86 | Dec 22, 2026
 - TaterCorner 2.1 (beta testers): the story is new, all five nights. At ten past three the printer prints one order by itself.
 - The drivers at TaterCorner are whole people now, sitting in a seat with their hands on the wheel. They turn their head to look at you, breathe, and move their mouth when they talk.

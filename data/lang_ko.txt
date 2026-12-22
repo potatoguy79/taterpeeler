@@ -3383,3 +3383,7 @@ Get in the closet, with the birds	창고로 들어가기, 새들 곁으로
 Look at something else for a while	잠시 다른 곳 보기
 See if it went	없어졌는지 보기
 Put the bird in the closet with the others	새를 창고의 다른 새들 옆에 두기
+Live TV	실시간 TV
+What's on right now	지금 방송 중
+Rain until morning	아침까지 비
+No signal	신호 없음

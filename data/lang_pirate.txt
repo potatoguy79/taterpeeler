@@ -2696,3 +2696,7 @@ Get in the closet, with the birds	Into the locker, with the birds
 Look at something else for a while	Look elsewhere a while
 See if it went	See if it be gone
 Put the bird in the closet with the others	Stow the bird in the locker with the others
+Live TV	Live TV
+What's on right now	What be on right now
+Rain until morning	Rain till dawn
+No signal	No signal

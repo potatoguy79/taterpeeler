@@ -3383,3 +3383,7 @@ Get in the closet, with the birds	躲进储物间，和鸟待在一起
 Look at something else for a while	先看别处一会儿
 See if it went	看看它还在不在
 Put the bird in the closet with the others	把鸟放进储物间，和其他鸟一起
+Live TV	电视直播
+What's on right now	正在播出
+Rain until morning	雨一直下到早上
+No signal	无信号

@@ -3383,3 +3383,7 @@ Get in the closet, with the birds	物置に入る、鳥たちのところへ
 Look at something else for a while	しばらくよそを見る
 See if it went	なくなったか見る
 Put the bird in the closet with the others	鳥を物置の仲間のところに置く
+Live TV	テレビ放送
+What's on right now	今やっている番組
+Rain until morning	朝まで雨
+No signal	信号なし

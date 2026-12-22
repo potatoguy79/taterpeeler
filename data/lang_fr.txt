@@ -2983,3 +2983,7 @@ Get in the closet, with the birds	Va dans le placard, avec les oiseaux
 Look at something else for a while	Regarde ailleurs un moment
 See if it went	Regarde si c'est parti
 Put the bird in the closet with the others	Mets l'oiseau au placard avec les autres
+Live TV	TV en direct
+What's on right now	Ce qui passe maintenant
+Rain until morning	Pluie jusqu'au matin
+No signal	Pas de signal

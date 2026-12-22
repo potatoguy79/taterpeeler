@@ -2939,3 +2939,7 @@ Get in the closet, with the birds	In den Abstellraum, zu den Vögeln
 Look at something else for a while	Sieh eine Weile woanders hin
 See if it went	Sieh nach, ob es weg ist
 Put the bird in the closet with the others	Bring den Vogel in den Abstellraum zu den anderen
+Live TV	Live-TV
+What's on right now	Was gerade läuft
+Rain until morning	Regen bis zum Morgen
+No signal	Kein Signal

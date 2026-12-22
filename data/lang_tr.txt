@@ -3004,3 +3004,7 @@ Get in the closet, with the birds	Dolaba gir, kuşların yanına
 Look at something else for a while	Biraz başka yere bak
 See if it went	Gitmiş mi, bak
 Put the bird in the closet with the others	Kuşu dolaptaki diğerlerinin yanına koy
+Live TV	Canlı TV
+What's on right now	Şu an ne var
+Rain until morning	Sabaha kadar yağmur
+No signal	Sinyal yok

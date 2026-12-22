@@ -3020,3 +3020,7 @@ Get in the closet, with the birds	Métete en el armario, con los pájaros
 Look at something else for a while	Mira otra cosa un rato
 See if it went	Mira si ya no está
 Put the bird in the closet with the others	Pon el pájaro en el armario con los demás
+Live TV	TV en vivo
+What's on right now	Lo que dan ahora
+Rain until morning	Lluvia hasta la mañana
+No signal	Sin señal

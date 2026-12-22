@@ -3412,3 +3412,7 @@ Get in the closet, with the birds	Прячься в кладовку, к пти�
 Look at something else for a while	Посмотри пока на что-нибудь другое
 See if it went	Посмотри, исчезло ли
 Put the bird in the closet with the others	Отнеси птицу в кладовку к остальным
+Live TV	Прямой эфир
+What's on right now	Что идёт сейчас
+Rain until morning	Дождь до утра
+No signal	Нет сигнала

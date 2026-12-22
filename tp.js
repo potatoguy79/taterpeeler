@@ -823,12 +823,21 @@
     ex.tp_pad(a[0] || 0, a[1] || 0, rx, ry, b); padWas = true;
   }
   let cursorKind = -1;
+  /* Tater Corner (5.0, build 87): drawn on 432 to 540 lines, like film, so its pictures needn't be 2048 and 4096: smaller ones look
+     the same there, and take a third of the graphics memory (it was 800 MB: more than a phone has to give) */
+  function tcFit(n, im) {
+    if (!/^tc_/.test(n)) return im;
+    const mask = /_m\.jpg$/.test(n), hi = quality >= 2, keep = /^tc_(notes|signs|pcolor)/.test(n);
+    const max = mask ? (/woods|world/.test(n) ? 1024 : 512) : keep ? 2048 : /^tc_x/.test(n) ? (hi ? 1024 : 512) : hi && /^tc_(life|prep|plight|shell|lanelight)/.test(n) ? 2048 : 1024;
+    const w = im.naturalWidth, h = im.naturalHeight, k = max / Math.max(w, h); if (!(k < 1)) return im;
+    try { const c = document.createElement('canvas'); c.width = Math.round(w * k); c.height = Math.round(h * k); const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(im, 0, 0, c.width, c.height); return c; } catch (e) { return im; }
+  }
   const envImports = {
     sin: Math.sin, cos: Math.cos, tan: Math.tan, atan2: Math.atan2, exp: Math.exp, pow: Math.pow, acos: Math.acos, log: Math.log,
     logmsg: p => console.log('[TaterPeeler]', str(p)),
     plat_file: (np, sp) => {
       const n = str(np); let f = filePtrs[n];
-      if (!f && files[n] && /^(lang_|font_|credits|changelog|candle|disco|turkey|potato_l1|tc_)/.test(n)) {   /* arrived since: copy it in */
+      if (!f && files[n] && /^(lang_|font_|credits|changelog|candle|disco|turkey|potato_l1|tc_|tv_)/.test(n)) {   /* arrived since: copy it in */
         const d = files[n]; const p = ex.tp_malloc(d.length); views(); u8.set(d, p);
         f = filePtrs[n] = { ptr: p, size: d.length };
       }
@@ -848,7 +857,7 @@
       gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
       gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE);
       const fmt = (flags & 2) ? gl.LUMINANCE : (flags & 8) ? gl.RGBA : gl.RGB;   /* 8: keep its transparency (the leaf) */
-      gl.texImage2D(gl.TEXTURE_2D, 0, fmt, fmt, gl.UNSIGNED_BYTE, im);
+      gl.texImage2D(gl.TEXTURE_2D, 0, fmt, fmt, gl.UNSIGNED_BYTE, tcFit(n, im));
       const mip = !(flags & 4) && ((flags & 1) || (flags & 2));
       if (mip) gl.generateMipmap(gl.TEXTURE_2D);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
@@ -1159,7 +1168,7 @@
     plat_music: on => { musicWanted = !!on; if (on) { if (unlocked) music.play().then(() => { musicStarted = true; }).catch(() => {}); } else { music.pause(); musicStarted = false; } },
     plat_cursor: k => {
       if (k === cursorKind) return; cursorKind = k;
-      lockWant = k === 4;   /* 5.0: Tater Corner: the mouse looks around (once you've clicked) */
+      lockWant = k === 4 && !lastTouch;   /* (a finger never captures the mouse) */   /* 5.0: Tater Corner: the mouse looks around (once you've clicked) */
       if (lockWant && document.pointerLockElement !== canvas && canvas.requestPointerLock) { try { const p = canvas.requestPointerLock(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
       if (!lockWant && document.pointerLockElement === canvas) { try { document.exitPointerLock(); } catch (e) {} }
       canvas.style.cursor = k === 1 ? 'pointer' : k === 2 ? 'grabbing' : k === 3 ? 'none' : 'default';
@@ -1211,12 +1220,21 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
     if (ex) ex.tp_resize(w, h, w / cw);
   }
 
-  let lockWant = false, lockAt = 0;
+  let lockWant = false, lockAt = 0, lastTouch = false, quietUnlock = false;
   const locked = () => document.pointerLockElement === canvas;
   document.addEventListener('pointerlockchange', () => {   /* (Esc lets go of the mouse: the shift pauses) */
     if (!ex) return;
-    try { if (locked()) { lockAt = performance.now(); ex.tp_look(0, 0); } else if (lockWant) { ex.tp_key(27, 1); ex.tp_key(27, 0); } } catch (e) {}
+    try { if (locked()) { lockAt = performance.now(); ex.tp_look(0, 0); } else if (quietUnlock) quietUnlock = false; else if (lockWant) { ex.tp_key(27, 1); ex.tp_key(27, 0); } } catch (e) {}
   });
+  /* a finger (or a pen) on the screen: let go of the mouse if it was captured, without pausing. On a touchscreen laptop
+     the captured mouse took every finger for itself: you could look around but never walk */
+  const finger = e => e.pointerType !== 'mouse';
+  function sawPointer(e) {
+    const f = finger(e); if (f === lastTouch) return; lastTouch = f;
+    if (f) { lockWant = false; if (locked()) { quietUnlock = true; try { document.exitPointerLock(); } catch (_) {} } }
+    else if (cursorKind === 4) lockWant = true;
+  }
+  let early = null, fingerAt = -1e9;
   function hookInput() {
     /* map the touch into the game's own coordinates, whatever size the browser actually shows the canvas at */
     const pos = e => {
@@ -1232,7 +1250,8 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       try { ex.tp_pointer(3, pointerId, cx, cy, button, touch); } catch (e) {}
     };
     canvas.addEventListener('pointerdown', e => {
-      e.preventDefault();
+      e.preventDefault(); const was = locked(); sawPointer(e);
+      if (finger(e)) { fingerAt = performance.now(); if (was) { early = e.pointerId; try { canvas.setPointerCapture(e.pointerId); } catch (_) {} return; } }   /* (with the mouse captured, a finger's first touch is given at the mouse's old place: wait for where it really is) */
       if (lockWant && e.pointerType === 'mouse' && canvas.requestPointerLock) {
         if (locked()) { ex.tp_key(101, 1); return; }
         try { const p = canvas.requestPointerLock(); if (p && p.catch) p.catch(() => {}); } catch (_) {}
@@ -1240,19 +1259,21 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
       const [x, y] = pos(e);
       if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) {
-        safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0);
+        safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0);
         return;
       }
-      ex.tp_pointer(0, e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0);
+      ex.tp_pointer(0, e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0);
     });
     canvas.addEventListener('pointermove', e => {
-      if (locked()) {   /* (the first moment, and any wild jump, are the browser's, not your hand's) */
+      if (locked() && !finger(e)) {   /* (the first moment, and any wild jump, are the browser's, not your hand's) */
         const mx = e.movementX || 0, my = e.movementY || 0;
         if ((mx || my) && performance.now() - lockAt > 120 && Math.abs(mx) < 400 && Math.abs(my) < 400) ex.tp_look(mx, my);
         return;
       }
+      if (!finger(e) && performance.now() - fingerAt < 700) return;   /* (the mouse's echo of a finger) */
       const [x, y] = pos(e);
-      const touch = e.pointerType === 'touch' ? 1 : 0;
+      const touch = finger(e) ? 1 : 0; if (touch) fingerAt = performance.now();
+      if (early === e.pointerId) { if (locked()) return; early = null; ex.tp_pointer(0, e.pointerId, x, y, 0, 1); }
       if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) {
         safeCancel(e.pointerId, x, y, e.buttons ? 0 : 0, touch);
         return;
@@ -1262,14 +1283,14 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
       for (const ce of list) {
         const [cx, cy] = ce === e ? [x, y] : pos(ce);
         if (cx < -10 || cx > viewW + 10 || cy < -10 || cy > viewH + 10) {
-          safeCancel(ce.pointerId, cx, cy, 0, ce.pointerType === 'touch' ? 1 : 0);
+          safeCancel(ce.pointerId, cx, cy, 0, finger(ce) ? 1 : 0);
           return;
         }
-        ex.tp_pointer(e.buttons ? 1 : 4, ce.pointerId, cx, cy, 0, ce.pointerType === 'touch' ? 1 : 0);
+        ex.tp_pointer(e.buttons ? 1 : 4, ce.pointerId, cx, cy, 0, finger(ce) ? 1 : 0);
       }
     });
-    const up = t => e => { const [x, y] = pos(e); if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) { safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0); return; } ex.tp_pointer(t, e.pointerId, x, y, e.button === 2 ? 2 : 0, e.pointerType === 'touch' ? 1 : 0); };
-    canvas.addEventListener('pointerup', e => { if (locked()) { ex.tp_key(101, 0); return; } });
+    const up = t => e => { const [x, y] = pos(e); if (finger(e)) fingerAt = performance.now(); if (early === e.pointerId) { early = null; if (locked() || t !== 2) return; ex.tp_pointer(0, e.pointerId, x, y, 0, 1); } if (x < -10 || x > viewW + 10 || y < -10 || y > viewH + 10) { safeCancel(e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0); return; } ex.tp_pointer(t, e.pointerId, x, y, e.button === 2 ? 2 : 0, finger(e) ? 1 : 0); };
+    canvas.addEventListener('pointerup', e => { if (locked() && !finger(e)) { ex.tp_key(101, 0); return; } });
     canvas.addEventListener('pointerup', up(2));
     canvas.addEventListener('pointercancel', up(3));
     canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !e.buttons) { const [x, y] = pos(e); safeCancel(e.pointerId, x, y, 0, 0); } });
@@ -1303,6 +1324,17 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
        and stayed grey. Now the game starts again where it was as soon as it's back (it saves as you play). */
     let relaunching = false;
     function relaunch() { if (relaunching) return; relaunching = true; try { ex.tp_background(); } catch (e) {} setTimeout(() => location.reload(), 150); }
+    /* 5.0 (build 87): and when the browser never gives them back (graphics memory ran out), the screen stayed grey for good:
+       now, still gone after a moment with the game on the screen, it starts again by itself */
+    let goneT = 0;
+    setInterval(() => {
+      if (document.hidden || !gl.isContextLost || !gl.isContextLost()) { goneT = 0; return; }
+      if (++goneT < 3) return;
+      let k = []; try { k = JSON.parse(sessionStorage.getItem('tp.gone') || '[]').filter(t => Date.now() - t < 120000); } catch (e) {}
+      if (k.length >= 4) return;   /* (again and again: it isn't us; leave it) */
+      k.push(Date.now()); try { sessionStorage.setItem('tp.gone', JSON.stringify(k)); } catch (e) {}
+      relaunch();
+    }, 500);
     canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); try { ex.tp_background(); } catch (e2) {} }, false);
     canvas.addEventListener('webglcontextrestored', () => relaunch(), false);
     window.addEventListener('resize', resize);

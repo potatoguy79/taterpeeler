@@ -3037,3 +3037,7 @@ Get in the closet, with the birds	Wejdź do schowka, do ptaków
 Look at something else for a while	Popatrz chwilę gdzie indziej
 See if it went	Sprawdź, czy zniknęło
 Put the bird in the closet with the others	Zanieś ptaka do schowka, do innych
+Live TV	Telewizja na żywo
+What's on right now	Co teraz leci
+Rain until morning	Deszcz do rana
+No signal	Brak sygnału

@@ -3031,3 +3031,7 @@ Get in the closet, with the birds	Entre no depósito, com os pássaros
 Look at something else for a while	Olhe para outra coisa um pouco
 See if it went	Veja se sumiu
 Put the bird in the closet with the others	Ponha o pássaro no depósito com os outros
+Live TV	TV ao vivo
+What's on right now	O que está passando agora
+Rain until morning	Chuva até de manhã
+No signal	Sem sinal
