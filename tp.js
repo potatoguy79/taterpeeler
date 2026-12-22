@@ -547,6 +547,8 @@
     genFramebuffer: () => add(objs.fb, gl.createFramebuffer()),
     bindFramebuffer: (t, f) => gl.bindFramebuffer(t, objs.fb[f] || null),
     genRenderbuffer: () => add(objs.rb = objs.rb || [null], gl.createRenderbuffer()),
+    deleteRenderbuffer: x => { if (objs.rb && objs.rb[x]) gl.deleteRenderbuffer(objs.rb[x]); if (objs.rb) objs.rb[x] = null; },
+    deleteFramebuffer: x => { if (objs.fb[x]) gl.deleteFramebuffer(objs.fb[x]); objs.fb[x] = null; },
     bindRenderbuffer: (t, r) => gl.bindRenderbuffer(t, objs.rb[r] || null),
     renderbufferStorage: (t, f, w, h) => gl.renderbufferStorage(t, f, w, h),
     framebufferRenderbuffer: (t, a, rt, r) => gl.framebufferRenderbuffer(t, a, rt, objs.rb[r] || null),

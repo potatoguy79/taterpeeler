@@ -1,6 +1,13 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 82 | Dec 21, 2026
+- The iPhone, iPad, Mac and Windows apps are 5.0 now, with everything the website has. Get them from the download page. Your progress stays.
+- The download page says which version each app is.
+- Much faster on an iPad 1! It keeps the kitchen behind your potato as a picture instead of painting it again for every frame, and it does a lot less work to hold the peeler and write the text.
+- The potato pet dances to the jukebox for a bit, then takes a break, instead of dancing the whole time.
+- "Beta" is gone from Online, Cloud save and lobbies.
+
 == 81 | Dec 21, 2026
 - TaterPeeler is version 5.0 now, the biggest update yet! What's new has been rewritten for it.
 - New: design your own potato! Pick how long, fat, bent and bumpy it is, its colours outside and inside, and a pattern: stripes, dots, halves, a swirl or checks.
