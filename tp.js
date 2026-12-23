@@ -1218,6 +1218,7 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
   /* otherwise it adapts: if frames come too slowly the game draws at a lower resolution (the browser scales it up),
      and climbs back when there's room. The level a device settles on is remembered for next time. */
   let renderScale = RS_FIXED || (typeof perf.rs === 'number' ? Math.max(0.5, Math.min(1, perf.rs)) : (tinyScreen ? 0.75 : 1));
+  let smallView = false;   /* (a Rabbit R1: it keeps the look it has) */
   const perfWin = []; let perfGood = 0, perfSince = 0;
   function perfSample(dt) {
     if (RS_FIXED || minFrameMs > 0 || dt > 250 || document.hidden) return;
@@ -1227,7 +1228,7 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
     if (m > 26 && renderScale > 0.5) {
       renderScale = Math.max(0.5, Math.round(renderScale * 0.85 * 100) / 100); perfGood = 0;
       perf.rs = renderScale; savePerf(); resize();
-    } else if (m > 26 && renderScale <= 0.5 && quality > 0 && perf.q !== quality - 1) {
+    } else if (m > 26 && renderScale <= 0.5 && quality > 0 && !smallView && perf.q !== quality - 1) {
       perf.q = quality - 1; savePerf();   /* still slow at the lowest resolution: lighter settings from the next visit */
     } else if (m < 15 && renderScale < 1) {
       if (++perfGood >= 3) { renderScale = Math.min(1, Math.round(renderScale * 1.1 * 100) / 100); perfGood = 0; perf.rs = renderScale; savePerf(); resize(); }
@@ -1249,7 +1250,11 @@ const RS_FIXED = (() => { const v = +(new URLSearchParams(location.search).get('
     const [cw, ch] = viewSize();
     viewW = cw; viewH = ch;
     canvas.style.width = cw + 'px'; canvas.style.height = ch + 'px';
-    const dpr = Math.min(window.devicePixelRatio || 1, 2) * renderScale;
+    /* 5.0 (build 91): a very small screen (a Rabbit R1) never gets fewer dots than it has, or the writing turns to mush. Drawn finer
+       than it is instead, while the device keeps up: that's still a fraction of a phone's picture */
+    const real = window.devicePixelRatio || 1, dots = cw * ch * real * real, small = dots <= 330000 && !RS_FIXED;
+    smallView = small;
+    const dpr = small ? real * Math.max(1, Math.min(2, renderScale * 2, Math.sqrt(720000 / dots))) : Math.min(real, 2) * renderScale;
     const w = Math.max(1, Math.round(cw * dpr)), h = Math.max(1, Math.round(ch * dpr));
     if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
     if (ex) ex.tp_resize(w, h, w / cw);

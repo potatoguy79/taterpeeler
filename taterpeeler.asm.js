@@ -10757,39 +10757,42 @@ function asmFunc(imports) {
   return $7;
  }
  
- function ui_begin($0, $1, $2, $3, $4) {
+ function ui_begin($0, $1, $2, $3, $4, $5, $6) {
+  var $7 = 0;
   HEAPF32[160813] = $1;
   HEAPF32[160812] = $0;
   HEAPF32[160814] = $2;
   HEAPF32[160815] = $3;
   HEAPF32[160816] = $4;
-  HEAP32[160817] = 0;
-  HEAP32[160818] = 0;
-  HEAP32[160819] = 0;
+  HEAPF32[160817] = $5;
+  HEAPF32[160818] = $6;
+  HEAP32[0 + 643276 >> 2] = 0;
+  HEAP32[$7 + 643280 >> 2] = 0;
+  HEAP32[160821] = 0;
  }
  
  function ui_layer($0) {
-  HEAP32[160819] = ($0 | 0) != 0;
+  HEAP32[160821] = ($0 | 0) != 0;
  }
  
  function ui_flush($0) {
   var $1 = 0, $2 = Math_fround(0), $3 = 0, $4 = 0, $5 = 0, $6 = 0, $7 = 0, $8 = 0, $9 = 0, $10 = 0;
-  $7 = ($0 << 2) + 643268 | 0;
+  $7 = ($0 << 2) + 643276 | 0;
   $4 = HEAP32[$7 >> 2];
   if ($4) {
    $1 = HEAP32[160801];
    if ($1) {
     glUseProgram($1 | 0);
-    $2 = HEAPF32[160812];
-    glUniform2f(HEAP32[160802], Math_fround(Math_fround(HEAPF32[160815] * $2)), Math_fround(Math_fround($2 * HEAPF32[160816])));
+    $2 = HEAPF32[160814];
+    glUniform2f(HEAP32[160802], Math_fround(Math_fround(HEAPF32[160817] * $2)), Math_fround(Math_fround($2 * HEAPF32[160818])));
    }
    glUseProgram(HEAP32[160797]);
-   $2 = HEAPF32[160812];
-   glUniform2f(HEAP32[160798], Math_fround(Math_fround(HEAPF32[160815] * $2)), Math_fround(Math_fround($2 * HEAPF32[160816])));
+   $2 = HEAPF32[160814];
+   glUniform2f(HEAP32[160798], Math_fround(Math_fround(HEAPF32[160817] * $2)), Math_fround(Math_fround($2 * HEAPF32[160818])));
    glUniform1i(HEAP32[160799], 0);
    glUniform1i(HEAP32[160800], 1);
    glActiveTexture(33985);
-   $1 = HEAP32[160821];
+   $1 = HEAP32[160823];
    glBindTexture(3553, ($1 ? $1 : HEAP32[160796]) | 0);
    glActiveTexture(33984);
    glBindTexture(3553, HEAP32[160796]);
@@ -10798,8 +10801,8 @@ function asmFunc(imports) {
    glDepthMask(0);
    glEnable(3042);
    glBlendFuncSeparate(770, 771, 1, 771);
-   $1 = (HEAP32[160822] + 1 >>> 0) % 6 | 0;
-   HEAP32[160822] = $1;
+   $1 = (HEAP32[160824] + 1 >>> 0) % 6 | 0;
+   HEAP32[160824] = $1;
    glBindBuffer(34962, HEAP32[($1 << 2) + 643216 >> 2]);
    $0 = ($0 << 2) + 643240 | 0;
    glBufferData(34962, Math_imul($4, 40) | 0, HEAP32[$0 >> 2], 35040);
@@ -11597,34 +11600,34 @@ function asmFunc(imports) {
  
  function ui_halo($0, $1) {
   var $2 = 0, $3 = 0;
-  $3 = HEAP32[160823];
-  HEAP32[160823] = $0;
+  $3 = HEAP32[160825];
+  HEAP32[160825] = $0;
   if ($0) {
    $2 = HEAP32[$1 + 4 >> 2];
    $0 = 0;
-   HEAP32[$0 + 643296 >> 2] = HEAP32[$1 >> 2];
-   HEAP32[$0 + 643300 >> 2] = $2;
+   HEAP32[$0 + 643304 >> 2] = HEAP32[$1 >> 2];
+   HEAP32[$0 + 643308 >> 2] = $2;
    $1 = $1 + 8 | 0;
    $0 = HEAP32[$1 + 4 >> 2];
    $2 = 0;
-   HEAP32[$2 + 643304 >> 2] = HEAP32[$1 >> 2];
-   HEAP32[$2 + 643308 >> 2] = $0;
+   HEAP32[$2 + 643312 >> 2] = HEAP32[$1 >> 2];
+   HEAP32[$2 + 643316 >> 2] = $0;
   }
   return $3;
  }
  
  function ui_halo_set($0) {
   var $1 = 0;
-  $1 = HEAP32[160823];
-  HEAP32[160823] = $0;
+  $1 = HEAP32[160825];
+  HEAP32[160825] = $0;
   return $1;
  }
  
  function ui_text_n($0, $1, $2, $3, $4, $5, $6, $7) {
-  var $8 = 0, $9 = 0, $10 = 0, $11 = 0, $12 = Math_fround(0), $13 = Math_fround(0), $14 = Math_fround(0), $15 = 0, $16 = Math_fround(0), $17 = Math_fround(0), $18 = 0, $19 = Math_fround(0), $20 = Math_fround(0), $21 = Math_fround(0);
+  var $8 = 0, $9 = 0, $10 = 0, $11 = Math_fround(0), $12 = 0, $13 = Math_fround(0), $14 = Math_fround(0), $15 = Math_fround(0), $16 = 0, $17 = Math_fround(0), $18 = Math_fround(0), $19 = 0, $20 = Math_fround(0), $21 = Math_fround(0), $22 = Math_fround(0);
   $8 = __stack_pointer - 128 | 0;
   __stack_pointer = $8;
-  $15 = Math_imul($0, 7720);
+  $16 = Math_imul($0, 7720);
   $20 = ui_measure_n($0, $1, $6, $7);
   block2 : {
    block1 : {
@@ -11640,115 +11643,133 @@ function asmFunc(imports) {
    }
    $2 = Math_fround($2 - $20);
   }
-  $0 = $15 + 612304 | 0;
-  $16 = HEAPF32[160812];
-  $19 = Math_fround(Math_fround(48.0) / Math_fround($16 * $1));
-  $12 = HEAPF32[72952];
-  $13 = Math_fround(Math_fround(Math_fround($19 * Math_fround(.5)) / Math_fround($12 + $12)) * Math_fround(1.149999976158142));
-  $17 = $13 > Math_fround(.44999998807907104) ? Math_fround(.44999998807907104) : $13;
-  $13 = Math_fround(Math_fround(Math_fround(.4699999988079071) - $17) / Math_fround(1.399999976158142));
+  $0 = $16 + 612304 | 0;
+  $13 = HEAPF32[160814];
+  $21 = Math_fround($13 * $1);
+  $17 = Math_fround(Math_fround(48.0) / $21);
+  $11 = HEAPF32[72952];
+  $14 = Math_fround(Math_fround(Math_fround($17 * Math_fround(.5)) / Math_fround($11 + $11)) * Math_fround(1.149999976158142));
+  $18 = $14 > Math_fround(.44999998807907104) ? Math_fround(.44999998807907104) : $14;
+  $14 = Math_fround(Math_fround(Math_fround(.4699999988079071) - $18) / Math_fround(1.399999976158142));
   block3 : {
-   if (!HEAP32[160823]) {
+   if (!HEAP32[160825]) {
     break block3
    }
-   $14 = HEAPF32[$5 + 12 >> 2];
-   if (!($14 > Math_fround(.019999999552965164))) {
+   $15 = HEAPF32[$5 + 12 >> 2];
+   if (!($15 > Math_fround(.019999999552965164))) {
     break block3
    }
-   $15 = HEAP32[0 + 643304 >> 2];
-   $9 = HEAP32[$10 + 643308 >> 2];
+   $16 = HEAP32[0 + 643312 >> 2];
+   $9 = HEAP32[$10 + 643316 >> 2];
    $4 = $8 + 120 | 0;
-   $11 = $4;
-   HEAP32[$11 >> 2] = $15;
-   HEAP32[$11 + 4 >> 2] = $9;
-   $15 = HEAP32[0 + 643296 >> 2];
-   $11 = HEAP32[$10 + 643300 >> 2];
-   HEAP32[$8 + 112 >> 2] = $15;
-   HEAP32[$8 + 116 >> 2] = $11;
-   $14 = Math_fround($14 * Math_fround(1.149999976158142));
-   HEAPF32[$8 + 124 >> 2] = ($14 > Math_fround(1.0) ? Math_fround(1.0) : $14) * HEAPF32[$8 + 124 >> 2];
-   $12 = Math_fround(Math_fround(Math_fround(Math_fround($16 * Math_fround(2.5)) * $19) * Math_fround(.5)) / $12);
-   $12 = $12 < $13 ? $12 : $13;
-   $12 = $12 < Math_fround(0.0) ? Math_fround(0.0) : $12;
-   $16 = Math_fround($12 * Math_fround(.4000000059604645));
+   $12 = $4;
+   HEAP32[$12 >> 2] = $16;
+   HEAP32[$12 + 4 >> 2] = $9;
+   $16 = HEAP32[0 + 643304 >> 2];
+   $12 = HEAP32[$10 + 643308 >> 2];
+   HEAP32[$8 + 112 >> 2] = $16;
+   HEAP32[$8 + 116 >> 2] = $12;
+   $15 = Math_fround($15 * Math_fround(1.149999976158142));
+   HEAPF32[$8 + 124 >> 2] = ($15 > Math_fround(1.0) ? Math_fround(1.0) : $15) * HEAPF32[$8 + 124 >> 2];
+   $11 = Math_fround(Math_fround(Math_fround(Math_fround($13 * Math_fround(2.5)) * $17) * Math_fround(.5)) / $11);
+   $11 = $11 < $14 ? $11 : $14;
+   $11 = $11 < Math_fround(0.0) ? Math_fround(0.0) : $11;
+   $13 = Math_fround($11 * Math_fround(.4000000059604645));
    if ($1 < Math_fround(26.0)) {
     $10 = $4;
-    $18 = HEAP32[$10 >> 2];
+    $19 = HEAP32[$10 >> 2];
     $9 = HEAP32[$10 + 4 >> 2];
-    $15 = $8 + 104 | 0;
-    $11 = $15;
-    HEAP32[$11 >> 2] = $18;
-    HEAP32[$11 + 4 >> 2] = $9;
+    $16 = $8 + 104 | 0;
+    $12 = $16;
+    HEAP32[$12 >> 2] = $19;
+    HEAP32[$12 + 4 >> 2] = $9;
     HEAPF32[$8 + 108 >> 2] = HEAPF32[$8 + 108 >> 2] * Math_fround(.550000011920929);
-    $10 = $11;
-    $18 = HEAP32[$10 >> 2];
-    $11 = HEAP32[$10 + 4 >> 2];
+    $10 = $12;
+    $19 = HEAP32[$10 >> 2];
+    $12 = HEAP32[$10 + 4 >> 2];
     $9 = $8 + 88 | 0;
-    HEAP32[$9 >> 2] = $18;
-    HEAP32[$9 + 4 >> 2] = $11;
+    HEAP32[$9 >> 2] = $19;
+    HEAP32[$9 + 4 >> 2] = $12;
     $9 = HEAP32[$8 + 116 >> 2];
     $10 = HEAP32[$8 + 112 >> 2];
     HEAP32[$8 + 96 >> 2] = $10;
     HEAP32[$8 + 100 >> 2] = $9;
     HEAP32[$8 + 80 >> 2] = $10;
     HEAP32[$8 + 84 >> 2] = $9;
-    $19 = Math_fround($2 + Math_fround(-.8999999761581421));
-    $14 = Math_fround($3 + Math_fround(-.8999999761581421));
-    text_pass($0, $1, $19, $14, $8 + 80 | 0, $6, $7, $17, $12, $16, $13);
-    $10 = $15;
-    $18 = HEAP32[$10 >> 2];
-    $11 = HEAP32[$10 + 4 >> 2];
+    $17 = Math_fround($2 + Math_fround(-.8999999761581421));
+    $15 = Math_fround($3 + Math_fround(-.8999999761581421));
+    text_pass($0, $1, $17, $15, $8 + 80 | 0, $6, $7, $18, $11, $13, $14);
+    $10 = $16;
+    $19 = HEAP32[$10 >> 2];
+    $12 = HEAP32[$10 + 4 >> 2];
     $9 = $8 + 72 | 0;
-    HEAP32[$9 >> 2] = $18;
-    HEAP32[$9 + 4 >> 2] = $11;
+    HEAP32[$9 >> 2] = $19;
+    HEAP32[$9 + 4 >> 2] = $12;
     $9 = HEAP32[$8 + 100 >> 2];
     HEAP32[$8 + 64 >> 2] = HEAP32[$8 + 96 >> 2];
     HEAP32[$8 + 68 >> 2] = $9;
-    $21 = Math_fround($2 + Math_fround(.8999999761581421));
-    text_pass($0, $1, $21, $14, $8 - -64 | 0, $6, $7, $17, $12, $16, $13);
-    $18 = HEAP32[$10 >> 2];
-    $11 = HEAP32[$10 + 4 >> 2];
+    $22 = Math_fround($2 + Math_fround(.8999999761581421));
+    text_pass($0, $1, $22, $15, $8 - -64 | 0, $6, $7, $18, $11, $13, $14);
+    $19 = HEAP32[$10 >> 2];
+    $12 = HEAP32[$10 + 4 >> 2];
     $9 = $8 + 56 | 0;
-    HEAP32[$9 >> 2] = $18;
-    HEAP32[$9 + 4 >> 2] = $11;
+    HEAP32[$9 >> 2] = $19;
+    HEAP32[$9 + 4 >> 2] = $12;
     $9 = HEAP32[$8 + 100 >> 2];
     HEAP32[$8 + 48 >> 2] = HEAP32[$8 + 96 >> 2];
     HEAP32[$8 + 52 >> 2] = $9;
-    $14 = Math_fround($3 + Math_fround(.8999999761581421));
-    text_pass($0, $1, $19, $14, $8 + 48 | 0, $6, $7, $17, $12, $16, $13);
-    $15 = HEAP32[$10 >> 2];
-    $11 = HEAP32[$10 + 4 >> 2];
+    $15 = Math_fround($3 + Math_fround(.8999999761581421));
+    text_pass($0, $1, $17, $15, $8 + 48 | 0, $6, $7, $18, $11, $13, $14);
+    $16 = HEAP32[$10 >> 2];
+    $12 = HEAP32[$10 + 4 >> 2];
     $9 = $8 + 40 | 0;
-    HEAP32[$9 >> 2] = $15;
-    HEAP32[$9 + 4 >> 2] = $11;
+    HEAP32[$9 >> 2] = $16;
+    HEAP32[$9 + 4 >> 2] = $12;
     $9 = HEAP32[$8 + 100 >> 2];
     HEAP32[$8 + 32 >> 2] = HEAP32[$8 + 96 >> 2];
     HEAP32[$8 + 36 >> 2] = $9;
-    text_pass($0, $1, $21, $14, $8 + 32 | 0, $6, $7, $17, $12, $16, $13);
+    text_pass($0, $1, $22, $15, $8 + 32 | 0, $6, $7, $18, $11, $13, $14);
    }
    $10 = $4;
    $4 = HEAP32[$10 >> 2];
-   $11 = HEAP32[$10 + 4 >> 2];
+   $12 = HEAP32[$10 + 4 >> 2];
    $9 = $8 + 24 | 0;
    HEAP32[$9 >> 2] = $4;
-   HEAP32[$9 + 4 >> 2] = $11;
+   HEAP32[$9 + 4 >> 2] = $12;
    $9 = HEAP32[$8 + 116 >> 2];
    HEAP32[$8 + 16 >> 2] = HEAP32[$8 + 112 >> 2];
    HEAP32[$8 + 20 >> 2] = $9;
-   text_pass($0, $1, $2, $3, $8 + 16 | 0, $6, $7, $17, $12, $16, $13);
+   text_pass($0, $1, $2, $3, $8 + 16 | 0, $6, $7, $18, $11, $13, $14);
+  }
+  $11 = Math_fround(0.0);
+  block5 : {
+   if (!($21 < Math_fround(20.0))) {
+    break block5
+   }
+   $13 = HEAPF32[160812];
+   $11 = Math_fround(0.0);
+   if (!($13 < Math_fround(500.0))) {
+    break block5
+   }
+   $17 = HEAPF32[160814];
+   $11 = Math_fround(0.0);
+   if (!(Math_fround($17 * Math_fround($17 * Math_fround($13 * HEAPF32[160813]))) < Math_fround(76.0e4))) {
+    break block5
+   }
+   $11 = Math_fround(Math_fround(Math_fround($21 / Math_fround(-20.0)) + Math_fround(1.0)) * Math_fround(.12999999523162842));
   }
   $10 = $5 + 8 | 0;
   $4 = HEAP32[$10 >> 2];
-  $11 = HEAP32[$10 + 4 >> 2];
+  $12 = HEAP32[$10 + 4 >> 2];
   $9 = $8 + 8 | 0;
   HEAP32[$9 >> 2] = $4;
-  HEAP32[$9 + 4 >> 2] = $11;
+  HEAP32[$9 + 4 >> 2] = $12;
   $10 = $5;
   $4 = HEAP32[$10 >> 2];
   $9 = HEAP32[$10 + 4 >> 2];
   HEAP32[$8 >> 2] = $4;
   HEAP32[$8 + 4 >> 2] = $9;
-  text_pass($0, $1, $2, $3, $8, $6, $7, $17, Math_fround(0.0), Math_fround(0.0), $13);
+  text_pass($0, $1, $2, $3, $8, $6, $7, $18, $11, Math_fround(0.0), $14);
   __stack_pointer = $8 + 128 | 0;
   return $20;
  }
@@ -11886,19 +11907,19 @@ function asmFunc(imports) {
   var $14 = Math_fround(0), $15 = 0, $16 = 0, $17 = 0, $18 = 0, $19 = 0;
   $15 = __stack_pointer - 128 | 0;
   __stack_pointer = $15;
-  $14 = HEAPF32[160813];
+  $14 = HEAPF32[160815];
   block : {
    if (Math_fround(-$14) > ($0 > $2 ? $0 : $2)) {
     break block
    }
-   if (Math_fround(HEAPF32[160815] - $14) < ($0 < $2 ? $0 : $2)) {
+   if (Math_fround(HEAPF32[160817] - $14) < ($0 < $2 ? $0 : $2)) {
     break block
    }
-   $14 = HEAPF32[160814];
+   $14 = HEAPF32[160816];
    if (Math_fround(-$14) > ($1 > $3 ? $1 : $3)) {
     break block
    }
-   if (Math_fround(HEAPF32[160816] - $14) < ($1 < $3 ? $1 : $3)) {
+   if (Math_fround(HEAPF32[160818] - $14) < ($1 < $3 ? $1 : $3)) {
     break block
    }
    $19 = alloc6();
@@ -11971,9 +11992,9 @@ function asmFunc(imports) {
    HEAPF32[$15 >> 2] = $5;
    while (1) {
     $8 = $18 + $19 | 0;
-    $2 = HEAPF32[160812];
-    HEAPF32[$8 >> 2] = Math_fround(HEAPF32[$17 + ($15 + 96 | 0) >> 2] + HEAPF32[160813]) * $2;
-    $0 = HEAPF32[160814];
+    $2 = HEAPF32[160814];
+    HEAPF32[$8 >> 2] = Math_fround(HEAPF32[$17 + ($15 + 96 | 0) >> 2] + HEAPF32[160815]) * $2;
+    $0 = HEAPF32[160816];
     HEAPF32[$8 + 12 >> 2] = HEAPF32[$15 + $17 >> 2];
     HEAPF32[$8 + 8 >> 2] = HEAPF32[$17 + ($15 + 32 | 0) >> 2];
     HEAPF32[$8 + 4 >> 2] = $2 * Math_fround($0 + HEAPF32[$17 + ($15 - -64 | 0) >> 2]);
@@ -12026,7 +12047,7 @@ function asmFunc(imports) {
    if (!HEAP32[$0 + 44 >> 2]) {
     break block
    }
-   $10 = HEAPF32[160812];
+   $10 = HEAPF32[160814];
    $14 = Math_fround(Math_fround(48.0) / Math_fround($10 * $3));
    $6 = HEAPF32[72952];
    $12 = Math_fround(Math_fround(Math_fround($14 * Math_fround(.5)) / Math_fround($6 + $6)) * Math_fround(1.2000000476837158));
@@ -12035,15 +12056,15 @@ function asmFunc(imports) {
    $2 = Math_fround($8 + $2);
    $1 = Math_fround($1 - $8);
    block1 : {
-    if (!HEAP32[160823]) {
+    if (!HEAP32[160825]) {
      break block1
     }
     $8 = HEAPF32[$4 + 12 >> 2];
     if (!($8 > Math_fround(.019999999552965164))) {
      break block1
     }
-    $13 = HEAP32[0 + 643304 >> 2];
-    $7 = HEAP32[$11 + 643308 >> 2];
+    $13 = HEAP32[0 + 643312 >> 2];
+    $7 = HEAP32[$11 + 643316 >> 2];
     $9 = $5 + 40 | 0;
     HEAP32[$9 >> 2] = $13;
     HEAP32[$9 + 4 >> 2] = $7;
@@ -12062,8 +12083,8 @@ function asmFunc(imports) {
     $7 = $5 + 24 | 0;
     HEAP32[$7 >> 2] = $13;
     HEAP32[$7 + 4 >> 2] = $9;
-    $13 = HEAP32[0 + 643296 >> 2];
-    $7 = HEAP32[$11 + 643300 >> 2];
+    $13 = HEAP32[0 + 643304 >> 2];
+    $7 = HEAP32[$11 + 643308 >> 2];
     HEAP32[$5 + 32 >> 2] = $13;
     HEAP32[$5 + 36 >> 2] = $7;
     HEAP32[$5 + 16 >> 2] = $13;
@@ -12100,12 +12121,12 @@ function asmFunc(imports) {
  
  function alloc6() {
   var $0 = 0, $1 = 0, $2 = 0, $3 = 0, $4 = 0;
-  $2 = HEAP32[160819];
+  $2 = HEAP32[160821];
   $1 = $2 << 2;
-  $4 = HEAP32[$1 + 643268 >> 2];
+  $4 = HEAP32[$1 + 643276 >> 2];
   $0 = $4 + 6 | 0;
-  if (($0 | 0) > HEAP32[160820]) {
-   HEAP32[160820] = $0
+  if (($0 | 0) > HEAP32[160822]) {
+   HEAP32[160822] = $0
   }
   $1 = HEAP32[$1 + 291812 >> 2];
   block3 : {
@@ -12122,16 +12143,16 @@ function asmFunc(imports) {
     if (!$3) {
      break block3
     }
-    $0 = HEAP32[160819] << 2;
-    memcpy($3, HEAP32[$0 + 643240 >> 2], Math_imul(HEAP32[$0 + 643268 >> 2], 40));
-    $2 = HEAP32[160819];
+    $0 = HEAP32[160821] << 2;
+    memcpy($3, HEAP32[$0 + 643240 >> 2], Math_imul(HEAP32[$0 + 643276 >> 2], 40));
+    $2 = HEAP32[160821];
     $0 = $2 << 2;
     HEAP32[$0 + 643240 >> 2] = $3;
     HEAP32[$0 + 291812 >> 2] = $1 << 1;
-    $4 = HEAP32[$0 + 643268 >> 2];
+    $4 = HEAP32[$0 + 643276 >> 2];
     $0 = $4 + 6 | 0;
    }
-   HEAP32[($2 << 2) + 643268 >> 2] = $0;
+   HEAP32[($2 << 2) + 643276 >> 2] = $0;
    $0 = Math_imul($4, 40) + $3 | 0;
   }
   return $0;
@@ -12145,7 +12166,7 @@ function asmFunc(imports) {
    if (HEAPF32[$2 + 12 >> 2] <= Math_fround(1.0000000474974513e-03)) {
     break block
    }
-   $6 = HEAPF32[160812];
+   $6 = HEAPF32[160814];
    $8 = Math_fround($6 * $1);
    $11 = HEAPF32[$0 + 8 >> 2];
    $1 = Math_fround($6 * Math_fround($11 * Math_fround(.5)));
@@ -12197,7 +12218,7 @@ function asmFunc(imports) {
   var $8 = 0, $9 = 0, $10 = 0, $11 = Math_fround(0), $12 = Math_fround(0), $13 = Math_fround(0), $14 = Math_fround(0), $15 = Math_fround(0), $16 = Math_fround(0), $17 = Math_fround(0), $18 = Math_fround(0), $19 = Math_fround(0), $20 = Math_fround(0), $21 = 0, $22 = Math_fround(0), $23 = Math_fround(0), $24 = Math_fround(0), $25 = Math_fround(0), $26 = Math_fround(0), $27 = 0, $28 = Math_fround(0);
   $10 = __stack_pointer - 304 | 0;
   __stack_pointer = $10;
-  $13 = HEAPF32[160812];
+  $13 = HEAPF32[160814];
   $11 = Math_fround(Math_fround(1.0) / $13);
   $16 = HEAPF32[$0 >> 2];
   $12 = HEAPF32[$0 + 8 >> 2];
@@ -12322,7 +12343,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 240 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 244 >> 2] = $9;
-    $12 = HEAPF32[160812];
+    $12 = HEAPF32[160814];
     quad($20, $11, $15, $7, Math_fround(Math_fround($20 - $16) * $12), Math_fround(Math_fround($11 - $14) * $12), Math_fround(Math_fround($15 - $16) * $12), Math_fround(Math_fround($7 - $14) * $12), $10 + 240 | 0, $2, $3, $4, $5, $6);
    }
    $21 = $17 >= $19;
@@ -12355,7 +12376,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 208 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 212 >> 2] = $9;
-    $12 = HEAPF32[160812];
+    $12 = HEAPF32[160814];
     quad($17, $11, $19, $7, Math_fround(Math_fround($17 - $16) * $12), Math_fround(Math_fround($11 - $14) * $12), Math_fround(Math_fround($19 - $16) * $12), Math_fround(Math_fround($7 - $14) * $12), $10 + 208 | 0, $2, $3, $4, $5, $6);
    }
    block8 : {
@@ -12387,7 +12408,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 176 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 180 >> 2] = $9;
-    $12 = HEAPF32[160812];
+    $12 = HEAPF32[160814];
     quad($20, $13, $15, $18, Math_fround(Math_fround($20 - $16) * $12), Math_fround(Math_fround($13 - $14) * $12), Math_fround(Math_fround($15 - $16) * $12), Math_fround(Math_fround($18 - $14) * $12), $10 + 176 | 0, $2, $3, $4, $5, $6);
    }
    block10 : {
@@ -12419,7 +12440,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 144 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 148 >> 2] = $9;
-    $12 = HEAPF32[160812];
+    $12 = HEAPF32[160814];
     quad($17, $13, $19, $18, Math_fround(Math_fround($17 - $16) * $12), Math_fround(Math_fround($13 - $14) * $12), Math_fround(Math_fround($19 - $16) * $12), Math_fround(Math_fround($18 - $14) * $12), $10 + 144 | 0, $2, $3, $4, $5, $6);
    }
    $0 = $15 >= $17;
@@ -12452,7 +12473,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 112 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 116 >> 2] = $9;
-    $12 = HEAPF32[160812];
+    $12 = HEAPF32[160814];
     quad($15, $11, $17, $24, Math_fround(Math_fround($15 - $16) * $12), Math_fround(Math_fround($11 - $14) * $12), Math_fround(Math_fround($17 - $16) * $12), Math_fround(Math_fround($24 - $14) * $12), $10 + 112 | 0, $2, $3, $4, $5, $6);
    }
    block14 : {
@@ -12484,7 +12505,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 80 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 84 >> 2] = $9;
-    $11 = HEAPF32[160812];
+    $11 = HEAPF32[160814];
     quad($15, $23, $17, $18, Math_fround(Math_fround($15 - $16) * $11), Math_fround(Math_fround($23 - $14) * $11), Math_fround(Math_fround($17 - $16) * $11), Math_fround(Math_fround($18 - $14) * $11), $10 + 80 | 0, $2, $3, $4, $5, $6);
    }
    block16 : {
@@ -12516,7 +12537,7 @@ function asmFunc(imports) {
     $9 = HEAP32[$1 + 4 >> 2];
     HEAP32[$10 + 48 >> 2] = HEAP32[$1 >> 2];
     HEAP32[$10 + 52 >> 2] = $9;
-    $11 = HEAPF32[160812];
+    $11 = HEAPF32[160814];
     quad($20, $7, $25, $13, Math_fround(Math_fround($20 - $16) * $11), Math_fround(Math_fround($7 - $14) * $11), Math_fround(Math_fround($25 - $16) * $11), Math_fround(Math_fround($13 - $14) * $11), $10 + 48 | 0, $2, $3, $4, $5, $6);
    }
    $21 = 1;
@@ -12548,7 +12569,7 @@ function asmFunc(imports) {
    $9 = HEAP32[$1 + 4 >> 2];
    HEAP32[$10 + 16 >> 2] = HEAP32[$1 >> 2];
    HEAP32[$10 + 20 >> 2] = $9;
-   $11 = HEAPF32[160812];
+   $11 = HEAPF32[160814];
    quad($22, $7, $19, $13, Math_fround(Math_fround($22 - $16) * $11), Math_fround(Math_fround($7 - $14) * $11), Math_fround(Math_fround($19 - $16) * $11), Math_fround(Math_fround($13 - $14) * $11), $10 + 16 | 0, $2, $3, $4, $5, $6);
   }
   __stack_pointer = $10 + 304 | 0;
@@ -12589,7 +12610,7 @@ function asmFunc(imports) {
    $6 = HEAP32[$4 + 4 >> 2];
    HEAP32[$5 + 16 >> 2] = $12;
    HEAP32[$5 + 20 >> 2] = $6;
-   $7 = HEAPF32[160812];
+   $7 = HEAPF32[160814];
    $10 = Math_fround($7 * $1);
    $1 = Math_fround($7 * Math_fround($13 * Math_fround(.5)));
    $9 = Math_fround($7 * Math_fround($14 * Math_fround(.5)));
@@ -12631,7 +12652,7 @@ function asmFunc(imports) {
   $7 = HEAP32[$4 + 4 >> 2];
   HEAP32[$5 >> 2] = HEAP32[$4 >> 2];
   HEAP32[$5 + 4 >> 2] = $7;
-  $9 = HEAPF32[160812];
+  $9 = HEAPF32[160814];
   $8 = Math_fround(Math_fround(1.0) / $9);
   $11 = Math_fround(Math_fround($0 - $2) - $8);
   $12 = Math_fround(Math_fround($1 - $3) - $8);
@@ -12656,7 +12677,7 @@ function asmFunc(imports) {
   $8 = HEAP32[$5 + 4 >> 2];
   HEAP32[$6 >> 2] = HEAP32[$5 >> 2];
   HEAP32[$6 + 4 >> 2] = $8;
-  $9 = HEAPF32[160812];
+  $9 = HEAPF32[160814];
   $10 = Math_fround(Math_fround(1.0) / $9);
   $12 = Math_fround(Math_fround($0 - $2) - $10);
   $13 = Math_fround(Math_fround($1 - $3) - $10);
@@ -12704,7 +12725,7 @@ function asmFunc(imports) {
    if (HEAPF32[$3 + 12 >> 2] <= Math_fround(1.0000000474974513e-03)) {
     break block
    }
-   $9 = HEAP32[160821];
+   $9 = HEAP32[160823];
    block1 : {
     if (!$9) {
      break block1
@@ -12712,9 +12733,9 @@ function asmFunc(imports) {
     if (($0 | 0) == ($9 | 0)) {
      break block1
     }
-    ui_flush(HEAP32[160819]);
+    ui_flush(HEAP32[160821]);
    }
-   HEAP32[160821] = $0;
+   HEAP32[160823] = $0;
    $5 = HEAPF32[$1 >> 2];
    $7 = HEAPF32[$1 + 4 >> 2];
    $6 = HEAPF32[$1 + 8 >> 2];
@@ -12732,7 +12753,7 @@ function asmFunc(imports) {
    $11 = $7;
    $12 = Math_fround($6 + $5);
    $13 = Math_fround($8 + $7);
-   $5 = HEAPF32[160812];
+   $5 = HEAPF32[160814];
    $7 = Math_fround($5 * $2);
    $2 = Math_fround($5 * Math_fround($6 * Math_fround(.5)));
    $6 = Math_fround($5 * Math_fround($8 * Math_fround(.5)));
@@ -12753,10 +12774,10 @@ function asmFunc(imports) {
    if (HEAPF32[$2 + 12 >> 2] <= Math_fround(1.0000000474974513e-03)) {
     break block
    }
-   $7 = HEAP32[160821];
-   $4 = HEAP32[160819];
+   $7 = HEAP32[160823];
+   $4 = HEAP32[160821];
    ui_flush($4);
-   HEAP32[160821] = $0;
+   HEAP32[160823] = $0;
    $5 = HEAPF32[$1 >> 2];
    $8 = HEAPF32[$1 + 8 >> 2];
    $6 = HEAPF32[$1 + 4 >> 2];
@@ -12772,7 +12793,7 @@ function asmFunc(imports) {
    HEAP32[$3 + 4 >> 2] = $1;
    quad($5, $6, Math_fround($5 + $8), Math_fround($6 + $9), Math_fround(0.0), Math_fround(0.0), Math_fround(1.0), Math_fround(1.0), $3, Math_fround(9.0), Math_fround(0.0), Math_fround(0.0), Math_fround(0.0), Math_fround(0.0));
    ui_flush($4);
-   HEAP32[160821] = $7;
+   HEAP32[160823] = $7;
   }
   __stack_pointer = $3 + 16 | 0;
  }
@@ -12788,10 +12809,10 @@ function asmFunc(imports) {
    if (HEAPF32[$6 + 12 >> 2] <= Math_fround(1.0000000474974513e-03)) {
     break block
    }
-   $11 = HEAP32[160821];
-   $8 = HEAP32[160819];
+   $11 = HEAP32[160823];
+   $8 = HEAP32[160821];
    ui_flush($8);
-   HEAP32[160821] = $0;
+   HEAP32[160823] = $0;
    $9 = HEAPF32[$1 >> 2];
    $12 = HEAPF32[$1 + 8 >> 2];
    $10 = HEAPF32[$1 + 4 >> 2];
@@ -12807,15 +12828,15 @@ function asmFunc(imports) {
    HEAP32[$7 + 4 >> 2] = $1;
    quad($9, $10, Math_fround($9 + $12), Math_fround($10 + $13), $2, $3, $4, $5, $7, Math_fround(9.0), Math_fround(0.0), Math_fround(0.0), Math_fround(0.0), Math_fround(0.0));
    ui_flush($8);
-   HEAP32[160821] = $11;
+   HEAP32[160823] = $11;
   }
   __stack_pointer = $7 + 16 | 0;
  }
  
  function ui_clip($0) {
   var $1 = Math_fround(0), $2 = 0, $3 = Math_fround(0), $4 = 0, $5 = 0, $6 = Math_fround(0), $7 = Math_fround(0), $8 = Math_fround(0), $9 = Math_fround(0);
-  ui_flush(HEAP32[160819]);
-  $4 = HEAP32[160828];
+  ui_flush(HEAP32[160821]);
+  $4 = HEAP32[160830];
   block1 : {
    if ($4) {
     $1 = HEAPF32[$0 + 4 >> 2];
@@ -12839,7 +12860,7 @@ function asmFunc(imports) {
      break block1
     }
    }
-   HEAP32[160828] = $4 + 1;
+   HEAP32[160830] = $4 + 1;
    $5 = HEAP32[$0 + 4 >> 2];
    $4 = $4 << 4;
    $2 = $4 + 643328 | 0;
@@ -12856,7 +12877,7 @@ function asmFunc(imports) {
  
  function clip_apply() {
   var $0 = 0, $1 = Math_fround(0), $2 = Math_fround(0), $3 = 0, $4 = Math_fround(0), $5 = Math_fround(0), $6 = Math_fround(0), $7 = 0, $8 = Math_fround(0), $9 = Math_fround(0), $10 = Math_fround(0), $11 = Math_fround(0), $12 = 0;
-  $0 = HEAP32[160828];
+  $0 = HEAP32[160830];
   if (!$0) {
    glDisable(3089);
    return;
@@ -12866,10 +12887,10 @@ function asmFunc(imports) {
   $4 = HEAPF32[$0 + 643312 >> 2];
   $5 = HEAPF32[$0 + 643324 >> 2];
   $2 = HEAPF32[$0 + 643316 >> 2];
-  $8 = HEAPF32[160813];
-  $6 = HEAPF32[160816];
-  $1 = HEAPF32[160812];
-  $9 = HEAPF32[160814];
+  $8 = HEAPF32[160815];
+  $6 = HEAPF32[160818];
+  $1 = HEAPF32[160814];
+  $9 = HEAPF32[160816];
   glEnable(3089);
   $5 = Math_fround($1 * Math_fround($9 + Math_fround($2 + $5)));
   $10 = Math_fround($5 + Math_fround(.5));
@@ -12917,10 +12938,10 @@ function asmFunc(imports) {
  
  function ui_clip_off() {
   var $0 = 0;
-  ui_flush(HEAP32[160819]);
-  $0 = HEAP32[160828];
+  ui_flush(HEAP32[160821]);
+  $0 = HEAP32[160830];
   if (($0 | 0) > 0) {
-   HEAP32[160828] = $0 - 1
+   HEAP32[160830] = $0 - 1
   }
   clip_apply();
  }
@@ -12937,11 +12958,11 @@ function asmFunc(imports) {
    }
    $8 = HEAPF32[$0 + 4 >> 2];
    $7 = Math_fround($8 + HEAPF32[$0 + 12 >> 2]);
-   $3 = HEAPF32[160814];
+   $3 = HEAPF32[160816];
    if ($7 < Math_fround(-$3)) {
     break block1
    }
-   if (Math_fround(HEAPF32[160816] - $3) < $8) {
+   if (Math_fround(HEAPF32[160818] - $3) < $8) {
     break block1
    }
    $14 = alloc6();
@@ -12963,9 +12984,9 @@ function asmFunc(imports) {
    HEAPF32[$4 + 4 >> 2] = $8;
    HEAPF32[$4 >> 2] = $8;
    $15 = HEAP32[160801] ? Math_fround(6.0) : Math_fround(1.0);
-   $16 = HEAPF32[160814];
-   $7 = HEAPF32[160812];
-   $17 = HEAPF32[160813];
+   $16 = HEAPF32[160816];
+   $7 = HEAPF32[160814];
+   $17 = HEAPF32[160815];
    while (1) {
     $0 = $10 + $14 | 0;
     $5 = $0 + 32 | 0;
@@ -13049,7 +13070,7 @@ function asmFunc(imports) {
    if (HEAPF32[$6 + 12 >> 2] <= Math_fround(1.0000000474974513e-03)) {
     break block
    }
-   $8 = HEAP32[160821];
+   $8 = HEAP32[160823];
    block1 : {
     if (!$8) {
      break block1
@@ -13057,9 +13078,9 @@ function asmFunc(imports) {
     if (($0 | 0) == ($8 | 0)) {
      break block1
     }
-    ui_flush(HEAP32[160819]);
+    ui_flush(HEAP32[160821]);
    }
-   HEAP32[160821] = $0;
+   HEAP32[160823] = $0;
    $9 = HEAPF32[$1 >> 2];
    $11 = HEAPF32[$1 + 8 >> 2];
    $10 = HEAPF32[$1 + 4 >> 2];
@@ -13086,11 +13107,11 @@ function asmFunc(imports) {
    if (HEAPF32[$0 + 12 >> 2] <= Math_fround(1.0000000474974513e-03)) {
     break block
    }
-   $7 = HEAPF32[160816];
-   $4 = HEAPF32[160814];
+   $7 = HEAPF32[160818];
+   $4 = HEAPF32[160816];
    $8 = Math_fround($7 - $4);
-   $9 = HEAPF32[160815];
-   $5 = HEAPF32[160813];
+   $9 = HEAPF32[160817];
+   $5 = HEAPF32[160815];
    $10 = Math_fround($9 - $5);
    $4 = Math_fround(-$4);
    $5 = Math_fround(-$5);
@@ -13117,7 +13138,7 @@ function asmFunc(imports) {
    HEAP32[$1 >> 2] = HEAP32[$0 >> 2];
    HEAP32[$1 + 4 >> 2] = $3;
    $11 = $4;
-   $4 = HEAPF32[160812];
+   $4 = HEAPF32[160814];
    quad($5, $11, $10, $8, Math_fround(0.0), Math_fround(0.0), Math_fround(1.0), Math_fround(1.0), $1, Math_fround(1.0), Math_fround(0.0), Math_fround($9 * $4), Math_fround($7 * $4), Math_fround(0.0));
   }
   __stack_pointer = $1 + 32 | 0;
@@ -60177,8 +60198,8 @@ function asmFunc(imports) {
                                         $2 = HEAPF32[333592];
                                         break block93;
                                        }
-                                       $0 = HEAP32[160820];
-                                       HEAP32[160820] = 0;
+                                       $0 = HEAP32[160822];
+                                       HEAP32[160822] = 0;
                                        $2 = Math_fround(($0 >>> 0) / 6 | 0);
                                        break block93;
                                       case 98:
@@ -86712,7 +86733,9 @@ function asmFunc(imports) {
        glDisable(3089);
        glClearColor(Math_fround(Math_fround(0.0)), Math_fround(Math_fround(0.0)), Math_fround(Math_fround(0.0)), Math_fround(Math_fround(1.0)));
        glClear(16384);
-       ui_begin(Math_fround(1.0), Math_fround(0.0), Math_fround(0.0), Math_fround(HEAP32[383035]), Math_fround(HEAP32[383036]));
+       $9 = Math_fround(HEAP32[383035]);
+       $2 = Math_fround(HEAP32[383036]);
+       ui_begin($9, $2, Math_fround(1.0), Math_fround(0.0), Math_fround(0.0), $9, $2);
        ui_layer(0);
        $17 = ui_halo_set(0);
        tv_draw();
@@ -86768,7 +86791,9 @@ function asmFunc(imports) {
        glDisable(3089);
        glClearColor(Math_fround(Math_fround(0.0)), Math_fround(Math_fround(0.0)), Math_fround(Math_fround(0.0)), Math_fround(Math_fround(1.0)));
        glClear(16384);
-       ui_begin(Math_fround(1.0), Math_fround(0.0), Math_fround(0.0), Math_fround(HEAP32[385346]), Math_fround(HEAP32[385347]));
+       $9 = Math_fround(HEAP32[385346]);
+       $2 = Math_fround(HEAP32[385347]);
+       ui_begin($9, $2, Math_fround(1.0), Math_fround(0.0), Math_fround(0.0), $9, $2);
        ui_layer(0);
        $17 = ui_halo_set(0);
        $3 = $6 + 2936 | 0;
@@ -107854,7 +107879,9 @@ function asmFunc(imports) {
       }
       break;
      };
-     ui_begin(HEAPF32[226623], Math_fround(0.0), Math_fround(0.0), HEAPF32[226621], HEAPF32[226622]);
+     $4 = HEAPF32[226621];
+     $2 = HEAPF32[226622];
+     ui_begin($4, $2, HEAPF32[226623], Math_fround(0.0), Math_fround(0.0), $4, $2);
      ui_layer(0);
      $8 = HEAP32[300547];
      $53 = $8 ? Math_fround(.09999999403953552) : Math_fround(.41999998688697815);
@@ -109141,12 +109168,14 @@ function asmFunc(imports) {
    }
    $58 = HEAPF32[226621];
    $4 = HEAPF32[334385];
-   HEAPF32[226621] = Math_fround($58 - $4) - HEAPF32[334387];
+   $2 = Math_fround(Math_fround($58 - $4) - HEAPF32[334387]);
+   HEAPF32[226621] = $2;
    $53 = HEAPF32[226622];
    $12 = HEAPF32[334386];
-   HEAPF32[226622] = Math_fround($53 - $12) - HEAPF32[334388];
+   $9 = Math_fround(Math_fround($53 - $12) - HEAPF32[334388]);
+   HEAPF32[226622] = $9;
    HEAP32[(HEAP32[330581] << 2) + 1322316 >> 2] = 0;
-   ui_begin(HEAPF32[226623], $4, $12, $58, $53);
+   ui_begin($2, $9, HEAPF32[226623], $4, $12, $58, $53);
    ui_layer(0);
    block1026 : {
     block1025 : {
@@ -121398,7 +121427,7 @@ function asmFunc(imports) {
       if (insta_link(788, $12, Math_fround(Math_fround($21 * Math_fround(14.0)) + $9), 0, Math_fround(1.0))) {
        plat_open_url(68182)
       }
-      tp_fmt_int($8 + 3008 | 0, 90, 0);
+      tp_fmt_int($8 + 3008 | 0, 91, 0);
       tr_fmt($8 + 2416 | 0, 48, 1993, 68885, 0, 0);
       tp_strcpy($8 + 1152 | 0, $8 + 2416 | 0);
       tp_strcat($8 + 1152 | 0, 109446);
@@ -194678,7 +194707,7 @@ function asmFunc(imports) {
  }
  
  function backdrop_draw() {
-  var $0 = 0, $1 = 0, $2 = 0, $3 = 0, $4 = 0, $5 = 0, $6 = 0, $7 = Math_fround(0), $8 = 0, $9 = Math_fround(0), $10 = Math_fround(0), $11 = Math_fround(0), $12 = Math_fround(0), $13 = Math_fround(0), $14 = Math_fround(0), $15 = Math_fround(0), $16 = Math_fround(0), $17 = 0.0, $18 = 0, $19 = 0, $20 = 0, $21 = 0, $22 = 0, $23 = 0.0, wasm2js_i32$0 = 0, wasm2js_i32$1 = 0;
+  var $0 = 0, $1 = 0, $2 = 0, $3 = 0, $4 = 0, $5 = 0, $6 = 0, $7 = Math_fround(0), $8 = Math_fround(0), $9 = 0, $10 = Math_fround(0), $11 = Math_fround(0), $12 = Math_fround(0), $13 = Math_fround(0), $14 = Math_fround(0), $15 = Math_fround(0), $16 = Math_fround(0), $17 = 0.0, $18 = 0, $19 = 0, $20 = 0, $21 = 0, $22 = 0, $23 = 0.0, wasm2js_i32$0 = 0, wasm2js_i32$1 = 0;
   $0 = __stack_pointer - 464 | 0;
   __stack_pointer = $0;
   $6 = bg_kitchen();
@@ -194700,13 +194729,13 @@ function asmFunc(imports) {
     glDisable(2929);
     glDepthMask(0);
     glDisable(3042);
-    $12 = Math_fround(Math_fround($14 * Math_fround(-.6000000238418579)) + Math_fround(1.0));
+    $11 = Math_fround(Math_fround($14 * Math_fround(-.6000000238418579)) + Math_fround(1.0));
     $15 = Math_fround(Math_fround($14 * Math_fround(-.6800000071525574)) + Math_fround(1.0));
     $16 = Math_fround(Math_fround($14 * Math_fround(-.699999988079071)) + Math_fround(1.0));
     if ($2) {
      glUseProgram(HEAP32[108310]);
      glUniformMatrix4fv(HEAP32[108311], 1, 0, 1202004);
-     glUniform3f(HEAP32[108329], Math_fround($16), Math_fround($15), Math_fround($12));
+     glUniform3f(HEAP32[108329], Math_fround($16), Math_fround($15), Math_fround($11));
      glActiveTexture(33984);
      glBindTexture(3553, $2 | 0);
      attribs(9);
@@ -194719,8 +194748,8 @@ function asmFunc(imports) {
      glUseProgram(HEAP32[108356]);
      glUniformMatrix4fv(HEAP32[108357], 1, 0, 1202004);
      glUniform3f(HEAP32[108378], Math_fround(HEAPF32[300517]), Math_fround(HEAPF32[300518]), Math_fround(HEAPF32[300519]));
-     glUniform3f(HEAP32[108375], Math_fround(Math_fround($16 * HEAPF32[$1 + 12 >> 2])), Math_fround(Math_fround($15 * HEAPF32[$1 + 16 >> 2])), Math_fround(Math_fround($12 * HEAPF32[$1 + 20 >> 2])));
-     glUniform3f(HEAP32[108381], Math_fround(Math_fround($16 * HEAPF32[$1 + 24 >> 2])), Math_fround(Math_fround($15 * HEAPF32[$1 + 28 >> 2])), Math_fround(Math_fround($12 * HEAPF32[$1 + 32 >> 2])));
+     glUniform3f(HEAP32[108375], Math_fround(Math_fround($16 * HEAPF32[$1 + 12 >> 2])), Math_fround(Math_fround($15 * HEAPF32[$1 + 16 >> 2])), Math_fround(Math_fround($11 * HEAPF32[$1 + 20 >> 2])));
+     glUniform3f(HEAP32[108381], Math_fround(Math_fround($16 * HEAPF32[$1 + 24 >> 2])), Math_fround(Math_fround($15 * HEAPF32[$1 + 28 >> 2])), Math_fround(Math_fround($11 * HEAPF32[$1 + 32 >> 2])));
      glUniform3f(HEAP32[108376], Math_fround(Math_fround(Math_fround(1.0) / HEAPF32[$1 + 8 >> 2])), Math_fround(HEAPF32[$1 + 36 >> 2]), Math_fround(Math_fround(.30000001192092896)));
      glActiveTexture(33984);
      glBindTexture(3553, $4 | 0);
@@ -194748,13 +194777,13 @@ function asmFunc(imports) {
      gfx_draw_floor_spot(1202004, $3 + 32 | 0, Math_fround(.14688001573085785), Math_fround(.11059200018644333), $3 + 16 | 0, Math_fround(Math_fround(Math_fround($14 * Math_fround(-.4000000059604645)) + Math_fround(1.0)) * Math_fround(.41999998688697815)), Math_fround(-.05000000074505806), Math_fround(.7200000286102295));
      $4 = $3 + 52 | 0;
      $1 = HEAP32[$1 + 40 >> 2];
-     $12 = Math_fround(Math_fround(($1 & 255) >>> 0) / Math_fround(255.0));
-     HEAPF32[$4 >> 2] = Math_fround(Math_fround(Math_fround($12 * Math_fround(.9200000166893005)) - $12) * $14) + $12;
+     $11 = Math_fround(Math_fround(($1 & 255) >>> 0) / Math_fround(255.0));
+     HEAPF32[$4 >> 2] = Math_fround(Math_fround(Math_fround($11 * Math_fround(.9200000166893005)) - $11) * $14) + $11;
      HEAP32[$3 + 8 >> 2] = HEAP32[$4 >> 2];
-     $12 = Math_fround(Math_fround(($1 >>> 8 & 255) >>> 0) / Math_fround(255.0));
-     HEAPF32[$3 + 48 >> 2] = Math_fround(Math_fround(Math_fround($12 * Math_fround(.8600000143051147)) - $12) * $14) + $12;
-     $12 = Math_fround(Math_fround(($1 >>> 16 & 255) >>> 0) / Math_fround(255.0));
-     HEAPF32[$3 + 44 >> 2] = Math_fround(Math_fround(Math_fround($12 * Math_fround(.8600000143051147)) - $12) * $14) + $12;
+     $11 = Math_fround(Math_fround(($1 >>> 8 & 255) >>> 0) / Math_fround(255.0));
+     HEAPF32[$3 + 48 >> 2] = Math_fround(Math_fround(Math_fround($11 * Math_fround(.8600000143051147)) - $11) * $14) + $11;
+     $11 = Math_fround(Math_fround(($1 >>> 16 & 255) >>> 0) / Math_fround(255.0));
+     HEAPF32[$3 + 44 >> 2] = Math_fround(Math_fround(Math_fround($11 * Math_fround(.8600000143051147)) - $11) * $14) + $11;
      HEAP32[$3 + 112 >> 2] = -1130113270;
      HEAP32[$3 + 116 >> 2] = 1065353216;
      HEAP32[$3 + 104 >> 2] = 0;
@@ -194786,13 +194815,13 @@ function asmFunc(imports) {
    $4 = HEAP32[334580];
    $3 = HEAP32[334582];
    if (($3 | 0) > 0) {
-    $10 = Math_fround(Math_fround(HEAP32[334581]) / Math_fround($3 | 0))
+    $7 = Math_fround(Math_fround(HEAP32[334581]) / Math_fround($3 | 0))
    } else {
-    $10 = Math_fround(1.0)
+    $7 = Math_fround(1.0)
    }
-   $9 = HEAPF32[226622];
-   $9 = Math_fround(HEAPF32[226621] / ($9 > Math_fround(1.0) ? $9 : Math_fround(1.0)));
-   $11 = HEAPF32[226914];
+   $10 = HEAPF32[226622];
+   $10 = Math_fround(HEAPF32[226621] / ($10 > Math_fround(1.0) ? $10 : Math_fround(1.0)));
+   $12 = HEAPF32[226914];
    $1 = __stack_pointer - 160 | 0;
    __stack_pointer = $1;
    glDisable(2884);
@@ -194800,43 +194829,43 @@ function asmFunc(imports) {
    glDepthMask(0);
    glDisable(3042);
    if ($4) {
-    $13 = Math_fround($11 * Math_fround(-.5800000429153442));
-    $12 = Math_fround($11 * Math_fround(-.6499999761581421));
-    $14 = Math_fround($11 * Math_fround(-.6599999666213989));
+    $13 = Math_fround($12 * Math_fround(-.5800000429153442));
+    $11 = Math_fround($12 * Math_fround(-.6499999761581421));
+    $14 = Math_fround($12 * Math_fround(-.6599999666213989));
     block20 : {
-     if ($9 < $10) {
-      $10 = Math_fround(Math_fround($9 / $10) * Math_fround(.5));
-      $9 = Math_fround($10 + Math_fround(.5));
+     if ($10 < $7) {
+      $7 = Math_fround(Math_fround($10 / $7) * Math_fround(.5));
+      $10 = Math_fround($7 + Math_fround(.5));
       $15 = Math_fround(1.0);
-      $10 = Math_fround(Math_fround(.5) - $10);
+      $7 = Math_fround(Math_fround(.5) - $7);
       break block20;
      }
-     $9 = Math_fround(Math_fround($10 / $9) * Math_fround(.5));
-     $15 = Math_fround($9 + Math_fround(.5));
-     $16 = Math_fround(Math_fround(.5) - $9);
-     $9 = Math_fround(1.0);
-     $10 = Math_fround(0.0);
+     $10 = Math_fround(Math_fround($7 / $10) * Math_fround(.5));
+     $15 = Math_fround($10 + Math_fround(.5));
+     $16 = Math_fround(Math_fround(.5) - $10);
+     $10 = Math_fround(1.0);
+     $7 = Math_fround(0.0);
     }
     $13 = Math_fround($13 + Math_fround(1.0));
-    $12 = Math_fround($12 + Math_fround(1.0));
+    $11 = Math_fround($11 + Math_fround(1.0));
     $14 = Math_fround($14 + Math_fround(1.0));
     HEAPF32[$1 + 156 >> 2] = $16;
-    HEAPF32[$1 + 152 >> 2] = $9;
+    HEAPF32[$1 + 152 >> 2] = $10;
     HEAP32[$1 + 148 >> 2] = 1065336439;
     HEAP32[$1 + 140 >> 2] = 1065353216;
     HEAP32[$1 + 144 >> 2] = 1065353216;
     HEAPF32[$1 + 136 >> 2] = $16;
-    HEAPF32[$1 + 132 >> 2] = $10;
+    HEAPF32[$1 + 132 >> 2] = $7;
     HEAP32[$1 + 128 >> 2] = 1065336439;
     HEAP32[$1 + 120 >> 2] = -1082130432;
     HEAP32[$1 + 124 >> 2] = 1065353216;
     HEAPF32[$1 + 116 >> 2] = $15;
-    HEAPF32[$1 + 112 >> 2] = $9;
+    HEAPF32[$1 + 112 >> 2] = $10;
     HEAP32[$1 + 108 >> 2] = 1065336439;
     HEAP32[$1 + 100 >> 2] = 1065353216;
     HEAP32[$1 + 104 >> 2] = -1082130432;
     HEAPF32[$1 + 96 >> 2] = $15;
-    HEAPF32[$1 + 92 >> 2] = $10;
+    HEAPF32[$1 + 92 >> 2] = $7;
     HEAP32[$1 + 88 >> 2] = 1065336439;
     HEAP32[$1 + 80 >> 2] = -1082130432;
     HEAP32[$1 + 84 >> 2] = -1082130432;
@@ -194849,7 +194878,7 @@ function asmFunc(imports) {
     glBufferData(34962, 80, $1 + 80 | 0, 35040);
     glUseProgram(HEAP32[108310]);
     glUniformMatrix4fv(HEAP32[108311], 1, 0, 191424);
-    glUniform3f(HEAP32[108329], Math_fround($14), Math_fround($12), Math_fround($13));
+    glUniform3f(HEAP32[108329], Math_fround($14), Math_fround($11), Math_fround($13));
     glActiveTexture(33984);
     glBindTexture(3553, $4 | 0);
     attribs(9);
@@ -194872,11 +194901,11 @@ function asmFunc(imports) {
     HEAP32[$1 + 20 >> 2] = 1025758986;
     gfx_draw_floor_spot(1202004, $1 + 32 | 0, Math_fround(.1517760157585144), Math_fround(.11404800415039062), $1 + 16 | 0, Math_fround(.550000011920929), Math_fround(-.05000000074505806), Math_fround(.699999988079071));
     $4 = $1 + 52 | 0;
-    HEAPF32[$4 >> 2] = Math_fround($11 * Math_fround(-.07999998331069946)) + Math_fround(1.0);
+    HEAPF32[$4 >> 2] = Math_fround($12 * Math_fround(-.07999998331069946)) + Math_fround(1.0);
     HEAP32[$1 + 8 >> 2] = HEAP32[$4 >> 2];
-    $11 = Math_fround(Math_fround($11 * Math_fround(-.13999998569488525)) + Math_fround(1.0));
-    HEAPF32[$1 + 48 >> 2] = $11;
-    HEAPF32[$1 + 44 >> 2] = $11;
+    $12 = Math_fround(Math_fround($12 * Math_fround(-.13999998569488525)) + Math_fround(1.0));
+    HEAPF32[$1 + 48 >> 2] = $12;
+    HEAPF32[$1 + 44 >> 2] = $12;
     HEAP32[$1 + 136 >> 2] = -1130113270;
     HEAP32[$1 + 140 >> 2] = 1065353216;
     HEAP32[$1 + 128 >> 2] = 0;
@@ -194912,54 +194941,56 @@ function asmFunc(imports) {
     break block4
    }
    $13 = HEAPF32[226621];
-   $7 = HEAPF32[334385];
-   HEAPF32[226621] = Math_fround($13 - $7) - HEAPF32[334387];
-   $9 = HEAPF32[226622];
-   $11 = HEAPF32[334386];
-   HEAPF32[226622] = Math_fround($9 - $11) - HEAPF32[334388];
-   ui_begin(HEAPF32[226623], $7, $11, $13, $9);
+   $8 = HEAPF32[334385];
+   $7 = Math_fround(Math_fround($13 - $8) - HEAPF32[334387]);
+   HEAPF32[226621] = $7;
+   $10 = HEAPF32[226622];
+   $12 = HEAPF32[334386];
+   $11 = Math_fround(Math_fround($10 - $12) - HEAPF32[334388]);
+   HEAPF32[226622] = $11;
+   ui_begin($7, $11, HEAPF32[226623], $8, $12, $13, $10);
    ui_layer(0);
    if (!((bg_kitchen() | 0) < 0 & HEAP32[226649] != 101)) {
-    $7 = HEAPF32[334358];
-    $10 = HEAPF32[334357];
-    $8 = $0 + 368 | 0;
-    $11 = HEAPF32[334385];
-    $12 = Math_fround(Math_fround($11 + HEAPF32[226621]) + HEAPF32[334387]);
-    HEAPF32[$8 >> 2] = $12;
+    $8 = HEAPF32[334358];
+    $7 = HEAPF32[334357];
+    $9 = $0 + 368 | 0;
+    $12 = HEAPF32[334385];
+    $11 = Math_fround(Math_fround($12 + HEAPF32[226621]) + HEAPF32[334387]);
+    HEAPF32[$9 >> 2] = $11;
     $14 = HEAPF32[334386];
     HEAPF32[$0 + 364 >> 2] = -$14;
-    $11 = Math_fround(-$11);
-    HEAPF32[$0 + 360 >> 2] = $11;
-    HEAPF32[$0 + 372 >> 2] = $14 + Math_fround($7 + Math_fround($10 * Math_fround(140.0)));
+    $12 = Math_fround(-$12);
+    HEAPF32[$0 + 360 >> 2] = $12;
+    HEAPF32[$0 + 372 >> 2] = $14 + Math_fround($8 + Math_fround($7 * Math_fround(140.0)));
     $3 = $0 + 456 | 0;
-    HEAPF32[$3 >> 2] = $12;
-    $7 = Math_fround($7 + Math_fround($10 * Math_fround(110.0)));
-    HEAPF32[$0 + 460 >> 2] = $7 + HEAPF32[334388];
-    HEAPF32[$0 + 452 >> 2] = HEAPF32[226622] - $7;
-    HEAPF32[$0 + 448 >> 2] = $11;
-    $7 = HEAPF32[226913];
-    $10 = HEAPF32[334361];
-    $11 = HEAPF32[334359];
-    $12 = HEAPF32[334360];
-    HEAPF32[$0 + 336 >> 2] = $12;
-    HEAPF32[$0 + 332 >> 2] = $11;
+    HEAPF32[$3 >> 2] = $11;
+    $8 = Math_fround($8 + Math_fround($7 * Math_fround(110.0)));
+    HEAPF32[$0 + 460 >> 2] = $8 + HEAPF32[334388];
+    HEAPF32[$0 + 452 >> 2] = HEAPF32[226622] - $8;
+    HEAPF32[$0 + 448 >> 2] = $12;
+    $8 = HEAPF32[226913];
+    $7 = HEAPF32[334361];
+    $12 = HEAPF32[334359];
+    $11 = HEAPF32[334360];
+    HEAPF32[$0 + 336 >> 2] = $11;
+    HEAPF32[$0 + 332 >> 2] = $12;
     $4 = $0 + 340 | 0;
-    HEAPF32[$4 >> 2] = $10;
-    HEAPF32[$0 + 344 >> 2] = $7 * Math_fround(.7799999713897705);
-    HEAPF32[$0 + 320 >> 2] = $12;
-    HEAPF32[$0 + 316 >> 2] = $11;
+    HEAPF32[$4 >> 2] = $7;
+    HEAPF32[$0 + 344 >> 2] = $8 * Math_fround(.7799999713897705);
+    HEAPF32[$0 + 320 >> 2] = $11;
+    HEAPF32[$0 + 316 >> 2] = $12;
     $1 = $0 + 324 | 0;
-    HEAPF32[$1 >> 2] = $10;
+    HEAPF32[$1 >> 2] = $7;
     $2 = $4;
     $4 = HEAP32[$2 >> 2];
     $2 = HEAP32[$2 + 4 >> 2];
     $5 = $0 + 256 | 0;
     HEAP32[$5 >> 2] = $4;
     HEAP32[$5 + 4 >> 2] = $2;
-    HEAPF32[$0 + 328 >> 2] = $7 * Math_fround(0.0);
-    $5 = HEAP32[$8 + 4 >> 2];
+    HEAPF32[$0 + 328 >> 2] = $8 * Math_fround(0.0);
+    $5 = HEAP32[$9 + 4 >> 2];
     $2 = $0 + 272 | 0;
-    HEAP32[$2 >> 2] = HEAP32[$8 >> 2];
+    HEAP32[$2 >> 2] = HEAP32[$9 >> 2];
     HEAP32[$2 + 4 >> 2] = $5;
     $2 = HEAP32[$0 + 336 >> 2];
     HEAP32[$0 + 248 >> 2] = HEAP32[$0 + 332 >> 2];
@@ -194976,32 +195007,32 @@ function asmFunc(imports) {
     HEAP32[$0 + 232 >> 2] = HEAP32[$0 + 316 >> 2];
     HEAP32[$0 + 236 >> 2] = $5;
     ui_vgrad($0 + 264 | 0, $0 + 248 | 0, $0 + 232 | 0);
-    $8 = $0 + 308 | 0;
-    $7 = HEAPF32[334361];
-    HEAPF32[$8 >> 2] = $7;
+    $9 = $0 + 308 | 0;
+    $8 = HEAPF32[334361];
+    HEAPF32[$9 >> 2] = $8;
     $4 = $0 + 292 | 0;
-    HEAPF32[$4 >> 2] = $7;
+    HEAPF32[$4 >> 2] = $8;
     $2 = $3;
     $3 = HEAP32[$3 >> 2];
     $2 = HEAP32[$2 + 4 >> 2];
     $5 = $0 + 224 | 0;
     HEAP32[$5 >> 2] = $3;
     HEAP32[$5 + 4 >> 2] = $2;
-    $7 = HEAPF32[226913];
-    HEAPF32[$0 + 312 >> 2] = $7 * Math_fround(0.0);
-    $2 = $8;
-    $8 = HEAP32[$2 >> 2];
+    $8 = HEAPF32[226913];
+    HEAPF32[$0 + 312 >> 2] = $8 * Math_fround(0.0);
+    $2 = $9;
+    $9 = HEAP32[$2 >> 2];
     $5 = HEAP32[$2 + 4 >> 2];
     $2 = $0 + 208 | 0;
-    HEAP32[$2 >> 2] = $8;
+    HEAP32[$2 >> 2] = $9;
     HEAP32[$2 + 4 >> 2] = $5;
-    $10 = HEAPF32[334360];
-    HEAPF32[$0 + 304 >> 2] = $10;
-    $11 = HEAPF32[334359];
-    HEAPF32[$0 + 300 >> 2] = $11;
-    HEAPF32[$0 + 296 >> 2] = $7 * Math_fround(.6600000262260437);
-    HEAPF32[$0 + 288 >> 2] = $10;
-    HEAPF32[$0 + 284 >> 2] = $11;
+    $7 = HEAPF32[334360];
+    HEAPF32[$0 + 304 >> 2] = $7;
+    $12 = HEAPF32[334359];
+    HEAPF32[$0 + 300 >> 2] = $12;
+    HEAPF32[$0 + 296 >> 2] = $8 * Math_fround(.6600000262260437);
+    HEAPF32[$0 + 288 >> 2] = $7;
+    HEAPF32[$0 + 284 >> 2] = $12;
     $2 = HEAP32[$0 + 452 >> 2];
     HEAP32[$0 + 216 >> 2] = HEAP32[$0 + 448 >> 2];
     HEAP32[$0 + 220 >> 2] = $2;
@@ -195020,7 +195051,7 @@ function asmFunc(imports) {
     ui_vgrad($0 + 216 | 0, $0 + 200 | 0, $0 + 184 | 0);
    }
    ui_flush(0);
-   HEAPF32[226622] = $9;
+   HEAPF32[226622] = $10;
    HEAPF32[226621] = $13;
   }
   block8 : {
@@ -195031,29 +195062,29 @@ function asmFunc(imports) {
    $3 = HEAP32[226845] & HEAP32[226844];
    $4 = HEAP32[529691];
    $1 = HEAP32[226911];
-   $8 = ($1 | 0) == 40;
+   $9 = ($1 | 0) == 40;
    block9 : {
-    if ($8) {
+    if ($9) {
      break block9
     }
-    $8 = $8 ? $4 : $3;
-    if ((((((($8 >>> 16 & 1) + ($8 & 1) | 0) + ($8 >>> 1 & 1) | 0) + ($8 >>> 2 & 1) | 0) + ($8 >>> 3 & 1) | 0) + ($8 >>> 4 & 1) | 0) + ($8 >>> 5 & 1) >>> 0 < 3) {
+    $9 = $9 ? $4 : $3;
+    if ((((((($9 >>> 16 & 1) + ($9 & 1) | 0) + ($9 >>> 1 & 1) | 0) + ($9 >>> 2 & 1) | 0) + ($9 >>> 3 & 1) | 0) + ($9 >>> 4 & 1) | 0) + ($9 >>> 5 & 1) >>> 0 < 3) {
      break block9
     }
-    $8 = HEAP32[226721];
-    if ($8 & 67108864) {
+    $9 = HEAP32[226721];
+    if ($9 & 67108864) {
      break block9
     }
-    HEAP32[226721] = $8 | 67108864;
+    HEAP32[226721] = $9 | 67108864;
     $2 = HEAP32[334573];
     HEAP32[334572] = HEAP32[334572];
     HEAP32[334573] = $2 | 33554432;
     if (HEAPU8[1541416]) {
      break block9
     }
-    $8 = settings_hash(906520);
-    if (($8 | 0) != HEAP32[334594]) {
-     HEAP32[334594] = $8;
+    $9 = settings_hash(906520);
+    if (($9 | 0) != HEAP32[334594]) {
+     HEAP32[334594] = $9;
      HEAP32[226893] = HEAP32[226893] + 1;
     }
     save_build(1625424);
@@ -195064,13 +195095,13 @@ function asmFunc(imports) {
     $1 = HEAP32[226911];
    }
    $18 = HEAPF32[226621] > Math_fround(HEAPF32[226622] * Math_fround(.8999999761581421));
-   $8 = ($1 | 0) == 40 ? $4 : $3;
-   if ($8 & 65536) {
+   $9 = ($1 | 0) == 40 ? $4 : $3;
+   if ($9 & 65536) {
     HEAP32[$0 + 448 >> 2] = 6;
     $6 = 1;
    }
    $3 = $18 ? 4 : 2;
-   if ($8 & 32) {
+   if ($9 & 32) {
     HEAP32[($0 + 448 | $6 << 2) >> 2] = 5;
     $6 = $6 + 1 | 0;
    }
@@ -195078,35 +195109,35 @@ function asmFunc(imports) {
     if (($3 | 0) <= ($6 | 0)) {
      break block13
     }
-    if ($8 & 16) {
+    if ($9 & 16) {
      HEAP32[($0 + 448 | $6 << 2) >> 2] = 4;
      $6 = $6 + 1 | 0;
     }
     if (($3 | 0) <= ($6 | 0)) {
      break block13
     }
-    if ($8 & 8) {
+    if ($9 & 8) {
      HEAP32[($0 + 448 | 0) + ($6 << 2) >> 2] = 3;
      $6 = $6 + 1 | 0;
     }
     if (($3 | 0) <= ($6 | 0)) {
      break block13
     }
-    if ($8 & 4) {
+    if ($9 & 4) {
      HEAP32[($0 + 448 | 0) + ($6 << 2) >> 2] = 2;
      $6 = $6 + 1 | 0;
     }
     if (($3 | 0) <= ($6 | 0)) {
      break block13
     }
-    if ($8 & 2) {
+    if ($9 & 2) {
      HEAP32[($0 + 448 | 0) + ($6 << 2) >> 2] = 1;
      $6 = $6 + 1 | 0;
     }
     if (($3 | 0) <= ($6 | 0)) {
      break block13
     }
-    if (!($8 & 1)) {
+    if (!($9 & 1)) {
      break block13
     }
     HEAP32[($0 + 448 | 0) + ($6 << 2) >> 2] = 0;
@@ -195119,41 +195150,41 @@ function asmFunc(imports) {
     break block8
    }
    $13 = HEAPF32[300512];
-   $9 = HEAPF32[300508];
-   $7 = HEAPF32[300516];
-   $10 = HEAPF32[300509];
-   $11 = HEAPF32[300505];
-   $12 = HEAPF32[300513];
+   $10 = HEAPF32[300508];
+   $8 = HEAPF32[300516];
+   $7 = HEAPF32[300509];
+   $12 = HEAPF32[300505];
+   $11 = HEAPF32[300513];
    HEAPF32[545829] = HEAPF32[226914];
    HEAP32[545828] = 0;
    if (($6 | 0) > 0) {
-    $15 = Math_fround($7 + Math_fround(Math_fround($9 * Math_fround(-.05040000006556511)) + Math_fround($13 * Math_fround(-.33000001311302185))));
+    $15 = Math_fround($8 + Math_fround(Math_fround($10 * Math_fround(-.05040000006556511)) + Math_fround($13 * Math_fround(-.33000001311302185))));
     $22 = $6 << 2;
-    $16 = Math_fround(-Math_fround($12 + Math_fround(Math_fround($11 * Math_fround(-.05040000006556511)) + Math_fround($10 * Math_fround(-.33000001311302185)))));
+    $16 = Math_fround(-Math_fround($11 + Math_fround(Math_fround($12 * Math_fround(-.05040000006556511)) + Math_fround($7 * Math_fround(-.33000001311302185)))));
     $6 = 0;
     while (1) {
-     $8 = HEAP32[$6 + ($0 + 448 | 0) >> 2];
-     $3 = ($8 | 0) == 6;
+     $9 = HEAP32[$6 + ($0 + 448 | 0) >> 2];
+     $3 = ($9 | 0) == 6;
      $13 = $3 ? Math_fround(.6600000262260437) : Math_fround(.5400000214576721);
-     $9 = Math_fround(Math_fround(Math_fround(($18 ? HEAPF32[$6 + 272320 >> 2] : $6 ? Math_fround(.699999988079071) : Math_fround(-.699999988079071)) * $15) + $16) / HEAPF32[300501]);
-     $7 = Math_fround(.0560000017285347);
+     $10 = Math_fround(Math_fround(Math_fround(($18 ? HEAPF32[$6 + 272320 >> 2] : $6 ? Math_fround(.699999988079071) : Math_fround(-.699999988079071)) * $15) + $16) / HEAPF32[300501]);
+     $8 = Math_fround(.0560000017285347);
      block21 : {
       if ($3) {
        break block21
       }
-      $3 = $8 - 1 | 0;
-      $7 = Math_fround(.03999999910593033);
+      $3 = $9 - 1 | 0;
+      $8 = Math_fround(.03999999910593033);
       if ($3 >>> 0 > 3) {
        break block21
       }
-      $7 = HEAPF32[($3 << 2) + 290644 >> 2];
+      $8 = HEAPF32[($3 << 2) + 290644 >> 2];
      }
      HEAP32[$0 + 324 >> 2] = 1017370378;
      HEAP32[$0 + 160 >> 2] = 1017370378;
      HEAP32[$0 + 336 >> 2] = 0;
      HEAP32[$0 + 340 >> 2] = -1097364144;
      HEAP32[$0 + 176 >> 2] = HEAP32[$0 + 340 >> 2];
-     HEAPF32[$0 + 332 >> 2] = $9;
+     HEAPF32[$0 + 332 >> 2] = $10;
      HEAP32[$0 + 316 >> 2] = 1028443341;
      HEAP32[$0 + 320 >> 2] = 1022739087;
      HEAP32[$0 + 152 >> 2] = 1028443341;
@@ -195161,14 +195192,14 @@ function asmFunc(imports) {
      $2 = HEAP32[$0 + 336 >> 2];
      HEAP32[$0 + 168 >> 2] = HEAP32[$0 + 332 >> 2];
      HEAP32[$0 + 172 >> 2] = $2;
-     $7 = Math_fround($13 * $7);
-     gfx_draw_floor_spot(1202004, $0 + 168 | 0, Math_fround($7 * Math_fround(1.899999976158142)), Math_fround(.06599999964237213), $0 + 152 | 0, Math_fround(Math_fround(Math_fround(HEAPF32[226914] * Math_fround(-.30000001192092896)) + Math_fround(1.0)) * Math_fround(.41999998688697815)), Math_fround(-.05000000074505806), Math_fround(.05000000074505806));
+     $8 = Math_fround($13 * $8);
+     gfx_draw_floor_spot(1202004, $0 + 168 | 0, Math_fround($8 * Math_fround(1.899999976158142)), Math_fround(.06599999964237213), $0 + 152 | 0, Math_fround(Math_fround(Math_fround(HEAPF32[226914] * Math_fround(-.30000001192092896)) + Math_fround(1.0)) * Math_fround(.41999998688697815)), Math_fround(-.05000000074505806), Math_fround(.05000000074505806));
      HEAP32[$0 + 292 >> 2] = 1014350479;
      HEAP32[$0 + 128 >> 2] = 1014350479;
      HEAP32[$0 + 304 >> 2] = 0;
      HEAP32[$0 + 308 >> 2] = -1096357511;
      HEAP32[$0 + 144 >> 2] = HEAP32[$0 + 308 >> 2];
-     HEAPF32[$0 + 300 >> 2] = $9;
+     HEAPF32[$0 + 300 >> 2] = $10;
      HEAP32[$0 + 284 >> 2] = 1022739087;
      HEAP32[$0 + 288 >> 2] = 1017370378;
      HEAP32[$0 + 120 >> 2] = 1022739087;
@@ -195176,14 +195207,14 @@ function asmFunc(imports) {
      $5 = HEAP32[$0 + 304 >> 2];
      HEAP32[$0 + 136 >> 2] = HEAP32[$0 + 300 >> 2];
      HEAP32[$0 + 140 >> 2] = $5;
-     gfx_draw_floor_spot(1202004, $0 + 136 | 0, Math_fround($7 * Math_fround(1.25)), Math_fround($7 * Math_fround(.949999988079071)), $0 + 120 | 0, Math_fround(.699999988079071), Math_fround(-.04989999905228615), Math_fround(.550000011920929));
-     if (($8 | 0) == 3) {
+     gfx_draw_floor_spot(1202004, $0 + 136 | 0, Math_fround($8 * Math_fround(1.25)), Math_fround($8 * Math_fround(.949999988079071)), $0 + 120 | 0, Math_fround(.699999988079071), Math_fround(-.04989999905228615), Math_fround(.550000011920929));
+     if (($9 | 0) == 3) {
       HEAP32[$0 + 432 >> 2] = 1056293519;
       HEAP32[$0 + 96 >> 2] = 1056293519;
       HEAP32[$0 + 440 >> 2] = 0;
       HEAP32[$0 + 444 >> 2] = -1096223293;
       HEAP32[$0 + 112 >> 2] = HEAP32[$0 + 444 >> 2];
-      HEAPF32[$0 + 436 >> 2] = $9;
+      HEAPF32[$0 + 436 >> 2] = $10;
       HEAP32[$0 + 424 >> 2] = 1065353216;
       HEAP32[$0 + 428 >> 2] = 1062333317;
       HEAP32[$0 + 88 >> 2] = 1065353216;
@@ -195193,36 +195224,36 @@ function asmFunc(imports) {
       HEAP32[$0 + 108 >> 2] = $2;
       gfx_draw_floor_spot(1202004, $0 + 104 | 0, Math_fround(.11999999731779099), Math_fround(.09000000357627869), $0 + 88 | 0, Math_fround(Math_fround(HEAPF32[226914] * Math_fround(.25)) + Math_fround(.2199999988079071)), Math_fround(-.049800001084804535), Math_fround(0.0));
      }
-     $17 = +Math_fround(Math_fround($9 * Math_fround(-.8999999761581421)) * Math_fround(.5));
+     $17 = +Math_fround(Math_fround($10 * Math_fround(-.8999999761581421)) * Math_fround(.5));
      $23 = +tp_js_sin(+$17);
      $17 = +tp_js_cos(+$17);
      $3 = $0 + 408 | 0;
-     HEAPF32[$3 >> 2] = $9;
+     HEAPF32[$3 >> 2] = $10;
      $4 = $0 + 368 | 0;
-     $9 = Math_fround($23);
-     $10 = Math_fround($9 * Math_fround(0.0));
-     $7 = Math_fround($10 * $10);
-     $11 = Math_fround($17);
-     $12 = Math_fround($9 * $11);
-     $14 = Math_fround($7 - $12);
+     $10 = Math_fround($23);
+     $7 = Math_fround($10 * Math_fround(0.0));
+     $8 = Math_fround($7 * $7);
+     $12 = Math_fround($17);
+     $11 = Math_fround($10 * $12);
+     $14 = Math_fround($8 - $11);
      HEAPF32[$4 >> 2] = $13 * Math_fround($14 + $14);
      $1 = $0 + 384 | 0;
-     $14 = Math_fround($10 * $9);
-     $10 = Math_fround($10 * $11);
-     $11 = Math_fround($14 + $10);
-     $11 = Math_fround($13 * Math_fround($11 + $11));
-     HEAPF32[$1 >> 2] = $11;
+     $14 = Math_fround($7 * $10);
+     $7 = Math_fround($7 * $12);
+     $12 = Math_fround($14 + $7);
+     $12 = Math_fround($13 * Math_fround($12 + $12));
+     HEAPF32[$1 >> 2] = $12;
      $19 = $0 + 392 | 0;
-     $12 = Math_fround($7 + $12);
-     HEAPF32[$19 >> 2] = $13 * Math_fround($12 + $12);
+     $11 = Math_fround($8 + $11);
+     HEAPF32[$19 >> 2] = $13 * Math_fround($11 + $11);
      $20 = $0 + 376 | 0;
-     $10 = Math_fround($14 - $10);
-     $10 = Math_fround($13 * Math_fround($10 + $10));
-     HEAPF32[$20 >> 2] = $10;
+     $7 = Math_fround($14 - $7);
+     $7 = Math_fround($13 * Math_fround($7 + $7));
+     HEAPF32[$20 >> 2] = $7;
      $21 = $0 + 400 | 0;
-     $9 = Math_fround(Math_fround($9 * $9) + $7);
-     $9 = Math_fround($13 * Math_fround(Math_fround(1.0) - Math_fround($9 + $9)));
-     HEAPF32[$21 >> 2] = $9;
+     $10 = Math_fround(Math_fround($10 * $10) + $8);
+     $10 = Math_fround($13 * Math_fround(Math_fround(1.0) - Math_fround($10 + $10)));
+     HEAPF32[$21 >> 2] = $10;
      $5 = $0 + 416 | 0;
      HEAP32[$5 >> 2] = -1096223293;
      HEAP32[$5 + 4 >> 2] = 1065353216;
@@ -195249,15 +195280,15 @@ function asmFunc(imports) {
      $2 = $0 + 48 | 0;
      HEAP32[$2 >> 2] = $4;
      HEAP32[$2 + 4 >> 2] = $5;
-     HEAPF32[$0 + 396 >> 2] = $10;
+     HEAPF32[$0 + 396 >> 2] = $7;
      $2 = $19;
      $4 = HEAP32[$2 >> 2];
      $2 = HEAP32[$2 + 4 >> 2];
      $5 = $0 + 56 | 0;
      HEAP32[$5 >> 2] = $4;
      HEAP32[$5 + 4 >> 2] = $2;
-     $7 = Math_fround($7 + $7);
-     HEAPF32[$0 + 380 >> 2] = $13 * Math_fround(Math_fround(1.0) - Math_fround($7 + $7));
+     $8 = Math_fround($8 + $8);
+     HEAPF32[$0 + 380 >> 2] = $13 * Math_fround(Math_fround(1.0) - Math_fround($8 + $8));
      $2 = $20;
      $4 = HEAP32[$2 >> 2];
      $5 = HEAP32[$2 + 4 >> 2];
@@ -195271,12 +195302,12 @@ function asmFunc(imports) {
      $5 = $0 - -64 | 0;
      HEAP32[$5 >> 2] = $4;
      HEAP32[$5 + 4 >> 2] = $2;
-     HEAPF32[$0 + 364 >> 2] = $11;
-     HEAPF32[$0 + 360 >> 2] = $9;
+     HEAPF32[$0 + 364 >> 2] = $12;
+     HEAPF32[$0 + 360 >> 2] = $10;
      $5 = HEAP32[$0 + 364 >> 2];
      HEAP32[$0 + 24 >> 2] = HEAP32[$0 + 360 >> 2];
      HEAP32[$0 + 28 >> 2] = $5;
-     decor_build($8, $0 + 24 | 0, HEAPF32[226628]);
+     decor_build($9, $0 + 24 | 0, HEAPF32[226628]);
      $6 = $6 + 4 | 0;
      if (($6 | 0) != ($22 | 0)) {
       continue

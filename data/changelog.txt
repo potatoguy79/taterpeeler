@@ -1,6 +1,11 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 91 | Dec 22, 2026
+- The writing is sharp on very small screens, like a Rabbit R1. It was drawn at half the screen's size and stretched.
+- Pictures and buttons are sharper there too.
+- The smallest letters are a little bolder on those screens.
+
 == 90 | Dec 22, 2026
 - Your potato pet joins the snowball fight: now and then it pats a little snowball together and throws it at someone. On your own and online.
 - It's very happy with itself afterwards.
