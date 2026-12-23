@@ -862,19 +862,19 @@
     logmsg: p => console.log('[TaterPeeler]', str(p)),
     plat_file: (np, sp) => {
       const n = str(np); let f = filePtrs[n];
-      if (!f && files[n] && /^(lang_|font_|credits|changelog|candle|disco|turkey|potato_l1|tc_|tv_)/.test(n)) {   /* arrived since: copy it in */
+      if (!f && files[n] && /^(lang_|font_|credits|changelog|candle|disco|turkey|potato_l1|tc_|tv_|sn_)/.test(n)) {   /* arrived since: copy it in */
         const d = files[n]; const p = ex.tp_malloc(d.length); views(); u8.set(d, p);
         f = filePtrs[n] = { ptr: p, size: d.length };
       }
       views();
-      if (!f) { if (/^(lang_|font_|candle|disco|turkey|credits_roll|changelog|potato_l1|tc_|tv_)/.test(n)) lazyFile(n); if (sp) i32[sp >> 2] = 0; return 0; }
+      if (!f) { if (/^(lang_|font_|candle|disco|turkey|credits_roll|changelog|potato_l1|tc_|tv_|sn_)/.test(n)) lazyFile(n); if (sp) i32[sp >> 2] = 0; return 0; }
       if (sp) i32[sp >> 2] = f.size;
       return f.ptr;
     },
     plat_texture: (np, wp, hp, flags) => {
       const n = str(np); let im = images[n];
       if (!im && SHARP[n] && images[SHARP[n]]) im = images[SHARP[n]];   /* the sharp one isn't here yet: start on the 1024 */
-      if (!im) { if (/^(kitchen_|counter_|potato_mix|font_atlas_|ad\.jpg|leaf|balloon|ta_|tc_|tv_|fry_tut|share_|map_)/.test(n)) lazyImage(n); return 0; }
+      if (!im) { if (/^(kitchen_|counter_|potato_mix|font_atlas_|ad\.jpg|leaf|balloon|ta_|tc_|tv_|sn_|fry_tut|share_|map_)/.test(n)) lazyImage(n); return 0; }
       const t = gl.createTexture();
       if (SHARP[n] && !images[n]) sharpWait.push([n, t, flags]);
       gl.bindTexture(gl.TEXTURE_2D, t);
