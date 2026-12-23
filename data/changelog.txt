@@ -1,6 +1,13 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 92 | Dec 23, 2026
+- TaterCorner 2.2.2: holding your breath in the closet works with a finger or the mouse. Before, only the E key did.
+- TaterCorner: what's left on the sill never turns up while the sill is on your screen. Look away until it's out of sight.
+- TaterCorner: only tonight's piece of foil is on the sill, not the ones from the nights before.
+- TaterCorner: you get a moment to notice it yourself before the hint tells you to look.
+- TaterCorner: no more words on the black screen when you're found in the closet.
+
 == 91 | Dec 22, 2026
 - The writing is sharp on very small screens, like a Rabbit R1. It was drawn at half the screen's size and stretched.
 - Pictures and buttons are sharper there too.
