@@ -1,6 +1,12 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 90 | Dec 22, 2026
+- Your potato pet joins the snowball fight: now and then it pats a little snowball together and throws it at someone. On your own and online.
+- It's very happy with itself afterwards.
+- Its snowballs are only for fun: they don't hit anyone or change the score.
+- Online, everyone else's pets throw them too.
+
 == 89 | Dec 22, 2026
 - The snowball fight's yard is all new: a log cabin with lit windows and a smoking chimney, woods, mountains, a frozen pond and a fence, on a winter evening.
 - Footprints in the snow, coming from everywhere.
