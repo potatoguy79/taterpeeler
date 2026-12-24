@@ -1,6 +1,16 @@
 # TaterPeeler: every fix, build by build (Settings > the build number). The newest first.
 # "== 45 | Nov 23, 2026" starts a build; each "- " line is one thing. Every publish adds a build here, even for one small fix.
 
+== 94 | Dec 23, 2026
+- TaterCorner 2.3.1: tapping a topping while the view's still turning puts on the one you were told to add, not the one next to it.
+- TaterCorner: a tap uses what was under your finger when it touched the screen.
+- TaterCorner: how to move isn't written over your first thought any more. It shows while the first car pulls up.
+- TaterCorner: tapping the window while somebody's talking doesn't put a message under what they say.
+- TaterCorner: nothing's written over what's left on the sill, or behind your answers.
+- TaterCorner: the order's slip is gone once you've handed the food out.
+- TaterCorner: what people say, and what you think, is easier to read over the counter.
+- TaterCorner: Nia hands the plain potato back for him on the fifth night.
+
 == 93 | Dec 23, 2026
 - TaterCorner 2.3.0: everything everybody says in the story is rewritten, all five nights. The story's the same.
 - TaterCorner: the man in the black car turns up from the first night, and stops by on the third.
